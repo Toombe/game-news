@@ -1527,339 +1527,6 @@
     ]
   },
   {
-    "id": 27421,
-    "cover": {
-      "id": 94238,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co20pq.jpg"
-    },
-    "first_release_date": 1507593600,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 78,
-    "involved_companies": [
-      {
-        "id": 51834,
-        "company": {
-          "id": 50,
-          "name": "WB Games"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 51835,
-        "company": {
-          "id": 407,
-          "name": "Monolith Productions"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Middle-earth: Shadow of War",
-    "platforms": [
-      {
-        "id": 48,
-        "name": "PlayStation 4"
-      },
-      {
-        "id": 508,
-        "name": "Nintendo Switch 2"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 49,
-        "name": "Xbox One"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 79482,
-        "date": 1507593600,
-        "platform": {
-          "id": 49,
-          "name": "Xbox One"
-        }
-      },
-      {
-        "id": 108072,
-        "date": 1507593600,
-        "platform": {
-          "id": 48,
-          "name": "PlayStation 4"
-        }
-      },
-      {
-        "id": 79480,
-        "date": 1507593600,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 79481,
-        "date": 1507593600,
-        "platform": {
-          "id": 48,
-          "name": "PlayStation 4"
-        }
-      },
-      {
-        "id": 136147,
-        "date": 1507593600,
-        "platform": {
-          "id": 49,
-          "name": "Xbox One"
-        }
-      },
-      {
-        "id": 108071,
-        "date": 1507593600,
-        "platform": {
-          "id": 48,
-          "name": "PlayStation 4"
-        }
-      },
-      {
-        "id": 982460,
-        "date": 1790726400,
-        "platform": {
-          "id": 508,
-          "name": "Nintendo Switch 2"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 43024,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/qfxnxpyj7dnjfxcfbhvg.jpg"
-      },
-      {
-        "id": 37268,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/bgrkid38ifj8szgdx9y8.jpg"
-      },
-      {
-        "id": 43022,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/d5olq3gfovwdm8kifmav.jpg"
-      },
-      {
-        "id": 43023,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/qrkvefuadtvpg5hbop5y.jpg"
-      },
-      {
-        "id": 211039,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/ijgi6z59kd9vxtb1djrt.jpg"
-      },
-      {
-        "id": 211043,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/jap8yvyzwjx6wez2m8cm.jpg"
-      },
-      {
-        "id": 211041,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/bzhreqzciyaheoourok7.jpg"
-      },
-      {
-        "id": 211042,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/fr8s79zejqtqp4sfjblt.jpg"
-      },
-      {
-        "id": 211038,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/fledxgtnwiyqramipjq6.jpg"
-      },
-      {
-        "id": 37186,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/lcak6gdsite8tqdhtawh.jpg"
-      },
-      {
-        "id": 211040,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/b2b97ug48cknkvdlt96w.jpg"
-      }
-    ],
-    "summary": "Go behind enemy lines to forge your army, conquer Fortresses and dominate Mordor from within. Experience how the award winning Nemesis System creates unique personal stories with every enemy and follower, and confront the full power of the Dark Lord Sauron and his Ringwraiths in this epic new story of Middle-earth.",
-    "videos": [
-      {
-        "id": 12555,
-        "video_id": "ZR8XW5iLadk"
-      },
-      {
-        "id": 13844,
-        "video_id": "228VbUHiqDA"
-      },
-      {
-        "id": 15074,
-        "video_id": "k0wqKmBOr4Y"
-      },
-      {
-        "id": 14429,
-        "video_id": "bKooTfKZ1ls"
-      },
-      {
-        "id": 15357,
-        "video_id": "PldBatVPQR0"
-      },
-      {
-        "id": 14817,
-        "video_id": "C2NSDkdKQWw"
-      },
-      {
-        "id": 15595,
-        "video_id": "4on6xoSvc5U"
-      },
-      {
-        "id": 12556,
-        "video_id": "L77tFiJVVoQ"
-      },
-      {
-        "id": 15155,
-        "video_id": "IeZx4zHJxng"
-      },
-      {
-        "id": 16281,
-        "video_id": "5QhwpwGZIoo"
-      },
-      {
-        "id": 14212,
-        "video_id": "NKVa1lnoORY"
-      },
-      {
-        "id": 14572,
-        "video_id": "UIyKkHnyUDo"
-      },
-      {
-        "id": 12554,
-        "video_id": "B1tLIi932JM"
-      },
-      {
-        "id": 120930,
-        "video_id": "vlBZNbSIsBI"
-      }
-    ],
-    "websites": [
-      {
-        "id": 15263,
-        "url": "https://www.instagram.com/ShadowofWarGame",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 875021,
-        "url": "https://www.xbox.com/en-us/games/store/middle-earth-shadow-of-war/9PDV8FKWP3B4",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 875022,
-        "url": "https://store.playstation.com/en-us/concept/216695",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 15258,
-        "url": "https://www.shadowofwar.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 39590,
-        "url": "https://en.wikipedia.org/wiki/Middle-earth:_Shadow_of_War",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      },
-      {
-        "id": 341460,
-        "url": "https://www.twitch.tv/directory/game/Middle-earth:%20Shadow%20of%20War",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 314309,
-        "url": "https://www.gog.com/game/middleearth_shadow_of_war",
-        "type": {
-          "id": 17,
-          "type": "GOG"
-        }
-      },
-      {
-        "id": 15265,
-        "url": "https://store.steampowered.com/app/356190",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 15259,
-        "url": "http://lotr.wikia.com/wiki/Middle-earth%3A_Shadow_of_War",
-        "type": {
-          "id": 2,
-          "type": "Community Wiki"
-        }
-      },
-      {
-        "id": 15264,
-        "url": "https://www.youtube.com/ShadowofWarGame",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 15260,
-        "url": "https://www.facebook.com/ShadowofWarGame",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 658486,
-        "url": "https://www.reddit.com/r/shadowofmordor/",
-        "type": {
-          "id": 14,
-          "type": "Subreddit"
-        }
-      },
-      {
-        "id": 15261,
-        "url": "https://www.twitter.com/ShadowofWarGame",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      }
-    ]
-  },
-  {
     "id": 28289,
     "cover": {
       "id": 97374,
@@ -4409,253 +4076,6 @@
         "type": {
           "id": 8,
           "type": "Instagram"
-        }
-      }
-    ]
-  },
-  {
-    "id": 85663,
-    "cover": {
-      "id": 486675,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coafir.jpg"
-    },
-    "first_release_date": 1569369600,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      }
-    ],
-    "genres": [
-      {
-        "id": 10,
-        "name": "Racing"
-      }
-    ],
-    "hypes": 3,
-    "involved_companies": [
-      {
-        "id": 94945,
-        "company": {
-          "id": 10564,
-          "name": "DeNA"
-        },
-        "developer": false,
-        "publisher": false
-      },
-      {
-        "id": 94943,
-        "company": {
-          "id": 70,
-          "name": "Nintendo"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 94944,
-        "company": {
-          "id": 7902,
-          "name": "Nintendo Entertainment Planning \u0026 Development"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 314263,
-        "company": {
-          "id": 22721,
-          "name": "Bandai Namco Studios"
-        },
-        "developer": false,
-        "publisher": false
-      }
-    ],
-    "name": "Mario Kart Tour",
-    "platforms": [
-      {
-        "id": 34,
-        "name": "Android"
-      },
-      {
-        "id": 39,
-        "name": "iOS"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 789682,
-        "date": 1569369600,
-        "platform": {
-          "id": 34,
-          "name": "Android"
-        }
-      },
-      {
-        "id": 789683,
-        "date": 1569369600,
-        "platform": {
-          "id": 39,
-          "name": "iOS"
-        }
-      },
-      {
-        "id": 953861,
-        "date": 1790726400,
-        "platform": {
-          "id": 34,
-          "name": "Android"
-        }
-      },
-      {
-        "id": 953862,
-        "date": 1790726400,
-        "platform": {
-          "id": 39,
-          "name": "iOS"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 334725,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc769x.jpg"
-      },
-      {
-        "id": 334727,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc769z.jpg"
-      },
-      {
-        "id": 334732,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc76a4.jpg"
-      },
-      {
-        "id": 1619071,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scypa7.jpg"
-      },
-      {
-        "id": 334726,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc769y.jpg"
-      },
-      {
-        "id": 334731,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc76a3.jpg"
-      },
-      {
-        "id": 334729,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc76a1.jpg"
-      },
-      {
-        "id": 334728,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc76a0.jpg"
-      },
-      {
-        "id": 334730,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc76a2.jpg"
-      }
-    ],
-    "summary": "Mario Kart takes a world tour!\n- Mario and friends go global in this new Mario Kart as they race around courses inspired by real-world cities in addition to classic Mario Kart courses! These destinations will be featured in tours that rotate every two weeks! In addition to courses based on iconic locales, some of your favorite Mario Kart characters will get variations that incorporate the local flavor of cities featured in the game!\n\nEndless Mario Kart fun at your fingertips!\n- The Mario Kart series known and loved by many is ready to take the world by storm – one smart device at a time! With just one finger, you can steer and drift with ease and sling devastating items as you go for the gold in cups filled with new and classic Mario Kart courses.\n\nNab 1st place with items and Frenzy mode!\n- In Mario Kart Tour you have access to an arsenal of powerful items that can mix things up on the racetrack! Turn up the heat by activating the new Frenzy mode, which gives an unlimited supply of a certain item and makes you invincible! Make the most of the ensuing chaos, as Frenzy mode only lasts a short time!\n\nCollect drivers, karts, badges, and more!\n- Earn Grand Stars by racing or fire off the featured pipe to receive more drivers, karts, and gliders! You can also proudly display badges, earned by completing certain challenges, next to your in-game name!\n\nBonus challenge courses put a twist on traditional races!\n- In certain races, 1st place isn\u0027t always the goal. With names like \"Vs. Mega Bowser\" and \"Goomba Takedown,\" these bonus challenge courses demand a different approach to gameplay and strategy!\n\nRace to increase your online rank!\n- Boost with the best of \u0027em! Your high scores will determine how you compare to other players all over the world. Keep practicing and trying out different combinations of drivers, karts, and gliders to increase your score and rise to the top!",
-    "videos": [
-      {
-        "id": 30158,
-        "video_id": "1V6XecP27wE"
-      },
-      {
-        "id": 31333,
-        "video_id": "SdmodT5Ocyg"
-      }
-    ],
-    "websites": [
-      {
-        "id": 383767,
-        "url": "https://www.twitch.tv/directory/game/Mario%20Kart%20Tour",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 117211,
-        "url": "https://twitter.com/mariokarttourEN",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 856687,
-        "url": "https://www.youtube.com/channel/UCs1pApqJNPZBcPcDjEWn6MA?embeds_referring_euri\u003dhttps%3A%2F%2Fmariokarttour.com%2F\u0026embeds_referring_origin\u003dhttps%3A%2F%2Fmariokarttour.com",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 851824,
-        "url": "https://www.nintendo.com/store/products/mario-kart-tour-mobile/",
-        "type": {
-          "id": 24,
-          "type": "Nintendo"
-        }
-      },
-      {
-        "id": 114308,
-        "url": "https://play.google.com/store/apps/details?id\u003dcom.nintendo.zaka",
-        "type": {
-          "id": 12,
-          "type": "Google Play"
-        }
-      },
-      {
-        "id": 117213,
-        "url": "https://apps.apple.com/app/id1293634699#?platform\u003dipad",
-        "type": {
-          "id": 11,
-          "type": "App Store (iPad)"
-        }
-      },
-      {
-        "id": 137696,
-        "url": "https://www.mariowiki.com/Mario_Kart_Tour",
-        "type": {
-          "id": 2,
-          "type": "Community Wiki"
-        }
-      },
-      {
-        "id": 114307,
-        "url": "https://www.facebook.com/mariokarttour",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 114306,
-        "url": "https://www.wikipedia.org/wiki/Mario_Kart_Tour",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      },
-      {
-        "id": 117212,
-        "url": "https://apps.apple.com/app/id1293634699",
-        "type": {
-          "id": 10,
-          "type": "App Store (iPhone)"
-        }
-      },
-      {
-        "id": 114305,
-        "url": "https://mariokarttour.com",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
         }
       }
     ]
@@ -14845,246 +14265,6 @@
         "type": {
           "id": 24,
           "type": "Nintendo"
-        }
-      }
-    ]
-  },
-  {
-    "id": 314136,
-    "cover": {
-      "id": 409849,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8s8p.jpg"
-    },
-    "first_release_date": 1729555200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 4,
-        "name": "Fighting"
-      },
-      {
-        "id": 5,
-        "name": "Shooter"
-      },
-      {
-        "id": 8,
-        "name": "Platform"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 4,
-    "involved_companies": [
-      {
-        "id": 282459,
-        "company": {
-          "id": 14734,
-          "name": "7levels"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Kong: Survivor Instinct",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      },
-      {
-        "id": 130,
-        "name": "Nintendo Switch"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 648870,
-        "date": 1729555200,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 648871,
-        "date": 1729555200,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 648869,
-        "date": 1729555200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 964961,
-        "date": 1790726400,
-        "platform": {
-          "id": 130,
-          "name": "Nintendo Switch"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1385039,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctopb.jpg"
-      },
-      {
-        "id": 1385040,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctopc.jpg"
-      },
-      {
-        "id": 1385042,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctope.jpg"
-      },
-      {
-        "id": 1385041,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctopd.jpg"
-      },
-      {
-        "id": 1385043,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctopf.jpg"
-      },
-      {
-        "id": 1391436,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scttn0.jpg"
-      },
-      {
-        "id": 1391438,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scttn2.jpg"
-      },
-      {
-        "id": 1391440,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scttn4.jpg"
-      },
-      {
-        "id": 1391442,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scttn6.jpg"
-      },
-      {
-        "id": 1391443,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scttn7.jpg"
-      }
-    ],
-    "summary": "When giant monsters fight, no one’s safe. Embark on a thrilling quest of survival in a city that’s become a battleground for Titans. Use the lethal strength of Kong and other monsters to your own advantage in this official Monsterverse game set shortly after the events of Godzilla vs. Kong.",
-    "videos": [
-      {
-        "id": 123226,
-        "video_id": "UohxM3el0gk"
-      }
-    ],
-    "websites": [
-      {
-        "id": 821711,
-        "url": "https://www.facebook.com/7lvls",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 821712,
-        "url": "https://www.instagram.com/7lvls/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 767004,
-        "url": "https://store.playstation.com/en-us/concept/10009861",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 690868,
-        "url": "https://www.gog.com/en/game/kong_survivor_instinct",
-        "type": {
-          "id": 17,
-          "type": "GOG"
-        }
-      },
-      {
-        "id": 665480,
-        "url": "https://store.steampowered.com/app/2769080/Kong_Survivor_Instinct/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 666137,
-        "url": "https://twitter.com/7lvls",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 666136,
-        "url": "https://www.7lvls.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 678752,
-        "url": "https://www.youtube.com/@7LEVELS/",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 678751,
-        "url": "https://www.twitch.tv/directory/category/kong-survivor-instinct",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1117328,
-        "url": "https://www.nintendo.com/us/store/products/kong-survivor-instinct-switch/",
-        "type": {
-          "id": 24,
-          "type": "Nintendo"
-        }
-      },
-      {
-        "id": 1109455,
-        "url": "https://www.xbox.com/en-us/games/store/kong-survivor-instinct/9MZG9HFBWDSF",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
         }
       }
     ]
@@ -42014,795 +41194,6 @@
     ]
   },
   {
-    "id": 189014,
-    "cover": {
-      "id": 602620,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocwzg.jpg"
-    },
-    "first_release_date": 1790726400,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 5,
-    "involved_companies": [
-      {
-        "id": 380787,
-        "company": {
-          "id": 8776,
-          "name": "Eastshade Studios"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Songs of Glimmerwick",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 959689,
-        "date": 1790726400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 722201,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh95.jpg"
-      },
-      {
-        "id": 722183,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh8n.jpg"
-      },
-      {
-        "id": 722219,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9n.jpg"
-      },
-      {
-        "id": 722210,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9e.jpg"
-      },
-      {
-        "id": 722196,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh90.jpg"
-      },
-      {
-        "id": 722199,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh93.jpg"
-      },
-      {
-        "id": 722215,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9j.jpg"
-      },
-      {
-        "id": 722217,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9l.jpg"
-      },
-      {
-        "id": 722221,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9p.jpg"
-      },
-      {
-        "id": 722193,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh8x.jpg"
-      },
-      {
-        "id": 722202,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh96.jpg"
-      },
-      {
-        "id": 722204,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh98.jpg"
-      },
-      {
-        "id": 722223,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9r.jpg"
-      },
-      {
-        "id": 722188,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh8s.jpg"
-      },
-      {
-        "id": 722191,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh8v.jpg"
-      },
-      {
-        "id": 722185,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh8p.jpg"
-      },
-      {
-        "id": 722186,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh8q.jpg"
-      },
-      {
-        "id": 722206,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9a.jpg"
-      },
-      {
-        "id": 722208,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9c.jpg"
-      },
-      {
-        "id": 722212,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9g.jpg"
-      },
-      {
-        "id": 722213,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfh9h.jpg"
-      }
-    ],
-    "summary": "Become immersed in a musical woodland fantasy world where casting a spell is as easy as playing a song. Attend classes, grow the university garden, make friends with classmates and townsfolk, and explore the island’s many oddities and mysteries in this story-driven witch academy RPG.",
-    "videos": [
-      {
-        "id": 68361,
-        "video_id": "y67ppQ6jH2Q"
-      },
-      {
-        "id": 180258,
-        "video_id": "n_SLdf8nc6E"
-      }
-    ],
-    "websites": [
-      {
-        "id": 881684,
-        "url": "https://www.youtube.com/@EastshadeStudios",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 881685,
-        "url": "https://discord.gg/acUwQzh",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 260660,
-        "url": "https://store.steampowered.com/app/1706510",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 482706,
-        "url": "https://www.twitch.tv/directory/game/Songs%20of%20Glimmerwick",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 675498,
-        "url": "https://eastshade.com/songsofglimmerwick/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 675499,
-        "url": "https://twitter.com/glimmerwick",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1127853,
-        "url": "https://en.wikipedia.org/wiki/Songs_of_Glimmerwick",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      }
-    ]
-  },
-  {
-    "id": 277846,
-    "cover": {
-      "id": 625379,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codejn.jpg"
-    },
-    "first_release_date": 1790726400,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      },
-      {
-        "id": 5,
-        "name": "Massively Multiplayer Online (MMO)"
-      }
-    ],
-    "genres": [
-      {
-        "id": 5,
-        "name": "Shooter"
-      },
-      {
-        "id": 15,
-        "name": "Strategy"
-      },
-      {
-        "id": 24,
-        "name": "Tactical"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 7,
-    "involved_companies": [
-      {
-        "id": 402460,
-        "company": {
-          "id": 76603,
-          "name": "Fenris Creations"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "EVE Vanguard",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 852137,
-        "date": 1790726400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1503817,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8cp.jpg"
-      },
-      {
-        "id": 1503818,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8cq.jpg"
-      },
-      {
-        "id": 1503824,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8cw.jpg"
-      },
-      {
-        "id": 1503826,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8cy.jpg"
-      },
-      {
-        "id": 1503816,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8co.jpg"
-      },
-      {
-        "id": 1503823,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8cv.jpg"
-      },
-      {
-        "id": 1635412,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz1w4.jpg"
-      },
-      {
-        "id": 1635413,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz1w5.jpg"
-      },
-      {
-        "id": 1503820,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8cs.jpg"
-      },
-      {
-        "id": 1503821,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8ct.jpg"
-      },
-      {
-        "id": 1635416,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz1w8.jpg"
-      },
-      {
-        "id": 1503819,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8cr.jpg"
-      },
-      {
-        "id": 1635414,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz1w6.jpg"
-      },
-      {
-        "id": 1635415,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz1w7.jpg"
-      },
-      {
-        "id": 1503822,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw8cu.jpg"
-      }
-    ],
-    "status": 2,
-    "summary": "EVE Vanguard is an upcoming sci-fi sandbox FPS where every deployment onto a hostile planet is high stakes. You fight, scavenge, and adapt in brutal warzones - and every choice leaves its mark on a player-driven universe at war.",
-    "videos": [
-      {
-        "id": 102158,
-        "video_id": "foz5YeLTe3M"
-      },
-      {
-        "id": 103026,
-        "video_id": "lJTdpYR_Ad0"
-      },
-      {
-        "id": 134088,
-        "video_id": "blAzejGtOZI"
-      }
-    ],
-    "websites": [
-      {
-        "id": 646458,
-        "url": "https://store.steampowered.com/app/1872800",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1085531,
-        "url": "https://evevanguard.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1085533,
-        "url": "https://x.com/PlayEVEVanguard",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1085534,
-        "url": "https://www.facebook.com/PlayEVEVanguard",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 1085535,
-        "url": "https://www.instagram.com/playevevanguard",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 1085536,
-        "url": "https://www.youtube.com/@playevevanguard",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1085538,
-        "url": "https://discord.gg/evevanguard",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1085537,
-        "url": "https://www.reddit.com/r/EveVanguard",
-        "type": {
-          "id": 14,
-          "type": "Subreddit"
-        }
-      },
-      {
-        "id": 1085928,
-        "url": "https://www.twitch.tv/directory/category/eve-vanguard",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      }
-    ]
-  },
-  {
-    "id": 338923,
-    "cover": {
-      "id": 449655,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9myf.jpg"
-    },
-    "first_release_date": 1790726400,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 8,
-        "name": "Platform"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 3,
-    "involved_companies": [
-      {
-        "id": 348149,
-        "company": {
-          "id": 2238,
-          "name": "Eastasiasoft"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 348150,
-        "company": {
-          "id": 26839,
-          "name": "Frozen Flame Interactive"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Okko the Exiled",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 48,
-        "name": "PlayStation 4"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      },
-      {
-        "id": 14,
-        "name": "Mac"
-      },
-      {
-        "id": 49,
-        "name": "Xbox One"
-      },
-      {
-        "id": 130,
-        "name": "Nintendo Switch"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 962650,
-        "date": 1790726400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 962651,
-        "date": 1790726400,
-        "platform": {
-          "id": 14,
-          "name": "Mac"
-        }
-      },
-      {
-        "id": 962652,
-        "date": 1830211200,
-        "platform": {
-          "id": 130,
-          "name": "Nintendo Switch"
-        }
-      },
-      {
-        "id": 962653,
-        "date": 1830211200,
-        "platform": {
-          "id": 48,
-          "name": "PlayStation 4"
-        }
-      },
-      {
-        "id": 962654,
-        "date": 1830211200,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 962655,
-        "date": 1830211200,
-        "platform": {
-          "id": 49,
-          "name": "Xbox One"
-        }
-      },
-      {
-        "id": 962656,
-        "date": 1830211200,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1500348,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5oc.jpg"
-      },
-      {
-        "id": 1500349,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5od.jpg"
-      },
-      {
-        "id": 1500350,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5oe.jpg"
-      },
-      {
-        "id": 1500351,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5of.jpg"
-      },
-      {
-        "id": 1500353,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5oh.jpg"
-      },
-      {
-        "id": 1500354,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5oi.jpg"
-      },
-      {
-        "id": 1500352,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5og.jpg"
-      },
-      {
-        "id": 1500357,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5ol.jpg"
-      },
-      {
-        "id": 1500355,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5oj.jpg"
-      },
-      {
-        "id": 1500356,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw5ok.jpg"
-      }
-    ],
-    "summary": "Okko The Exiled is an action-packed adventure, where you stomp, launch, and bash your way through Kutala, a land of demons, on a quest to defeat the demon lord Yalda and link Okko’s isolated world with the heavens.",
-    "videos": [
-      {
-        "id": 203014,
-        "video_id": "yXNFLA8acnM"
-      }
-    ],
-    "websites": [
-      {
-        "id": 725285,
-        "url": "https://x.com/FrozenFlameInt",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 725284,
-        "url": "https://store.steampowered.com/app/3479420",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1095864,
-        "url": "https://www.instagram.com/eastasiasoft/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 1095865,
-        "url": "https://bsky.app/profile/eastasiasoft.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 1095860,
-        "url": "https://www.eastasiasoft.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1095861,
-        "url": "https://www.youtube.com/@eastasiasoft/",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1095862,
-        "url": "https://facebook.com/eastasiasoft",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 1095863,
-        "url": "https://discord.com/invite/usCKC8X",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1156417,
-        "url": "https://www.gog.com/en/game/okko_the_exiled",
-        "type": {
-          "id": 17,
-          "type": "GOG"
-        }
-      }
-    ]
-  },
-  {
-    "id": 396079,
-    "cover": {
-      "id": 552045,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobtyl.jpg"
-    },
-    "first_release_date": 1790726400,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 5,
-    "name": "Cohen 1939",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 972662,
-        "date": 1790726400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1806269,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12pq5.jpg"
-      },
-      {
-        "id": 1806270,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12pq6.jpg"
-      },
-      {
-        "id": 1806271,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12pq7.jpg"
-      },
-      {
-        "id": 1806272,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12pq8.jpg"
-      },
-      {
-        "id": 1806273,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12pq9.jpg"
-      },
-      {
-        "id": 1806274,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12pqa.jpg"
-      }
-    ],
-    "summary": "\"Cohen 1939\" is a top-down shooter set in Birmingham, England in 1939. Players take on the role of a woman seeking vengeance for her murdered gangster husband . You will be immersed in classic British gangland scenes of the 1930s.",
-    "websites": [
-      {
-        "id": 1034773,
-        "url": "https://store.steampowered.com/app/3582120",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1045530,
-        "url": "https://discord.gg/2p-games-539635951513632768",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1045531,
-        "url": "https://x.com/2Pcom",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      }
-    ]
-  },
-  {
     "id": 151045,
     "cover": {
       "id": 609486,
@@ -69423,8 +67814,8 @@
   {
     "id": 321579,
     "cover": {
-      "id": 586784,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cockrk.jpg"
+      "id": 632577,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codk3l.jpg"
     },
     "first_release_date": 1793232000,
     "game_modes": [
@@ -69514,7 +67905,7 @@
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12h5g.jpg"
       }
     ],
-    "summary": "Help Hoshino bring her hometown back together in a comedic-yet-bittersweet story set in 2000s Japan! She\u0027ll face malevolent forces, uncover truths about her town, all while reconnecting with neighbors and her grandma living with dementia.\n\nBy gingham games - that\u0027s sandy powder, mogumu, and Melos Han-Tani (of Analgesic Productions)!",
+    "summary": "Talk to your neighbors to bring your hometown back together in a 5-chapter adventure. Explore a small town with a comedic-yet-bittersweet story. Get to know people to get them to RSVP to your festival, and read their 2000s-era websites on an in-game internet!\n\nBy gingham games - that\u0027s sandy powder, mogumu, and Melos Han-Tani (of Analgesic Productions)!",
     "videos": [
       {
         "id": 132111,
@@ -90816,12 +89207,26 @@
         }
       }
     ],
+    "screenshots": [
+      {
+        "id": 2003565,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16xyl.jpg"
+      },
+      {
+        "id": 2003566,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16xym.jpg"
+      }
+    ],
     "status": 3,
     "summary": "A new Digimon TCG game being developed for mobile.",
     "videos": [
       {
         "id": 143635,
         "video_id": "JaoHerGig5w"
+      },
+      {
+        "id": 204749,
+        "video_id": "hVOArd4R8PA"
       }
     ],
     "websites": [
@@ -92606,6 +91011,14 @@
           "id": 9,
           "type": "YouTube"
         }
+      },
+      {
+        "id": 1166210,
+        "url": "https://discord.gg/YzGm8q4pV",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
       }
     ]
   },
@@ -92999,6 +91412,10 @@
     ],
     "genres": [
       {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
         "id": 31,
         "name": "Adventure"
       }
@@ -93349,6 +91766,174 @@
         "type": {
           "id": 15,
           "type": "Itch"
+        }
+      }
+    ]
+  },
+  {
+    "id": 404843,
+    "cover": {
+      "id": 568695,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc6t3.jpg"
+    },
+    "first_release_date": 1796083200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 417112,
+        "company": {
+          "id": 46945,
+          "name": "Malapata Studio"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Book Nook",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      },
+      {
+        "id": 130,
+        "name": "Nintendo Switch"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 997979,
+        "date": 1796083200,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      },
+      {
+        "id": 997980,
+        "date": 1796083200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 959836,
+        "date": 1798675200,
+        "platform": {
+          "id": 130,
+          "name": "Nintendo Switch"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1851175,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odj.jpg"
+      },
+      {
+        "id": 1851177,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odl.jpg"
+      },
+      {
+        "id": 1851179,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odn.jpg"
+      },
+      {
+        "id": 1851167,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odb.jpg"
+      },
+      {
+        "id": 1851183,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odr.jpg"
+      },
+      {
+        "id": 1851185,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odt.jpg"
+      },
+      {
+        "id": 1851171,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odf.jpg"
+      },
+      {
+        "id": 1851173,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odh.jpg"
+      },
+      {
+        "id": 1851184,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13ods.jpg"
+      },
+      {
+        "id": 1851181,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odp.jpg"
+      },
+      {
+        "id": 1851169,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13odd.jpg"
+      }
+    ],
+    "summary": "Build miniature diorama scenes, piece by piece. Complete beautiful book nooks as you place furniture, decorations, and small details. Relax and enjoy the peaceful satisfaction of every detail falling into place, as you discover more about each moment in time.",
+    "videos": [
+      {
+        "id": 190802,
+        "video_id": "KNZGGyA3m5Y"
+      },
+      {
+        "id": 186709,
+        "video_id": "px8aaeYwprc"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1066231,
+        "url": "https://store.steampowered.com/app/4414620",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1092849,
+        "url": "https://x.com/malapatastudio?s\u003d11",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1092850,
+        "url": "https://www.instagram.com/malapatastudio?igsh\u003dMTJqc3c4amZrZGc0eQ%3D%3D\u0026utm_source\u003dqr",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 1092851,
+        "url": "https://discord.gg/XqnasBbt2",
+        "type": {
+          "id": 18,
+          "type": "Discord"
         }
       }
     ]
@@ -94699,7 +93284,7 @@
         "name": "Adventure"
       }
     ],
-    "hypes": 7,
+    "hypes": 8,
     "involved_companies": [
       {
         "id": 390149,
@@ -96956,6 +95541,22 @@
         }
       },
       {
+        "id": 1165927,
+        "url": "https://en.wikipedia.org/wiki/Petit_Planet",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
+        }
+      },
+      {
+        "id": 1165928,
+        "url": "https://www.reddit.com/r/PetitPlanet/",
+        "type": {
+          "id": 14,
+          "type": "Subreddit"
+        }
+      },
+      {
         "id": 1102184,
         "url": "https://apps.apple.com/us/app/petit-planet/id6776621908?platform\u003dipad",
         "type": {
@@ -97747,6 +96348,184 @@
         "type": {
           "id": 5,
           "type": "Twitter"
+        }
+      }
+    ]
+  },
+  {
+    "id": 350554,
+    "cover": {
+      "id": 615708,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod730.jpg"
+    },
+    "first_release_date": 1796601600,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 5,
+    "involved_companies": [
+      {
+        "id": 422395,
+        "company": {
+          "id": 16310,
+          "name": "ByteRockers\u0027 Games"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 326231,
+        "company": {
+          "id": 64811,
+          "name": "Positive Impact Games"
+        },
+        "developer": true,
+        "publisher": false
+      },
+      {
+        "id": 422396,
+        "company": {
+          "id": 18288,
+          "name": "Gamirror Games"
+        },
+        "developer": false,
+        "publisher": true
+      }
+    ],
+    "name": "The Regreening",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 997986,
+        "date": 1796601600,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1960719,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wf.jpg"
+      },
+      {
+        "id": 1960723,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wj.jpg"
+      },
+      {
+        "id": 1960724,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wk.jpg"
+      },
+      {
+        "id": 1960721,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wh.jpg"
+      },
+      {
+        "id": 1960722,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wi.jpg"
+      },
+      {
+        "id": 1960720,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wg.jpg"
+      }
+    ],
+    "summary": "Restore a deserted world in a cozy soilpunk simulation. Grow plants, rebuild wildlife habitats, and revive entire ecosystems. Upcycle abandoned junk into tools and decorations, befriend ancient nature spirits, and hug all the animals as you transform a forgotten world into a thriving paradise.",
+    "videos": [
+      {
+        "id": 172243,
+        "video_id": "2mTdEKG4r9k"
+      },
+      {
+        "id": 186327,
+        "video_id": "kO4bnt31VKU"
+      },
+      {
+        "id": 200614,
+        "video_id": "6mHzx38ijf4"
+      }
+    ],
+    "websites": [
+      {
+        "id": 847573,
+        "url": "https://www.instagram.com/positive_impact_games/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 820298,
+        "url": "https://www.positive-games.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 820299,
+        "url": "https://twitter.com/cozy_impact",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 820297,
+        "url": "https://store.steampowered.com/app/3419080",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 820300,
+        "url": "https://bsky.app/profile/cozy-impact.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 971049,
+        "url": "https://www.twitch.tv/directory/category/the-regreening",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 971050,
+        "url": "https://www.youtube.com/@Positive_Impact_Games",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1139591,
+        "url": "https://discord.gg/Tvvmkb4pJM",
+        "type": {
+          "id": 18,
+          "type": "Discord"
         }
       }
     ]
@@ -104377,146 +103156,6 @@
     ]
   },
   {
-    "id": 216888,
-    "cover": {
-      "id": 526097,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cob9xt.jpg"
-    },
-    "first_release_date": 1798675200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      }
-    ],
-    "genres": [
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 366460,
-        "company": {
-          "id": 72969,
-          "name": "Viktor Jonsson"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Snowtracked",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 958100,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1738703,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc119lb.jpg"
-      },
-      {
-        "id": 1738704,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc119lc.jpg"
-      },
-      {
-        "id": 1738705,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc119ld.jpg"
-      },
-      {
-        "id": 1738706,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc119le.jpg"
-      },
-      {
-        "id": 1738710,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc119li.jpg"
-      },
-      {
-        "id": 1738707,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc119lf.jpg"
-      },
-      {
-        "id": 1738708,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc119lg.jpg"
-      },
-      {
-        "id": 1738709,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc119lh.jpg"
-      }
-    ],
-    "summary": "It\u0027s a simple snow exploration game, and stickbuilder.",
-    "videos": [
-      {
-        "id": 172970,
-        "video_id": "kJziCitxaCg"
-      }
-    ],
-    "websites": [
-      {
-        "id": 310687,
-        "url": "https://store.steampowered.com/app/1909310",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 310688,
-        "url": "https://www.snowtracked.com",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 832511,
-        "url": "https://discord.gg/eDVTunqbB6",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 503066,
-        "url": "https://www.twitch.tv/directory/game/Snowtracked",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1023450,
-        "url": "https://www.youtube.com/@ViktorartSnowtracked",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      }
-    ]
-  },
-  {
     "id": 217503,
     "cover": {
       "id": 286709,
@@ -104813,6 +103452,1017 @@
         "type": {
           "id": 17,
           "type": "GOG"
+        }
+      }
+    ]
+  },
+  {
+    "id": 221667,
+    "cover": {
+      "id": 347188,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7fw4.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 16,
+        "name": "Turn-based strategy (TBS)"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 3,
+    "name": "Astromeda",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
+      },
+      {
+        "id": 130,
+        "name": "Nintendo Switch"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 837779,
+        "date": 1798675200,
+        "platform": {
+          "id": 130,
+          "name": "Nintendo Switch"
+        }
+      },
+      {
+        "id": 837780,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 837781,
+        "date": 1798675200,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1202108,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scprjw.jpg"
+      },
+      {
+        "id": 1202103,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scprjr.jpg"
+      },
+      {
+        "id": 1202106,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scprju.jpg"
+      },
+      {
+        "id": 1202105,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scprjt.jpg"
+      },
+      {
+        "id": 1202107,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scprjv.jpg"
+      },
+      {
+        "id": 1202104,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scprjs.jpg"
+      }
+    ],
+    "summary": "Astromeda is an adventure RPG, featuring unique fast-paced and turn-based battles in a mysterious, charming world. You are a human who returns to an Earth inhabited by intelligent Bacteria. Explore a rich world, befriend or fight quirky characters, and uncover the mysteries of the Bacteria race. The game is inspired by Undertale, H",
+    "videos": [
+      {
+        "id": 120988,
+        "video_id": "QOPjIerbzqs"
+      }
+    ],
+    "websites": [
+      {
+        "id": 317953,
+        "url": "https://www.youtube.com/channel/UCfNvBlahuxB9UUbNDvPte9w",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 317954,
+        "url": "https://twitter.com/astromeda_game",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 317952,
+        "url": "https://liran-kamisa.itch.io/astromeda-kickstarter-demo",
+        "type": {
+          "id": 15,
+          "type": "Itch"
+        }
+      },
+      {
+        "id": 508106,
+        "url": "https://www.twitch.tv/directory/game/Astromeda",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 658567,
+        "url": "https://discord.gg/HwyB6XM",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 594597,
+        "url": "https://store.steampowered.com/app/2560210",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 600561,
+        "url": "https://astromedagame.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      }
+    ]
+  },
+  {
+    "id": 233957,
+    "cover": {
+      "id": 283075,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co62f7.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      },
+      {
+        "id": 5,
+        "name": "Massively Multiplayer Online (MMO)"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 201791,
+        "company": {
+          "id": 43695,
+          "name": "GamePortal.co"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 201792,
+        "company": {
+          "id": 45522,
+          "name": "BandL"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Life After End",
+    "platforms": [
+      {
+        "id": 3,
+        "name": "Linux"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 892688,
+        "date": 1798675200,
+        "platform": {
+          "id": 3,
+          "name": "Linux"
+        }
+      },
+      {
+        "id": 892689,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1083162,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scn7ru.jpg"
+      },
+      {
+        "id": 1083159,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scn7rr.jpg"
+      },
+      {
+        "id": 1083160,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scn7rs.jpg"
+      },
+      {
+        "id": 1083161,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scn7rt.jpg"
+      },
+      {
+        "id": 1083163,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scn7rv.jpg"
+      },
+      {
+        "id": 1083164,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scn7rw.jpg"
+      },
+      {
+        "id": 1083165,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scn7rx.jpg"
+      },
+      {
+        "id": 1083166,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scn7ry.jpg"
+      }
+    ],
+    "summary": "Life After End is a harsh and cruel representative of the Survival Horror genre, where you have to survive in post-apocalyptic Siberia. Be prepared for harsh climatic conditions and realistic gameplay.",
+    "websites": [
+      {
+        "id": 742792,
+        "url": "https://store.epicgames.com/en-US/p/lae-1c780e",
+        "type": {
+          "id": 16,
+          "type": "Epic"
+        }
+      },
+      {
+        "id": 523346,
+        "url": "https://store.steampowered.com/app/1792390/Life_After_End",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 964325,
+        "url": "https://gpc.gameportal.co/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      }
+    ]
+  },
+  {
+    "id": 235937,
+    "cover": {
+      "id": 587939,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coclnn.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 354878,
+        "company": {
+          "id": 70708,
+          "name": "Everflux Games"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Edenfall: Legacy of the First Wardens",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 948177,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1889721,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i49.jpg"
+      },
+      {
+        "id": 1889719,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i47.jpg"
+      },
+      {
+        "id": 1889720,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i48.jpg"
+      },
+      {
+        "id": 1889722,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i4a.jpg"
+      },
+      {
+        "id": 1889727,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i4f.jpg"
+      },
+      {
+        "id": 1889728,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i4g.jpg"
+      },
+      {
+        "id": 1889729,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i4h.jpg"
+      },
+      {
+        "id": 1889723,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i4b.jpg"
+      },
+      {
+        "id": 1889724,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i4c.jpg"
+      },
+      {
+        "id": 1889725,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i4d.jpg"
+      },
+      {
+        "id": 1889726,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14i4e.jpg"
+      }
+    ],
+    "summary": "Unveil a mystical action-adventure where you shift between human, wolf, raccoon, and raven. Weave fluid combos across forms, purge corruption, and awaken the land’s lost beauty. Together with your spirit fox companion, embark on a soulbound journey of transformation, memory, and inner peace.",
+    "videos": [
+      {
+        "id": 166036,
+        "video_id": "PbzLvLL19-I"
+      },
+      {
+        "id": 165956,
+        "video_id": "z1BWeFQSOu0"
+      },
+      {
+        "id": 185628,
+        "video_id": "lK3eCrnEKWU"
+      }
+    ],
+    "websites": [
+      {
+        "id": 857384,
+        "url": "https://x.com/everfluxgames",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 857383,
+        "url": "https://discord.gg/3rM44xdUhc",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 902224,
+        "url": "https://instagram.com/everfluxgames",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 902225,
+        "url": "https://www.youtube.com/@everfluxgames",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 902223,
+        "url": "https://www.everfluxgames.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 527792,
+        "url": "https://store.steampowered.com/app/2249060",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      }
+    ]
+  },
+  {
+    "id": 239125,
+    "cover": {
+      "id": 609602,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod2de.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      }
+    ],
+    "genres": [
+      {
+        "id": 8,
+        "name": "Platform"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 33,
+        "name": "Arcade"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 314162,
+        "company": {
+          "id": 41854,
+          "name": "Frying Jelly"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Neebota: 99 Fails",
+    "platforms": [
+      {
+        "id": 169,
+        "name": "Xbox Series X|S"
+      },
+      {
+        "id": 3,
+        "name": "Linux"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 130,
+        "name": "Nintendo Switch"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 845849,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1939666,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15knm.jpg"
+      },
+      {
+        "id": 1939667,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15knn.jpg"
+      },
+      {
+        "id": 1939664,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15knk.jpg"
+      },
+      {
+        "id": 1939668,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kno.jpg"
+      },
+      {
+        "id": 1939665,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15knl.jpg"
+      }
+    ],
+    "summary": "Neebota: 99 Fails is a surreal 3D adventure with demanding 2D precision-platforming challenges. Explore Zeebo\u0027s recurring nightmare, master his changing forms, and uncover his story, with music by David Wise.",
+    "websites": [
+      {
+        "id": 726068,
+        "url": "https://store.steampowered.com/app/2164500/",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 532598,
+        "url": "https://www.twitch.tv/neebota",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 532599,
+        "url": "https://www.youtube.com/neebota",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 532600,
+        "url": "https://www.facebook.com/neebota",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 532597,
+        "url": "https://www.neebota.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 568574,
+        "url": "https://www.instagram.com/neebota/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 532601,
+        "url": "https://www.twitter.com/neebota99fails",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 532603,
+        "url": "https://discord.gg/invite/vMJYzy4HnJ",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      }
+    ]
+  },
+  {
+    "id": 240636,
+    "cover": {
+      "id": 455566,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9rim.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 2,
+        "name": "Point-and-click"
+      },
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 3,
+    "name": "Legends of Castile",
+    "platforms": [
+      {
+        "id": 3,
+        "name": "Linux"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 852053,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 852054,
+        "date": 1798675200,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      },
+      {
+        "id": 852055,
+        "date": 1798675200,
+        "platform": {
+          "id": 3,
+          "name": "Linux"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1524866,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwole.jpg"
+      },
+      {
+        "id": 1524867,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwolf.jpg"
+      },
+      {
+        "id": 1524871,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwolj.jpg"
+      },
+      {
+        "id": 1524870,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwoli.jpg"
+      },
+      {
+        "id": 1524865,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwold.jpg"
+      },
+      {
+        "id": 1524869,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwolh.jpg"
+      },
+      {
+        "id": 1524872,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwolk.jpg"
+      },
+      {
+        "id": 1524873,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwoll.jpg"
+      },
+      {
+        "id": 1524868,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwolg.jpg"
+      },
+      {
+        "id": 1525202,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scwouq.jpg"
+      }
+    ],
+    "summary": "Legends of Castile is a comic fantasy point-and-click adventure set in the historic Castile region of Spain in the 19th century. It tells the story of a village girl who must investigate the myths and legends of Castile to fulfill her dream of becoming a nun. Advance the story by solving puzzles and riddles, meeting all kinds of characters, defeating fantastic creatures with your wit, and exploring places all around Castile.",
+    "videos": [
+      {
+        "id": 149042,
+        "video_id": "9JWaThBMegw"
+      },
+      {
+        "id": 149043,
+        "video_id": "W9JYmJ2AkZo"
+      },
+      {
+        "id": 149044,
+        "video_id": "eIVBI9lNy6E"
+      }
+    ],
+    "websites": [
+      {
+        "id": 734801,
+        "url": "https://x.com/legendscastile",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 734802,
+        "url": "https://www.instagram.com/torrezno_entertainment/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 734799,
+        "url": "https://discord.gg/yC3KgcQ5Nk",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 734803,
+        "url": "https://www.facebook.com/legendsofcastile/",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 734804,
+        "url": "https://www.youtube.com/channel/UCtZ2yqZvbsp-zIZXOi2tWkg",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 743939,
+        "url": "https://bsky.app/profile/torreznoenter.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 743937,
+        "url": "https://www.abandonsocios.org/wiki/Legends_of_Castile",
+        "type": {
+          "id": 2,
+          "type": "Community Wiki"
+        }
+      },
+      {
+        "id": 743936,
+        "url": "https://torrezno-entertainment.itch.io/legends-of-castile",
+        "type": {
+          "id": 15,
+          "type": "Itch"
+        }
+      },
+      {
+        "id": 743938,
+        "url": "https://www.reddit.com/r/LegendsOfCastile/",
+        "type": {
+          "id": 14,
+          "type": "Subreddit"
+        }
+      },
+      {
+        "id": 968400,
+        "url": "https://www.twitch.tv/directory/category/legends-of-castile",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 535671,
+        "url": "https://store.steampowered.com/app/2325200",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 535672,
+        "url": "https://www.legendsofcastile.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      }
+    ]
+  },
+  {
+    "id": 240657,
+    "cover": {
+      "id": 483780,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coadac.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 410986,
+        "company": {
+          "id": 11611,
+          "name": "Carry Castle"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Midnight Horde",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 971344,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1008532,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sclm6s.jpg"
+      },
+      {
+        "id": 1008536,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sclm6w.jpg"
+      },
+      {
+        "id": 1008528,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sclm6o.jpg"
+      },
+      {
+        "id": 1008542,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sclm72.jpg"
+      },
+      {
+        "id": 1008539,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sclm6z.jpg"
+      }
+    ],
+    "summary": "Midnight Horde is a gothic horror casual action game with rogue-lite elements where you battle thousands of enemies and upgrade the castle. Discover the secrets of the castle and upgrade weapons and fortifications to keep darkness at bay.",
+    "videos": [
+      {
+        "id": 160609,
+        "video_id": "JNByueuE73g"
+      },
+      {
+        "id": 184414,
+        "video_id": "Q1k-xLkRA7A"
+      }
+    ],
+    "websites": [
+      {
+        "id": 821706,
+        "url": "https://www.facebook.com/CarryCastleGames",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 821707,
+        "url": "https://x.com/CarryCastle",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 821703,
+        "url": "https://carrycastle.se",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 821704,
+        "url": "https://discord.gg/4gf8qJYMY7",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 821705,
+        "url": "https://www.youtube.com/@carrycastle8271",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 535699,
+        "url": "https://store.steampowered.com/app/864170",
+        "type": {
+          "id": 13,
+          "type": "Steam"
         }
       }
     ]
