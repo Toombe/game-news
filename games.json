@@ -7186,6 +7186,362 @@
     ]
   },
   {
+    "id": 142941,
+    "cover": {
+      "id": 126608,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co2pow.jpg"
+    },
+    "first_release_date": 1670889600,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 3,
+    "involved_companies": [
+      {
+        "id": 198752,
+        "company": {
+          "id": 5040,
+          "name": "tinyBuild"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 198753,
+        "company": {
+          "id": 31794,
+          "name": "niceplay games"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Potion Craft",
+    "platforms": [
+      {
+        "id": 169,
+        "name": "Xbox Series X|S"
+      },
+      {
+        "id": 48,
+        "name": "PlayStation 4"
+      },
+      {
+        "id": 34,
+        "name": "Android"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 39,
+        "name": "iOS"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
+      },
+      {
+        "id": 49,
+        "name": "Xbox One"
+      },
+      {
+        "id": 130,
+        "name": "Nintendo Switch"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 460917,
+        "date": 1685491200,
+        "platform": {
+          "id": 48,
+          "name": "PlayStation 4"
+        }
+      },
+      {
+        "id": 545480,
+        "date": 1702339200,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      },
+      {
+        "id": 767734,
+        "date": 1702339200,
+        "platform": {
+          "id": 130,
+          "name": "Nintendo Switch"
+        }
+      },
+      {
+        "id": 518808,
+        "date": 1670889600,
+        "platform": {
+          "id": 49,
+          "name": "Xbox One"
+        }
+      },
+      {
+        "id": 591523,
+        "date": 1632182400,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 518809,
+        "date": 1670889600,
+        "platform": {
+          "id": 169,
+          "name": "Xbox Series X|S"
+        }
+      },
+      {
+        "id": 591524,
+        "date": 1670889600,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 954108,
+        "date": 1800144000,
+        "platform": {
+          "id": 39,
+          "name": "iOS"
+        }
+      },
+      {
+        "id": 1002461,
+        "platform": {
+          "id": 34,
+          "name": "Android"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 421808,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc91gw.jpg"
+      },
+      {
+        "id": 421810,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc91gy.jpg"
+      },
+      {
+        "id": 421813,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc91h1.jpg"
+      },
+      {
+        "id": 421815,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc91h3.jpg"
+      },
+      {
+        "id": 421811,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc91gz.jpg"
+      },
+      {
+        "id": 421812,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc91h0.jpg"
+      },
+      {
+        "id": 421809,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc91gx.jpg"
+      },
+      {
+        "id": 421814,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc91h2.jpg"
+      }
+    ],
+    "summary": "Potion Craft is an alchemist simulator where you physically interact with your tools and ingredients to brew potions. You\u0027re in full control of the whole shop: invent new recipes, attract customers and experiment to your heart\u0027s content. Just remember: the whole town is counting on you.",
+    "videos": [
+      {
+        "id": 50781,
+        "video_id": "_sPy_djUs7E"
+      },
+      {
+        "id": 69951,
+        "video_id": "JZeJsJevF8Q"
+      },
+      {
+        "id": 77174,
+        "video_id": "r3ocIRakjTg"
+      }
+    ],
+    "websites": [
+      {
+        "id": 829430,
+        "url": "https://store.playstation.com/en-us/concept/10005918",
+        "type": {
+          "id": 23,
+          "type": "Playstation"
+        }
+      },
+      {
+        "id": 829431,
+        "url": "https://www.nintendo.com/store/products/potion-craft-alchemist-simulator-switch/",
+        "type": {
+          "id": 24,
+          "type": "Nintendo"
+        }
+      },
+      {
+        "id": 658010,
+        "url": "https://en.wikipedia.org/wiki/Potion_Craft",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
+        }
+      },
+      {
+        "id": 169367,
+        "url": "https://www.potioncraft.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 451859,
+        "url": "https://www.twitch.tv/directory/game/Potion%20Craft",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 515826,
+        "url": "https://store.epicgames.com/en-US/p/potion-craft-7656a2",
+        "type": {
+          "id": 16,
+          "type": "Epic"
+        }
+      },
+      {
+        "id": 167765,
+        "url": "https://store.steampowered.com/app/1210320/Potion_Craft_Alchemist_Simulator",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 195432,
+        "url": "https://www.gog.com/game/potion_craft_alchemist_simulator",
+        "type": {
+          "id": 17,
+          "type": "GOG"
+        }
+      },
+      {
+        "id": 517147,
+        "url": "https://www.youtube.com/playlist?list\u003dPL4nWU0IcZ3khwnAEAHoQwmrCKVm7gfcMC",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 169369,
+        "url": "https://twitter.com/potioncraftgame",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 169368,
+        "url": "https://www.facebook.com/potioncraftgame",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 169370,
+        "url": "https://www.instagram.com/potioncraftgame",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 169371,
+        "url": "https://discord.gg/invite/yrA5aG7z2f",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 169372,
+        "url": "https://www.reddit.com/r/PotionCraft",
+        "type": {
+          "id": 14,
+          "type": "Subreddit"
+        }
+      },
+      {
+        "id": 658009,
+        "url": "https://potion-craft.fandom.com/wiki/Potion_Craft_Wiki",
+        "type": {
+          "id": 2,
+          "type": "Community Wiki"
+        }
+      },
+      {
+        "id": 1097264,
+        "url": "https://apps.apple.com/us/app/potion-craft/id1481379939",
+        "type": {
+          "id": 10,
+          "type": "App Store (iPhone)"
+        }
+      },
+      {
+        "id": 1097262,
+        "url": "https://apps.apple.com/us/app/potion-craft/id1481379939",
+        "type": {
+          "id": 11,
+          "type": "App Store (iPad)"
+        }
+      },
+      {
+        "id": 1097263,
+        "url": "https://play.google.com/store/apps/details?id\u003dcom.niceplaygames.PotionCraft",
+        "type": {
+          "id": 12,
+          "type": "Google Play"
+        }
+      }
+    ]
+  },
+  {
     "id": 132181,
     "cover": {
       "id": 295056,
@@ -8442,8 +8798,8 @@
   {
     "id": 151467,
     "cover": {
-      "id": 562394,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc1y2.jpg"
+      "id": 646191,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codulr.jpg"
     },
     "first_release_date": 1702512000,
     "game_modes": [
@@ -8569,6 +8925,50 @@
     ],
     "screenshots": [
       {
+        "id": 2008774,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171za.jpg"
+      },
+      {
+        "id": 2008771,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z7.jpg"
+      },
+      {
+        "id": 2008768,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z4.jpg"
+      },
+      {
+        "id": 2008773,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z9.jpg"
+      },
+      {
+        "id": 2008766,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z2.jpg"
+      },
+      {
+        "id": 2008764,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z0.jpg"
+      },
+      {
+        "id": 2008767,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z3.jpg"
+      },
+      {
+        "id": 2008769,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z5.jpg"
+      },
+      {
+        "id": 2008770,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z6.jpg"
+      },
+      {
+        "id": 2008772,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z8.jpg"
+      },
+      {
+        "id": 2008765,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc171z1.jpg"
+      },
+      {
         "id": 485947,
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/scaeyj.jpg"
       },
@@ -8623,14 +9023,6 @@
     ],
     "websites": [
       {
-        "id": 792698,
-        "url": "https://www.nintendo.com/store/products/palia-switch/",
-        "type": {
-          "id": 24,
-          "type": "Nintendo"
-        }
-      },
-      {
         "id": 458852,
         "url": "https://www.twitch.tv/directory/game/Palia",
         "type": {
@@ -8663,14 +9055,6 @@
         }
       },
       {
-        "id": 184735,
-        "url": "https://www.facebook.com/Play-Palia-110922784524121",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
         "id": 184738,
         "url": "https://discord.gg/playpalia",
         "type": {
@@ -8679,35 +9063,11 @@
         }
       },
       {
-        "id": 614517,
-        "url": "https://en.wikipedia.org/wiki/Palia_(video_game)",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      },
-      {
-        "id": 184736,
-        "url": "https://twitter.com/playPalia",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
         "id": 586137,
         "url": "https://palia.wiki.gg/",
         "type": {
           "id": 2,
           "type": "Community Wiki"
-        }
-      },
-      {
-        "id": 590622,
-        "url": "https://www.reddit.com/r/Palia/",
-        "type": {
-          "id": 14,
-          "type": "Subreddit"
         }
       },
       {
@@ -8732,6 +9092,38 @@
         "type": {
           "id": 9,
           "type": "YouTube"
+        }
+      },
+      {
+        "id": 1169938,
+        "url": "https://www.nintendo.com/us/store/products/palia-switch/",
+        "type": {
+          "id": 24,
+          "type": "Nintendo"
+        }
+      },
+      {
+        "id": 1169939,
+        "url": "https://x.com/playPalia",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1169941,
+        "url": "https://en.wikipedia.org/wiki/Palia",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
+        }
+      },
+      {
+        "id": 1169942,
+        "url": "https://www.reddit.com/r/Palia",
+        "type": {
+          "id": 14,
+          "type": "Subreddit"
         }
       }
     ]
@@ -12474,8 +12866,8 @@
   {
     "id": 208417,
     "cover": {
-      "id": 596315,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocs4b.jpg"
+      "id": 646269,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codunx.jpg"
     },
     "first_release_date": 1727308800,
     "game_modes": [
@@ -18558,16 +18950,16 @@
     "hypes": 3,
     "involved_companies": [
       {
-        "id": 324062,
+        "id": 431720,
         "company": {
           "id": 64028,
           "name": "Dansan Digital"
         },
-        "developer": true,
+        "developer": false,
         "publisher": true
       },
       {
-        "id": 428249,
+        "id": 431721,
         "company": {
           "id": 64028,
           "name": "Dansan Digital"
@@ -18576,7 +18968,7 @@
         "publisher": false
       },
       {
-        "id": 428250,
+        "id": 431722,
         "company": {
           "id": 2478,
           "name": "Surprise Attack Games"
@@ -18594,6 +18986,10 @@
       {
         "id": 6,
         "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
       }
     ],
     "release_dates": [
@@ -18603,6 +18999,14 @@
         "platform": {
           "id": 6,
           "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1002139,
+        "date": 1796774400,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
         }
       },
       {
@@ -18706,6 +19110,14 @@
         "type": {
           "id": 13,
           "type": "Steam"
+        }
+      },
+      {
+        "id": 1169976,
+        "url": "https://store.playstation.com/en-us/concept/10020079/",
+        "type": {
+          "id": 23,
+          "type": "Playstation"
         }
       },
       {
@@ -24764,246 +25176,6 @@
         "type": {
           "id": 22,
           "type": "Xbox"
-        }
-      }
-    ]
-  },
-  {
-    "id": 117297,
-    "cover": {
-      "id": 607568,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod0sw.jpg"
-    },
-    "first_release_date": 1763424000,
-    "game_modes": [
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      },
-      {
-        "id": 5,
-        "name": "Massively Multiplayer Online (MMO)"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 17,
-    "involved_companies": [
-      {
-        "id": 411762,
-        "company": {
-          "id": 21831,
-          "name": "NC"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Aion 2",
-    "platforms": [
-      {
-        "id": 34,
-        "name": "Android"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 39,
-        "name": "iOS"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 966900,
-        "date": 1763424000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 966901,
-        "date": 1790726400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 966902,
-        "date": 1789689600,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 961130,
-        "date": 1763424000,
-        "platform": {
-          "id": 39,
-          "name": "iOS"
-        }
-      },
-      {
-        "id": 961129,
-        "date": 1763424000,
-        "platform": {
-          "id": 34,
-          "name": "Android"
-        }
-      },
-      {
-        "id": 957296,
-        "date": 1791158400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1542648,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx2bc.jpg"
-      },
-      {
-        "id": 1542650,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx2be.jpg"
-      },
-      {
-        "id": 1542649,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx2bd.jpg"
-      },
-      {
-        "id": 1542651,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx2bf.jpg"
-      }
-    ],
-    "summary": "Aion 2 is the only MMORPG built around a world where the sky is the battlefield. Choose your faction, ascend as a Daeva, and fight a faction war across a world 36 times larger than the original.",
-    "videos": [
-      {
-        "id": 151893,
-        "video_id": "Y0OrNb7SJx0"
-      },
-      {
-        "id": 151894,
-        "video_id": "dUKD-0schz0"
-      },
-      {
-        "id": 194082,
-        "video_id": "Gz6zVBnXtKM"
-      },
-      {
-        "id": 186530,
-        "video_id": "IZ_zw2GksRY"
-      },
-      {
-        "id": 195199,
-        "video_id": "eDeC7XvvCZ4"
-      },
-      {
-        "id": 195200,
-        "video_id": "PSTwX4orhAs"
-      },
-      {
-        "id": 193968,
-        "video_id": "FGZHZGvQNLE"
-      }
-    ],
-    "websites": [
-      {
-        "id": 919871,
-        "url": "https://play.google.com/store/apps/details?id\u003dcom.ncsoft.aion2\u0026hl\u003den_US",
-        "type": {
-          "id": 12,
-          "type": "Google Play"
-        }
-      },
-      {
-        "id": 801831,
-        "url": "https://aion2.plaync.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 801832,
-        "url": "https://www.youtube.com/@aion2",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 434762,
-        "url": "https://www.twitch.tv/directory/game/Aion%202",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1120004,
-        "url": "https://apps.apple.com/tw/app/aion2/id6747883964",
-        "type": {
-          "id": 10,
-          "type": "App Store (iPhone)"
-        }
-      },
-      {
-        "id": 1065352,
-        "url": "https://store.steampowered.com/app/3393110",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1065707,
-        "url": "https://discord.gg/aion2official",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1065708,
-        "url": "https://x.com/Aion2Official",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1065709,
-        "url": "https://www.instagram.com/aion2official",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 1065710,
-        "url": "https://www.facebook.com/aion2official/",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
         }
       }
     ]
@@ -39505,7 +39677,7 @@
     "hypes": 4,
     "involved_companies": [
       {
-        "id": 419132,
+        "id": 431717,
         "company": {
           "id": 26764,
           "name": "Glowstick Entertainment"
@@ -39514,7 +39686,7 @@
         "publisher": true
       },
       {
-        "id": 419131,
+        "id": 431718,
         "company": {
           "id": 28936,
           "name": "Bark Bark Games"
@@ -39530,8 +39702,16 @@
         "name": "Xbox Series X|S"
       },
       {
+        "id": 48,
+        "name": "PlayStation 4"
+      },
+      {
         "id": 6,
         "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
       },
       {
         "id": 49,
@@ -40309,211 +40489,6 @@
         "type": {
           "id": 18,
           "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
-    "id": 280750,
-    "cover": {
-      "id": 351547,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7j97.jpg"
-    },
-    "first_release_date": 1791158400,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 10,
-        "name": "Racing"
-      },
-      {
-        "id": 13,
-        "name": "Simulator"
-      },
-      {
-        "id": 14,
-        "name": "Sport"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      },
-      {
-        "id": 33,
-        "name": "Arcade"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 244854,
-        "company": {
-          "id": 51603,
-          "name": "Toasterface Games"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Pedal Rebel VR",
-    "platforms": [
-      {
-        "id": 386,
-        "name": "Meta Quest 2"
-      },
-      {
-        "id": 163,
-        "name": "SteamVR"
-      },
-      {
-        "id": 471,
-        "name": "Meta Quest 3"
-      },
-      {
-        "id": 384,
-        "name": "Oculus Quest"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 769471,
-        "date": 1752192000,
-        "platform": {
-          "id": 386,
-          "name": "Meta Quest 2"
-        }
-      },
-      {
-        "id": 769472,
-        "date": 1752192000,
-        "platform": {
-          "id": 163,
-          "name": "SteamVR"
-        }
-      },
-      {
-        "id": 927761,
-        "date": 1791158400,
-        "platform": {
-          "id": 386,
-          "name": "Meta Quest 2"
-        }
-      },
-      {
-        "id": 927762,
-        "date": 1791158400,
-        "platform": {
-          "id": 163,
-          "name": "SteamVR"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1212109,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpz9p.jpg"
-      },
-      {
-        "id": 1212110,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpz9q.jpg"
-      },
-      {
-        "id": 1212111,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpz9r.jpg"
-      }
-    ],
-    "status": 2,
-    "summary": "Pedal Rebel VR is a adrenaline-pumping cyberpunk motorbike street racing game that completely transforms any exercise bike and any VR headset into an immersive racing experience!",
-    "videos": [
-      {
-        "id": 103522,
-        "video_id": "aPT0YL_tfec"
-      },
-      {
-        "id": 155767,
-        "video_id": "oqJPREB0Zk8"
-      },
-      {
-        "id": 187632,
-        "video_id": "dMFihHvhsBw"
-      }
-    ],
-    "websites": [
-      {
-        "id": 603681,
-        "url": "https://twitter.com/PedalRebelVR",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 603682,
-        "url": "https://www.instagram.com/pedalrebelvr/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 684360,
-        "url": "https://store.steampowered.com/app/2909380",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 603677,
-        "url": "https://pedalrebelvr.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 603678,
-        "url": "https://www.twitch.tv/arvock_12",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 603680,
-        "url": "https://www.facebook.com/pedalrebelvr",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 603679,
-        "url": "https://www.youtube.com/@pedalrebelvr",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 603683,
-        "url": "https://discord.gg/puewSKymQH",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1070037,
-        "url": "https://www.meta.com/en-us/experiences/pedal-rebel/8490249061006009/",
-        "type": {
-          "id": 25,
-          "type": "Meta"
         }
       }
     ]
@@ -92249,6 +92224,14 @@
         }
       },
       {
+        "id": 1170174,
+        "url": "https://discord.gg/squareenix",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
         "id": 1060659,
         "url": "https://dragon-quest.org/w/index.php?title\u003dDragon_Quest_Monsters:_The_Withered_World",
         "type": {
@@ -93870,6 +93853,14 @@
           "id": 22,
           "type": "Xbox"
         }
+      },
+      {
+        "id": 1169818,
+        "url": "https://store.playstation.com/en-us/concept/10021026",
+        "type": {
+          "id": 23,
+          "type": "Playstation"
+        }
       }
     ]
   },
@@ -94230,8 +94221,8 @@
   {
     "id": 370095,
     "cover": {
-      "id": 492543,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coak1r.jpg"
+      "id": 646181,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codulh.jpg"
     },
     "first_release_date": 1796342400,
     "game_modes": [
@@ -94482,6 +94473,118 @@
         "type": {
           "id": 16,
           "type": "Epic"
+        }
+      }
+    ]
+  },
+  {
+    "id": 399767,
+    "cover": {
+      "id": 560366,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc0dq.jpg"
+    },
+    "first_release_date": 1796342400,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      }
+    ],
+    "genres": [
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 25,
+        "name": "Hack and slash/Beat \u0027em up"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      }
+    ],
+    "hypes": 2,
+    "name": "AetherCycle",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 999951,
+        "date": 1796342400,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1824766,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc133zy.jpg"
+      },
+      {
+        "id": 1824767,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc133zz.jpg"
+      },
+      {
+        "id": 1824765,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc133zx.jpg"
+      },
+      {
+        "id": 1824768,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13400.jpg"
+      },
+      {
+        "id": 1824762,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc133zu.jpg"
+      },
+      {
+        "id": 1824763,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc133zv.jpg"
+      },
+      {
+        "id": 1824764,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc133zw.jpg"
+      }
+    ],
+    "status": 4,
+    "summary": "AetherCycle is a first-person action RPG featuring fast-paced combat, character leveling, abilities, and loot-driven gear progression. Explore a vast world, conquer dungeons, and grow stronger solo or in co-op as the Cycle reshapes the world.",
+    "websites": [
+      {
+        "id": 1084790,
+        "url": "https://discord.gg/FmgzY2p6wh",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1084791,
+        "url": "https://www.youtube.com/@DEEPINTERACTIVELTD",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1167988,
+        "url": "https://store.steampowered.com/app/4504970",
+        "type": {
+          "id": 13,
+          "type": "Steam"
         }
       }
     ]
@@ -98344,6 +98447,138 @@
         "type": {
           "id": 8,
           "type": "Instagram"
+        }
+      }
+    ]
+  },
+  {
+    "id": 431321,
+    "cover": {
+      "id": 627489,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codg69.jpg"
+    },
+    "first_release_date": 1796860800,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 14,
+        "name": "Sport"
+      },
+      {
+        "id": 33,
+        "name": "Arcade"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 429713,
+        "company": {
+          "id": 28547,
+          "name": "PWNED Studio"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "MVP Career: Golf",
+    "platforms": [
+      {
+        "id": 386,
+        "name": "Meta Quest 2"
+      },
+      {
+        "id": 471,
+        "name": "Meta Quest 3"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 996183,
+        "date": 1796860800,
+        "platform": {
+          "id": 471,
+          "name": "Meta Quest 3"
+        }
+      },
+      {
+        "id": 996184,
+        "date": 1796860800,
+        "platform": {
+          "id": 386,
+          "name": "Meta Quest 2"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1999413,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16ur9.jpg"
+      },
+      {
+        "id": 1999414,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16ura.jpg"
+      },
+      {
+        "id": 1999411,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16ur7.jpg"
+      },
+      {
+        "id": 1999412,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16ur8.jpg"
+      }
+    ],
+    "summary": "MVP Career: Golf is an immersive virtual reality golf game that combines competitive gameplay, career progression, and social multiplayer into a dynamic golfing experience. Start as an aspiring golfer and build your reputation through an in-depth career mode, competing in events, improving your skills, and working your way toward becoming a golf legend.\n\nExperience dynamic driving ranges, randomized course layouts, miniature golf, putting challenges, ranked competition, and multiplayer gameplay. With changing targets and course configurations, every session presents new opportunities to master your swing and challenge your abilities.",
+    "videos": [
+      {
+        "id": 204368,
+        "video_id": "qy1hi7JyjEQ"
+      },
+      {
+        "id": 204369,
+        "video_id": "7jV3AXVAuR8"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1163675,
+        "url": "https://www.meta.com/en-us/experiences/mvp-career-golf/1454161151109870/",
+        "type": {
+          "id": 25,
+          "type": "Meta"
+        }
+      },
+      {
+        "id": 1163676,
+        "url": "https://mvpcareer.com/golf",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 1163677,
+        "url": "https://discord.gg/pUEMYF2AFJ",
+        "type": {
+          "id": 18,
+          "type": "Discord"
         }
       }
     ]
@@ -104102,207 +104337,6 @@
         "type": {
           "id": 13,
           "type": "Steam"
-        }
-      }
-    ]
-  },
-  {
-    "id": 250031,
-    "cover": {
-      "id": 303297,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6i0x.jpg"
-    },
-    "first_release_date": 1798675200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 8,
-        "name": "Platform"
-      },
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 3,
-    "involved_companies": [
-      {
-        "id": 215336,
-        "company": {
-          "id": 32086,
-          "name": "Christophe Galati"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 235452,
-        "company": {
-          "id": 50429,
-          "name": "Deneos"
-        },
-        "developer": false,
-        "publisher": true
-      }
-    ],
-    "name": "Tako no Himitsu: Ocean of Secrets",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 130,
-        "name": "Nintendo Switch"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 747287,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 747288,
-        "date": 1798675200,
-        "platform": {
-          "id": 130,
-          "name": "Nintendo Switch"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1053889,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6p.jpg"
-      },
-      {
-        "id": 1053890,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6q.jpg"
-      },
-      {
-        "id": 1053891,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6r.jpg"
-      },
-      {
-        "id": 1053892,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6s.jpg"
-      },
-      {
-        "id": 1053893,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6t.jpg"
-      },
-      {
-        "id": 1053894,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6u.jpg"
-      },
-      {
-        "id": 1053895,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6v.jpg"
-      },
-      {
-        "id": 1053896,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6w.jpg"
-      },
-      {
-        "id": 1053897,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6x.jpg"
-      },
-      {
-        "id": 1053898,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scml6y.jpg"
-      }
-    ],
-    "summary": "Tako no Himitsu: Ocean of Secrets is an indie Action RPG made as a tribute to the Game Boy Advance era of gaming. A spiritual successor to Save me Mr Tako, play in a world where Octopuses were erased from history.",
-    "videos": [
-      {
-        "id": 89636,
-        "video_id": "1OSjg_zyKb8"
-      },
-      {
-        "id": 131779,
-        "video_id": "CPNuTy0fmh0"
-      },
-      {
-        "id": 151543,
-        "video_id": "XkHYhPsGFG8"
-      }
-    ],
-    "websites": [
-      {
-        "id": 793239,
-        "url": "https://www.facebook.com/chrisDeneos",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 793237,
-        "url": "https://bsky.app/profile/deneosproduction.com",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 793238,
-        "url": "https://www.instagram.com/chrisdeneos/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 551923,
-        "url": "https://store.steampowered.com/app/2357380/Tako_no_Himitsu_Ocean_of_Secrets/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 551925,
-        "url": "https://twitter.com/DeneosGames",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 551924,
-        "url": "https://www.deneosproduction.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 551926,
-        "url": "https://discord.gg/3628JbhN",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 688444,
-        "url": "https://www.youtube.com/@DeneosGames",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
         }
       }
     ]
