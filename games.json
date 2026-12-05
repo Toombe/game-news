@@ -1517,6 +1517,14 @@
         }
       },
       {
+        "id": 1170267,
+        "url": "https://discord.gg/squareenix",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
         "id": 1069658,
         "url": "https://www.nintendo.com/us/store/products/kingdom-hearts-hd-2-8-final-chapter-prologue-switch-2/",
         "type": {
@@ -8216,281 +8224,6 @@
     ]
   },
   {
-    "id": 144040,
-    "cover": {
-      "id": 322831,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6x3j.jpg"
-    },
-    "first_release_date": 1694044800,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 8,
-    "involved_companies": [
-      {
-        "id": 120017,
-        "company": {
-          "id": 24841,
-          "name": "Applibot, Inc"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 254319,
-        "company": {
-          "id": 26,
-          "name": "Square Enix"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 254320,
-        "company": {
-          "id": 45304,
-          "name": "Square Enix Creative Business Unit I"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 365725,
-        "company": {
-          "id": 72234,
-          "name": "Square Enix Creative Studio 1"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Final Fantasy VII: Ever Crisis",
-    "platforms": [
-      {
-        "id": 34,
-        "name": "Android"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 39,
-        "name": "iOS"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 512141,
-        "date": 1694044800,
-        "platform": {
-          "id": 34,
-          "name": "Android"
-        }
-      },
-      {
-        "id": 540559,
-        "date": 1701907200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 512142,
-        "date": 1694044800,
-        "platform": {
-          "id": 39,
-          "name": "iOS"
-        }
-      },
-      {
-        "id": 940232,
-        "date": 1791244800,
-        "platform": {
-          "id": 34,
-          "name": "Android"
-        }
-      },
-      {
-        "id": 940233,
-        "date": 1791244800,
-        "platform": {
-          "id": 39,
-          "name": "iOS"
-        }
-      },
-      {
-        "id": 940234,
-        "date": 1791244800,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1113808,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnvf4.jpg"
-      },
-      {
-        "id": 1113806,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnvf2.jpg"
-      },
-      {
-        "id": 714408,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfb8o.jpg"
-      },
-      {
-        "id": 714409,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfb8p.jpg"
-      },
-      {
-        "id": 714410,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfb8q.jpg"
-      },
-      {
-        "id": 714407,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scfb8n.jpg"
-      },
-      {
-        "id": 1113807,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnvf3.jpg"
-      }
-    ],
-    "summary": "Final Fantasy VII: Ever Crisis is a mobile game covering the whole FFVII timeline by splitting each story into short chapters focused on important moments using animated cutscenes, some with conversation options, followed by a battle.\n\nRelive the most memorable moments from FFVII and experience the journey of a young hero Sephiroth.\n\nExperience both classic and new stories within the FFVII universe presented in a retro-style look combined with modern, beautifully rendered graphics, that’s easily accessible on the go. Team up your favorite characters and customize each one with iconic gear and weapons to defeat powerful opponents in Solo or Co-op battle mode.",
-    "videos": [
-      {
-        "id": 46041,
-        "video_id": "j6ZDKZfr-i0"
-      },
-      {
-        "id": 70246,
-        "video_id": "5qsZLMXm5-0"
-      },
-      {
-        "id": 95512,
-        "video_id": "afTX-30KkaE"
-      },
-      {
-        "id": 96876,
-        "video_id": "8u3lJUgkFrE"
-      }
-    ],
-    "websites": [
-      {
-        "id": 580419,
-        "url": "http://itunes.apple.com/us/app/id1536905430#?platform\u003dipad",
-        "type": {
-          "id": 11,
-          "type": "App Store (iPad)"
-        }
-      },
-      {
-        "id": 563190,
-        "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII:_Ever_Crisis",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      },
-      {
-        "id": 735506,
-        "url": "https://www.youtube.com/@squareenixna/",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 452603,
-        "url": "https://www.twitch.tv/directory/game/Final%20Fantasy%20VII:%20Ever%20Crisis",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 563187,
-        "url": "https://en.ffviiec.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 537997,
-        "url": "https://www.reddit.com/r/FF_VII_Ever_Crisis/",
-        "type": {
-          "id": 14,
-          "type": "Subreddit"
-        }
-      },
-      {
-        "id": 563185,
-        "url": "https://play.google.com/store/apps/details?id\u003dcom.square_enix.android_googleplay.ff7ecww",
-        "type": {
-          "id": 12,
-          "type": "Google Play"
-        }
-      },
-      {
-        "id": 563188,
-        "url": "https://www.facebook.com/FinalFantasyVIIEC",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 598032,
-        "url": "https://store.steampowered.com/app/2484110/FINAL_FANTASY_VII_EVER_CRISIS/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 563189,
-        "url": "https://twitter.com/FFVII_EC_EN",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 563186,
-        "url": "https://apps.apple.com/us/app/id1536905430",
-        "type": {
-          "id": 10,
-          "type": "App Store (iPhone)"
-        }
-      }
-    ]
-  },
-  {
     "id": 143061,
     "cover": {
       "id": 253777,
@@ -12581,289 +12314,6 @@
     ]
   },
   {
-    "id": 287849,
-    "cover": {
-      "id": 399065,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8jx5.jpg"
-    },
-    "first_release_date": 1727136000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 8,
-        "name": "Platform"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 24,
-    "involved_companies": [
-      {
-        "id": 277664,
-        "company": {
-          "id": 20455,
-          "name": "Purple Lamp Studios"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 277665,
-        "company": {
-          "id": 10075,
-          "name": "THQ Nordic"
-        },
-        "developer": false,
-        "publisher": true
-      }
-    ],
-    "name": "Epic Mickey: Rebrushed",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 48,
-        "name": "PlayStation 4"
-      },
-      {
-        "id": 508,
-        "name": "Nintendo Switch 2"
-      },
-      {
-        "id": 34,
-        "name": "Android"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 39,
-        "name": "iOS"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      },
-      {
-        "id": 49,
-        "name": "Xbox One"
-      },
-      {
-        "id": 130,
-        "name": "Nintendo Switch"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 608079,
-        "date": 1727136000,
-        "platform": {
-          "id": 130,
-          "name": "Nintendo Switch"
-        }
-      },
-      {
-        "id": 608080,
-        "date": 1727136000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 608081,
-        "date": 1727136000,
-        "platform": {
-          "id": 48,
-          "name": "PlayStation 4"
-        }
-      },
-      {
-        "id": 608082,
-        "date": 1727136000,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 608083,
-        "date": 1727136000,
-        "platform": {
-          "id": 49,
-          "name": "Xbox One"
-        }
-      },
-      {
-        "id": 608084,
-        "date": 1727136000,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 890674,
-        "date": 1791244800,
-        "platform": {
-          "id": 508,
-          "name": "Nintendo Switch 2"
-        }
-      },
-      {
-        "id": 951051,
-        "platform": {
-          "id": 34,
-          "name": "Android"
-        }
-      },
-      {
-        "id": 951050,
-        "platform": {
-          "id": 39,
-          "name": "iOS"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1245501,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scqp19.jpg"
-      },
-      {
-        "id": 1245530,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scqp22.jpg"
-      },
-      {
-        "id": 1245532,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scqp24.jpg"
-      },
-      {
-        "id": 1245500,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scqp18.jpg"
-      },
-      {
-        "id": 1245527,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scqp1z.jpg"
-      },
-      {
-        "id": 1245528,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scqp20.jpg"
-      },
-      {
-        "id": 1245529,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scqp21.jpg"
-      },
-      {
-        "id": 1245531,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scqp23.jpg"
-      },
-      {
-        "id": 1245499,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scqp17.jpg"
-      }
-    ],
-    "summary": "Embark on a magical journey in Disney Epic Mickey: Rebrushed! Shape your adventure with the stroke of a brush and transform Wasteland as Mickey Mouse in this beautifully recreated 3D platformer.",
-    "videos": [
-      {
-        "id": 117322,
-        "video_id": "M3UPoTalv4A"
-      },
-      {
-        "id": 107622,
-        "video_id": "EF4XVQ0d5kk"
-      },
-      {
-        "id": 121491,
-        "video_id": "R_ZFP4sDsYk"
-      }
-    ],
-    "websites": [
-      {
-        "id": 616384,
-        "url": "https://store.steampowered.com/app/1522160/Disney_Epic_Mickey_Rebrushed/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 853010,
-        "url": "https://store.playstation.com/en-us/concept/10008074",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 820244,
-        "url": "https://discord.gg/thqnordic",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 853011,
-        "url": "https://www.nintendo.com/us/store/products/disney-epic-mickey-rebrushed-switch/",
-        "type": {
-          "id": 24,
-          "type": "Nintendo"
-        }
-      },
-      {
-        "id": 648232,
-        "url": "https://www.gog.com/en/game/disney_epic_mickey_rebrushed?cjdata\u003dMXxZfDB8WXww\u0026utm_campaign\u003dcj\u0026utm_medium\u003daffiliate\u0026utm_source\u003dcj\u0026r\u003dtrue",
-        "type": {
-          "id": 17,
-          "type": "GOG"
-        }
-      },
-      {
-        "id": 688759,
-        "url": "https://www.twitch.tv/directory/category/epic-mickey-rebrushed",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 616385,
-        "url": "https://epicmickey.thqnordic.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1084587,
-        "url": "https://www.xbox.com/en-us/games/store/disney-epic-mickey-rebrushed/9nhf463jc2hl",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 1084588,
-        "url": "https://epicmickey.fandom.com/wiki/Epic_Mickey:_Rebrushed",
-        "type": {
-          "id": 2,
-          "type": "Community Wiki"
-        }
-      }
-    ]
-  },
-  {
     "id": 208417,
     "cover": {
       "id": 646269,
@@ -16218,6 +15668,274 @@
         "type": {
           "id": 18,
           "type": "Discord"
+        }
+      }
+    ]
+  },
+  {
+    "id": 324225,
+    "cover": {
+      "id": 425328,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co946o.jpg"
+    },
+    "first_release_date": 1741305600,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 15,
+        "name": "Strategy"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 33,
+        "name": "Arcade"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 316179,
+        "company": {
+          "id": 60156,
+          "name": "MogDogBlog Productions"
+        },
+        "developer": true,
+        "publisher": true
+      },
+      {
+        "id": 428785,
+        "company": {
+          "id": 28573,
+          "name": "PolyCrunch Games"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 428784,
+        "company": {
+          "id": 60156,
+          "name": "MogDogBlog Productions"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Nubby\u0027s Number Factory",
+    "platforms": [
+      {
+        "id": 169,
+        "name": "Xbox Series X|S"
+      },
+      {
+        "id": 48,
+        "name": "PlayStation 4"
+      },
+      {
+        "id": 34,
+        "name": "Android"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 39,
+        "name": "iOS"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
+      },
+      {
+        "id": 49,
+        "name": "Xbox One"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 713235,
+        "date": 1741305600,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 994081,
+        "date": 1799884800,
+        "platform": {
+          "id": 49,
+          "name": "Xbox One"
+        }
+      },
+      {
+        "id": 994082,
+        "date": 1799884800,
+        "platform": {
+          "id": 169,
+          "name": "Xbox Series X|S"
+        }
+      },
+      {
+        "id": 994083,
+        "platform": {
+          "id": 48,
+          "name": "PlayStation 4"
+        }
+      },
+      {
+        "id": 994084,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      },
+      {
+        "id": 888971,
+        "date": 1776211200,
+        "platform": {
+          "id": 34,
+          "name": "Android"
+        }
+      },
+      {
+        "id": 888972,
+        "date": 1776211200,
+        "platform": {
+          "id": 39,
+          "name": "iOS"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1561033,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxgi1.jpg"
+      },
+      {
+        "id": 1561037,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxgi5.jpg"
+      },
+      {
+        "id": 1561034,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxgi2.jpg"
+      },
+      {
+        "id": 1561035,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxgi3.jpg"
+      },
+      {
+        "id": 1561036,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxgi4.jpg"
+      }
+    ],
+    "summary": "A plinko-style roguelike where you work at a number factory. Launch your spherical friend, Nubby, down a pegboard to make bigger and bigger numbers! But beware, if you fail to meet your number quota, the sun will explode.",
+    "videos": [
+      {
+        "id": 161429,
+        "video_id": "GWQfrTGCbuw"
+      }
+    ],
+    "websites": [
+      {
+        "id": 695645,
+        "url": "https://store.steampowered.com/app/3191030/Nubbys_Number_Factory/",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 730552,
+        "url": "https://www.instagram.com/mogdogblog/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 723751,
+        "url": "https://www.youtube.com/@mogdogblog",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 723750,
+        "url": "https://nubbysnumberfactory.wiki.gg/",
+        "type": {
+          "id": 2,
+          "type": "Community Wiki"
+        }
+      },
+      {
+        "id": 723752,
+        "url": "https://discord.gg/invite/f6gahhqHuW",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 982796,
+        "url": "https://www.twitch.tv/directory/category/nubbys-number-factory",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 695646,
+        "url": "https://mogdogblog-productions.itch.io/nubbys-number-factory",
+        "type": {
+          "id": 15,
+          "type": "Itch"
+        }
+      },
+      {
+        "id": 695647,
+        "url": "https://www.mogdogblog.com/games",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 1118330,
+        "url": "https://en.wikipedia.org/wiki/Nubby%27s_Number_Factory",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
+        }
+      },
+      {
+        "id": 1160380,
+        "url": "https://www.xbox.com/en-us/games/store/-/9N5NPMGBPCCR",
+        "type": {
+          "id": 22,
+          "type": "Xbox"
+        }
+      },
+      {
+        "id": 1160381,
+        "url": "https://store.playstation.com/en-us/concept/10019739",
+        "type": {
+          "id": 23,
+          "type": "Playstation"
         }
       }
     ]
@@ -24984,6 +24702,253 @@
     ]
   },
   {
+    "id": 377637,
+    "cover": {
+      "id": 505856,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coaubk.jpg"
+    },
+    "first_release_date": 1762905600,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      }
+    ],
+    "genres": [
+      {
+        "id": 5,
+        "name": "Shooter"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 358759,
+        "company": {
+          "id": 834,
+          "name": "Insomniac Games"
+        },
+        "developer": false,
+        "publisher": false
+      },
+      {
+        "id": 358758,
+        "company": {
+          "id": 26294,
+          "name": "PlayStation Studios"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 358757,
+        "company": {
+          "id": 18678,
+          "name": "Oh BiBi"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Ratchet \u0026 Clank: Ranger Rumble",
+    "platforms": [
+      {
+        "id": 34,
+        "name": "Android"
+      },
+      {
+        "id": 39,
+        "name": "iOS"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 992295,
+        "date": 1765843200,
+        "platform": {
+          "id": 34,
+          "name": "Android"
+        }
+      },
+      {
+        "id": 992296,
+        "date": 1793923200,
+        "platform": {
+          "id": 34,
+          "name": "Android"
+        }
+      },
+      {
+        "id": 992298,
+        "date": 1793923200,
+        "platform": {
+          "id": 39,
+          "name": "iOS"
+        }
+      },
+      {
+        "id": 992299,
+        "date": 1762905600,
+        "platform": {
+          "id": 39,
+          "name": "iOS"
+        }
+      },
+      {
+        "id": 992300,
+        "date": 1779408000,
+        "platform": {
+          "id": 39,
+          "name": "iOS"
+        }
+      },
+      {
+        "id": 992297,
+        "date": 1765843200,
+        "platform": {
+          "id": 39,
+          "name": "iOS"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1805212,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12ows.jpg"
+      },
+      {
+        "id": 1805207,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12own.jpg"
+      },
+      {
+        "id": 1805208,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12owo.jpg"
+      },
+      {
+        "id": 1805209,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12owp.jpg"
+      },
+      {
+        "id": 1805210,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12owq.jpg"
+      },
+      {
+        "id": 1805211,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12owr.jpg"
+      },
+      {
+        "id": 1805204,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12owk.jpg"
+      },
+      {
+        "id": 1805205,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12owl.jpg"
+      },
+      {
+        "id": 1805206,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12owm.jpg"
+      },
+      {
+        "id": 1805213,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12owt.jpg"
+      }
+    ],
+    "status": 4,
+    "summary": "Ratchet \u0026 Clank: Ranger Rumble was a free-to-play multiplayer arena shooter for iOS and Android, developed by Oh BiBi in collaboration with Insomniac Games and PlayStation Studios. Set in a combat simulation Captain Qwark created to recruit new Galactic Rangers, the game lets players control characters from the Ratchet \u0026 Clank universe, each with distinct abilities and weapons.\n\nThe game received limited regional releases beginning in November 2025, but its planned worldwide launch was canceled in November 2026.",
+    "videos": [
+      {
+        "id": 190418,
+        "video_id": "r48dvbk-Sao"
+      },
+      {
+        "id": 168109,
+        "video_id": "AlblXRS14Mg"
+      }
+    ],
+    "websites": [
+      {
+        "id": 916780,
+        "url": "https://www.rangerrumble.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 916781,
+        "url": "https://x.com/RCRangerRumble/",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 916782,
+        "url": "https://www.facebook.com/RangerRumble/",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 916783,
+        "url": "https://www.instagram.com/rangerrumble/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 917983,
+        "url": "https://play.google.com/store/apps/details?id\u003dcom.playstation.rattlesnake",
+        "type": {
+          "id": 12,
+          "type": "Google Play"
+        }
+      },
+      {
+        "id": 916784,
+        "url": "https://www.youtube.com/@RangerRumble",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1157964,
+        "url": "https://ratchetandclank.fandom.com/wiki/Ratchet_%26_Clank:_Ranger_Rumble",
+        "type": {
+          "id": 2,
+          "type": "Community Wiki"
+        }
+      },
+      {
+        "id": 1033863,
+        "url": "https://apps.apple.com/no/app/ratchet-clank-ranger-rumble/id6738591649",
+        "type": {
+          "id": 10,
+          "type": "App Store (iPhone)"
+        }
+      },
+      {
+        "id": 1033862,
+        "url": "https://apps.apple.com/no/app/ratchet-clank-ranger-rumble/id6738591649?platform\u003dipad",
+        "type": {
+          "id": 11,
+          "type": "App Store (iPad)"
+        }
+      }
+    ]
+  },
+  {
     "id": 347820,
     "cover": {
       "id": 463493,
@@ -26854,6 +26819,219 @@
       {
         "id": 1130320,
         "url": "https://www.xbox.com/en-us/games/store/-/9P8VJB7D02VJ",
+        "type": {
+          "id": 22,
+          "type": "Xbox"
+        }
+      }
+    ]
+  },
+  {
+    "id": 347123,
+    "cover": {
+      "id": 532797,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobf3x.jpg"
+    },
+    "first_release_date": 1770336000,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      }
+    ],
+    "genres": [
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 25,
+        "name": "Hack and slash/Beat \u0027em up"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      }
+    ],
+    "hypes": 54,
+    "involved_companies": [
+      {
+        "id": 324049,
+        "company": {
+          "id": 769,
+          "name": "Team NINJA"
+        },
+        "developer": true,
+        "publisher": false
+      },
+      {
+        "id": 429630,
+        "company": {
+          "id": 858,
+          "name": "Koei Tecmo Games"
+        },
+        "developer": false,
+        "publisher": true
+      }
+    ],
+    "name": "Nioh 3",
+    "platforms": [
+      {
+        "id": 169,
+        "name": "Xbox Series X|S"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 810263,
+        "date": 1770336000,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      },
+      {
+        "id": 858316,
+        "date": 1770336000,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 996022,
+        "date": 1801094400,
+        "platform": {
+          "id": 169,
+          "name": "Xbox Series X|S"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1549170,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7ci.jpg"
+      },
+      {
+        "id": 1549171,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7cj.jpg"
+      },
+      {
+        "id": 1549172,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7ck.jpg"
+      },
+      {
+        "id": 1549173,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7cl.jpg"
+      },
+      {
+        "id": 1549174,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7cm.jpg"
+      },
+      {
+        "id": 1549175,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7cn.jpg"
+      }
+    ],
+    "summary": "In the latest game in the dark samurai action RPG series \"Nioh,\" you will need to use both Samurai and Ninja combat styles in your battles against formidable yokai as you explore a thrilling open world.",
+    "videos": [
+      {
+        "id": 152593,
+        "video_id": "KXGm-JaxY54"
+      },
+      {
+        "id": 163199,
+        "video_id": "MyenuEg-z1w"
+      },
+      {
+        "id": 171001,
+        "video_id": "q-1M7pQVu6M"
+      },
+      {
+        "id": 174256,
+        "video_id": "IPM1NaVqGDw"
+      },
+      {
+        "id": 175415,
+        "video_id": "rDyuGUlmTcY"
+      }
+    ],
+    "websites": [
+      {
+        "id": 806774,
+        "url": "https://store.steampowered.com/app/3681010/Nioh_3",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 806787,
+        "url": "https://x.com/nioh_game",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 806786,
+        "url": "https://teamninja-studio.com/nioh3/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 806976,
+        "url": "https://www.youtube.com/KOEITECMOofficial",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 997371,
+        "url": "https://www.twitch.tv/directory/category/nioh-3",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 878774,
+        "url": "https://store.playstation.com/en-us/concept/10014010",
+        "type": {
+          "id": 23,
+          "type": "Playstation"
+        }
+      },
+      {
+        "id": 1002070,
+        "url": "https://en.wikipedia.org/wiki/Nioh_3",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
+        }
+      },
+      {
+        "id": 1163262,
+        "url": "https://www.xbox.com/en-us/games/store/-/9N3R74D87RF5",
         "type": {
           "id": 22,
           "type": "Xbox"
@@ -40494,477 +40672,6 @@
     ]
   },
   {
-    "id": 305160,
-    "cover": {
-      "id": 569219,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc77n.jpg"
-    },
-    "first_release_date": 1791244800,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      }
-    ],
-    "genres": [
-      {
-        "id": 5,
-        "name": "Shooter"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 115,
-    "involved_companies": [
-      {
-        "id": 392733,
-        "company": {
-          "id": 17966,
-          "name": "Xbox Game Studios"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 392734,
-        "company": {
-          "id": 5961,
-          "name": "The Coalition"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 392735,
-        "company": {
-          "id": 167,
-          "name": "People Can Fly"
-        },
-        "developer": false,
-        "publisher": false
-      }
-    ],
-    "name": "Gears of War: E-Day",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 924151,
-        "date": 1791244800,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 924152,
-        "date": 1791244800,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 924154,
-        "date": 1790812800,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 932302,
-        "date": 1790812800,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1338041,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsoft.jpg"
-      },
-      {
-        "id": 1338038,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsofq.jpg"
-      },
-      {
-        "id": 1338042,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsofu.jpg"
-      },
-      {
-        "id": 1338045,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsofx.jpg"
-      },
-      {
-        "id": 1338040,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsofs.jpg"
-      },
-      {
-        "id": 1338044,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsofw.jpg"
-      },
-      {
-        "id": 1338039,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsofr.jpg"
-      },
-      {
-        "id": 1338043,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsofv.jpg"
-      }
-    ],
-    "summary": "Experience the brutal horror of Emergence Day through the eyes of Marcus Fenix in the origin story of one of gaming\u0027s most acclaimed sagas.​ Fourteen years before Gears of War, war heroes Marcus Fenix and Dom Santiago return home to face a new nightmare: the Locust Horde. These subterranean monsters, grotesque and relentless, erupt from below, laying siege on humanity itself. ​Built from the ground up with Unreal Engine 5, Gears of War: E-Day delivers unprecedented graphical fidelity.",
-    "videos": [
-      {
-        "id": 115702,
-        "video_id": "EC20gLfUHeA"
-      },
-      {
-        "id": 198282,
-        "video_id": "TOEuNKz3XW8"
-      },
-      {
-        "id": 186928,
-        "video_id": "y85lNvF3kVQ"
-      },
-      {
-        "id": 193946,
-        "video_id": "-TW2SnAipsE"
-      }
-    ],
-    "websites": [
-      {
-        "id": 644118,
-        "url": "https://store.steampowered.com/app/3010850",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 644292,
-        "url": "https://www.twitch.tv/directory/category/gears-of-war-e-day",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1128790,
-        "url": "https://www.gearsofwar.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1128791,
-        "url": "https://x.com/gearsofwar",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1128792,
-        "url": "https://www.youtube.com/channel/UC3E8iPQGBdAnOQR_cmkEbsw",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1130273,
-        "url": "https://discord.gg/u5Hst4jBX",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1132415,
-        "url": "https://en.wikipedia.org/wiki/Gears_of_War:_E-Day",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      },
-      {
-        "id": 1066995,
-        "url": "https://www.xbox.com/en-us/games/store/gears-of-war-e-day/9n4pt8hgcdhq",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      }
-    ]
-  },
-  {
-    "id": 381248,
-    "cover": {
-      "id": 537189,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobihx.jpg"
-    },
-    "first_release_date": 1791244800,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      }
-    ],
-    "genres": [
-      {
-        "id": 10,
-        "name": "Racing"
-      },
-      {
-        "id": 14,
-        "name": "Sport"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 81,
-    "involved_companies": [
-      {
-        "id": 362168,
-        "company": {
-          "id": 36610,
-          "name": "Secret Mode"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 418731,
-        "company": {
-          "id": 72168,
-          "name": "Fuse Games"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Star Wars: Galactic Racer",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 905265,
-        "date": 1791244800,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 905266,
-        "date": 1791244800,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 905267,
-        "date": 1791244800,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1717704,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc10te0.jpg"
-      },
-      {
-        "id": 1717702,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc10tdy.jpg"
-      },
-      {
-        "id": 1717703,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc10tdz.jpg"
-      },
-      {
-        "id": 1717705,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc10te1.jpg"
-      },
-      {
-        "id": 1717706,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc10te2.jpg"
-      }
-    ],
-    "summary": "STAR WARS: Galactic Racer is a runs-based, high-stakes reinvention of racing born in the lawless Outer Rim. With the Empire gone and the galaxy rebuilding, The Galactic League is created: an underground, unsanctioned circuit where syndicates bankroll chaos and champions are forged.",
-    "videos": [
-      {
-        "id": 170991,
-        "video_id": "B2g95FIBP04"
-      },
-      {
-        "id": 175070,
-        "video_id": "RiavNl4qxWY"
-      },
-      {
-        "id": 176094,
-        "video_id": "XDBc-kbL-Ic"
-      },
-      {
-        "id": 194188,
-        "video_id": "eS2qPABJGJc"
-      },
-      {
-        "id": 182550,
-        "video_id": "GvDXZ1kzEO4"
-      },
-      {
-        "id": 194073,
-        "video_id": "We28WHZf9pQ"
-      },
-      {
-        "id": 186476,
-        "video_id": "g7Nt6GINxl8"
-      }
-    ],
-    "websites": [
-      {
-        "id": 942025,
-        "url": "https://store.steampowered.com/app/4078430",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 942026,
-        "url": "https://starwarsgalacticracer.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 942027,
-        "url": "https://www.twitch.tv/directory/category/star-wars-galactic-racer",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 942028,
-        "url": "https://x.com/SWGalacticRacer",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 942029,
-        "url": "https://www.facebook.com/profile.php?id\u003d61580982123086",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 942030,
-        "url": "https://www.instagram.com/starwarsgalacticracer/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 942031,
-        "url": "https://www.youtube.com/channel/UC57GnaDS_gIMHRquyknLcnQ",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 942032,
-        "url": "https://store.epicgames.com/p/star-wars-galactic-racer-246fdc",
-        "type": {
-          "id": 16,
-          "type": "Epic"
-        }
-      },
-      {
-        "id": 979840,
-        "url": "https://store.playstation.com/en-us/concept/10014146",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 979839,
-        "url": "https://www.xbox.com/en-us/games/store/star-wars-galactic-racer/9mxdpxsrvml5",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 979841,
-        "url": "https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer",
-        "type": {
-          "id": 2,
-          "type": "Community Wiki"
-        }
-      },
-      {
-        "id": 979842,
-        "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Galactic_Racer",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      }
-    ]
-  },
-  {
     "id": 315689,
     "cover": {
       "id": 599954,
@@ -42817,6 +42524,14 @@
         "type": {
           "id": 6,
           "type": "Twitch"
+        }
+      },
+      {
+        "id": 1170499,
+        "url": "https://www.facebook.com/LudogramGames/?locale\u003dfr_FR",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
         }
       }
     ]
@@ -51699,7 +51414,6 @@
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc10242.jpg"
       }
     ],
-    "status": 3,
     "summary": "A terrible syndicate has infiltrated society, explore cases, listen to what the citizens have to say, and use that information to route out the good from the evil in this roguelike \u0027clock-like\u0027 deduction game. Can you uncover the head of the syndicate? Or will you be duped like the rest?",
     "videos": [
       {
@@ -58184,6 +57898,14 @@
     ],
     "websites": [
       {
+        "id": 1170237,
+        "url": "https://discord.gg/squareenix",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
         "id": 1085624,
         "url": "https://www.nintendo.com/us/store/products/final-fantasy-resonance-switch/",
         "type": {
@@ -59576,7 +59298,6 @@
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/sci2c2.jpg"
       }
     ],
-    "status": 4,
     "summary": "Start your life as an apprentice witch to the legendary Baba Jaga and venture across a mysterious, natural landscape with your companion, chicken-legged cottage. Develop your magical powers, customise your home, craft potions, help or hinder villagers find your way in the world.",
     "videos": [
       {
@@ -86776,6 +86497,10 @@
     "first_release_date": 1795564800,
     "game_modes": [
       {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
         "id": 2,
         "name": "Multiplayer"
       }
@@ -86845,6 +86570,14 @@
     ],
     "screenshots": [
       {
+        "id": 2009482,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc172iy.jpg"
+      },
+      {
+        "id": 2009481,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc172ix.jpg"
+      },
+      {
         "id": 2003565,
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16xyl.jpg"
       },
@@ -86853,8 +86586,7 @@
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16xym.jpg"
       }
     ],
-    "status": 3,
-    "summary": "A new Digimon TCG game being developed for mobile.",
+    "summary": "Digimon Alysion is primarily a digital version of the Digimon Card Game, the game lets players build custom decks, digivolve Digimon, and battle against rivals in global ranked matches, casual queues, or friend rooms. Beyond competitive card play, it features an original story mode set in the Digimon Liberator metaverse space Lacuna following protagonist Kanata Hondo, alongside a retro pixel-art virtual pet breeding mode where raising companions unlocks over 100 Digidex entries and earns resources to expand your card collection.",
     "videos": [
       {
         "id": 143635,
@@ -86920,6 +86652,30 @@
         "type": {
           "id": 14,
           "type": "Subreddit"
+        }
+      },
+      {
+        "id": 1170557,
+        "url": "https://apps.apple.com/us/app/digimon-alysion/id6745321429",
+        "type": {
+          "id": 10,
+          "type": "App Store (iPhone)"
+        }
+      },
+      {
+        "id": 1170556,
+        "url": "https://play.google.com/store/apps/details?id\u003dcom.bandai.digimonalysionw",
+        "type": {
+          "id": 12,
+          "type": "Google Play"
+        }
+      },
+      {
+        "id": 1170558,
+        "url": "https://discord.gg/6yWJZwyy7T",
+        "type": {
+          "id": 18,
+          "type": "Discord"
         }
       }
     ]
@@ -90768,6 +90524,10 @@
         "name": "Platform"
       },
       {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
         "id": 31,
         "name": "Adventure"
       },
@@ -90833,14 +90593,6 @@
         }
       },
       {
-        "id": 963846,
-        "date": 1796256000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
         "id": 963848,
         "date": 1796256000,
         "platform": {
@@ -90854,6 +90606,14 @@
         "platform": {
           "id": 169,
           "name": "Xbox Series X|S"
+        }
+      },
+      {
+        "id": 1002690,
+        "date": 1796256000,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
         }
       }
     ],
@@ -96407,6 +96167,10 @@
       {
         "id": 5,
         "name": "Shooter"
+      },
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
       }
     ],
     "hypes": 22,
@@ -99358,6 +99122,196 @@
     ]
   },
   {
+    "id": 414849,
+    "cover": {
+      "id": 595182,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocr8u.jpg"
+    },
+    "first_release_date": 1797292800,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 2,
+        "name": "Point-and-click"
+      },
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      }
+    ],
+    "hypes": 4,
+    "involved_companies": [
+      {
+        "id": 409869,
+        "company": {
+          "id": 37216,
+          "name": "QUByte Games Studio. LLC"
+        },
+        "developer": true,
+        "publisher": false
+      },
+      {
+        "id": 409870,
+        "company": {
+          "id": 35115,
+          "name": "Ziggurat Interactive"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 409871,
+        "company": {
+          "id": 606,
+          "name": "DreamForge Intertainment"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Sanitarium Enhanced",
+    "platforms": [
+      {
+        "id": 169,
+        "name": "Xbox Series X|S"
+      },
+      {
+        "id": 48,
+        "name": "PlayStation 4"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
+      },
+      {
+        "id": 130,
+        "name": "Nintendo Switch"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1002618,
+        "date": 1798675200,
+        "platform": {
+          "id": 130,
+          "name": "Nintendo Switch"
+        }
+      },
+      {
+        "id": 1002619,
+        "date": 1797292800,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1002620,
+        "date": 1797292800,
+        "platform": {
+          "id": 48,
+          "name": "PlayStation 4"
+        }
+      },
+      {
+        "id": 1002621,
+        "date": 1797292800,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      },
+      {
+        "id": 1002622,
+        "date": 1797292800,
+        "platform": {
+          "id": 169,
+          "name": "Xbox Series X|S"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1906338,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14uxu.jpg"
+      },
+      {
+        "id": 1906339,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14uxv.jpg"
+      },
+      {
+        "id": 1906335,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14uxr.jpg"
+      },
+      {
+        "id": 1906336,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14uxs.jpg"
+      },
+      {
+        "id": 1906332,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14uxo.jpg"
+      },
+      {
+        "id": 1906333,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14uxp.jpg"
+      },
+      {
+        "id": 1906334,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14uxq.jpg"
+      },
+      {
+        "id": 1906337,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14uxt.jpg"
+      }
+    ],
+    "summary": "The timeless psychological horror point-and-click adventure Sanitarium returns with new enhancements. Originally released in 1998 and named Adventure Game of the Year, Sanitarium Enhanced adds full controller support, quality of life improvements, and never-before-seen bonus materials.",
+    "videos": [
+      {
+        "id": 193812,
+        "video_id": "LZBrSuQNEBU"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1101009,
+        "url": "https://store.steampowered.com/app/4980620",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1101029,
+        "url": "https://www.gog.com/en/game/sanitarium_enhanced",
+        "type": {
+          "id": 17,
+          "type": "GOG"
+        }
+      },
+      {
+        "id": 1170668,
+        "url": "https://store.playstation.com/en-us/concept/10020552",
+        "type": {
+          "id": 23,
+          "type": "Playstation"
+        }
+      }
+    ]
+  },
+  {
     "id": 309309,
     "cover": {
       "id": 574473,
@@ -99908,7 +99862,7 @@
         "name": "Racing"
       }
     ],
-    "hypes": 2,
+    "hypes": 6,
     "involved_companies": [
       {
         "id": 425687,
