@@ -17375,6 +17375,10 @@
       {
         "id": 195754,
         "video_id": "7Za4-IxvxEs"
+      },
+      {
+        "id": 204837,
+        "video_id": "yUfX76Br3I0"
       }
     ],
     "websites": [
@@ -38108,6 +38112,231 @@
     ]
   },
   {
+    "id": 384977,
+    "cover": {
+      "id": 556923,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobxq3.jpg"
+    },
+    "first_release_date": 1785974400,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 34,
+        "name": "Visual Novel"
+      }
+    ],
+    "hypes": 3,
+    "involved_companies": [
+      {
+        "id": 406583,
+        "company": {
+          "id": 41724,
+          "name": "Curve Games"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 406582,
+        "company": {
+          "id": 47082,
+          "name": "WILD WITS GAMES"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Sovereign Tower",
+    "platforms": [
+      {
+        "id": 3,
+        "name": "Linux"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 130,
+        "name": "Nintendo Switch"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 951427,
+        "date": 1785974400,
+        "platform": {
+          "id": 3,
+          "name": "Linux"
+        }
+      },
+      {
+        "id": 999528,
+        "date": 1799884800,
+        "platform": {
+          "id": 130,
+          "name": "Nintendo Switch"
+        }
+      },
+      {
+        "id": 930402,
+        "date": 1785974400,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1740092,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11anw.jpg"
+      },
+      {
+        "id": 1740093,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11anx.jpg"
+      },
+      {
+        "id": 1740089,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11ant.jpg"
+      },
+      {
+        "id": 1740094,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11any.jpg"
+      },
+      {
+        "id": 1740095,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11anz.jpg"
+      },
+      {
+        "id": 1740090,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11anu.jpg"
+      },
+      {
+        "id": 1740091,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11anv.jpg"
+      },
+      {
+        "id": 1740096,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11ao0.jpg"
+      },
+      {
+        "id": 1740097,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11ao1.jpg"
+      },
+      {
+        "id": 1740099,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11ao3.jpg"
+      },
+      {
+        "id": 1740098,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11ao2.jpg"
+      },
+      {
+        "id": 1740100,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11ao4.jpg"
+      },
+      {
+        "id": 1740101,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11ao5.jpg"
+      },
+      {
+        "id": 1740102,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11ao6.jpg"
+      }
+    ],
+    "summary": "Play as the Sovereign of a magical tower in this story-rich, Round Table management RPG. Recruit eccentric Knights, assign quests and balance egos whilst carving out your kingdom\u0027s destiny. If destiny doesn’t go your way, keep turning back time, uncover secrets and rewrite fate again and again.",
+    "videos": [
+      {
+        "id": 190485,
+        "video_id": "WeD9q33F_Hk"
+      },
+      {
+        "id": 172910,
+        "video_id": "eRFpglZki4g"
+      },
+      {
+        "id": 181356,
+        "video_id": "7sWmD0I2N44"
+      },
+      {
+        "id": 195126,
+        "video_id": "SPzQELfedxw"
+      },
+      {
+        "id": 185032,
+        "video_id": "IYXe8T7BUQY"
+      },
+      {
+        "id": 192254,
+        "video_id": "aAz_CooIugY"
+      }
+    ],
+    "websites": [
+      {
+        "id": 982847,
+        "url": "https://x.com/SovereignTower",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 982848,
+        "url": "https://discord.gg/ee3M8mhTcB",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 982849,
+        "url": "https://bsky.app/profile/sovereigntower.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 985091,
+        "url": "https://store.steampowered.com/app/4113940",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1093365,
+        "url": "https://wildwits.itch.io/sovereign-tower",
+        "type": {
+          "id": 15,
+          "type": "Itch"
+        }
+      },
+      {
+        "id": 1098341,
+        "url": "https://www.reddit.com/r/SovereignTowerGame/",
+        "type": {
+          "id": 14,
+          "type": "Subreddit"
+        }
+      }
+    ]
+  },
+  {
     "id": 386228,
     "cover": {
       "id": 570728,
@@ -39906,6 +40135,22 @@
         }
       },
       {
+        "id": 1002136,
+        "date": 1792713600,
+        "platform": {
+          "id": 48,
+          "name": "PlayStation 4"
+        }
+      },
+      {
+        "id": 1002137,
+        "date": 1792713600,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      },
+      {
         "id": 975457,
         "date": 1792713600,
         "platform": {
@@ -40664,288 +40909,6 @@
       {
         "id": 1040532,
         "url": "https://discord.gg/snZQdjSR3P",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
-    "id": 315689,
-    "cover": {
-      "id": 599954,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocuxe.jpg"
-    },
-    "first_release_date": 1791331200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 15,
-        "name": "Strategy"
-      },
-      {
-        "id": 35,
-        "name": "Card \u0026 Board Game"
-      }
-    ],
-    "hypes": 10,
-    "involved_companies": [
-      {
-        "id": 418806,
-        "company": {
-          "id": 81118,
-          "name": "Ticroco Entreprise"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Spam",
-    "platforms": [
-      {
-        "id": 3,
-        "name": "Linux"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 972583,
-        "date": 1791331200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1937239,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15is7.jpg"
-      },
-      {
-        "id": 1937240,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15is8.jpg"
-      },
-      {
-        "id": 1937241,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15is9.jpg"
-      },
-      {
-        "id": 1937242,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15isa.jpg"
-      },
-      {
-        "id": 1937243,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15isb.jpg"
-      }
-    ],
-    "summary": "Explore the different cards and let your imagination run wild to develop an original strategy. Once you\u0027re ready for battle, jump into the arena and face players from around the world in a dynamic duel that will require observation and adaptation. Each victory will allow you to earn new cards and expand your possibilities.\nBeware, strategy can hide where you least expect it.",
-    "videos": [
-      {
-        "id": 198771,
-        "video_id": "Q2wQH5exIgU"
-      }
-    ],
-    "websites": [
-      {
-        "id": 681003,
-        "url": "https://store.steampowered.com/app/2902720",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1129397,
-        "url": "https://www.twitch.tv/directory/category/spam",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1126643,
-        "url": "https://www.spamgame.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1126644,
-        "url": "https://x.com/SpamOfficiel",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1126645,
-        "url": "https://discord.gg/spamgame",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
-    "id": 349234,
-    "cover": {
-      "id": 610125,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod2rx.jpg"
-    },
-    "first_release_date": 1791331200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 4,
-        "name": "Fighting"
-      },
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 13,
-        "name": "Simulator"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 347768,
-        "company": {
-          "id": 64501,
-          "name": "mightyraccoon! Studios"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Superhero Simulator",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 803820,
-        "date": 1757894400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 974864,
-        "date": 1791331200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1941099,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15lrf.jpg"
-      },
-      {
-        "id": 1941102,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15lri.jpg"
-      },
-      {
-        "id": 1941098,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15lre.jpg"
-      },
-      {
-        "id": 1941100,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15lrg.jpg"
-      },
-      {
-        "id": 1941101,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15lrh.jpg"
-      },
-      {
-        "id": 1941097,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15lrd.jpg"
-      }
-    ],
-    "summary": "Superhero Simulator is an open-world superhero game where you fight villains and save lives! But being a hero isn’t free! You’ll need to work, pay rent, and survive. Can you handle both sides of the superhero life?",
-    "websites": [
-      {
-        "id": 814609,
-        "url": "https://www.youtube.com/@mightyraccoon",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 815578,
-        "url": "https://instagram.com/mraccoonstudios",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 815576,
-        "url": "https://mraccoonstudios.com",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 815575,
-        "url": "https://store.steampowered.com/app/3531260",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 815678,
-        "url": "https://www.twitch.tv/directory/category/superhero-simulator",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1129514,
-        "url": "https://discord.gg/HeDPKP5byz",
         "type": {
           "id": 18,
           "type": "Discord"
@@ -48836,6 +48799,10 @@
         "name": "Nintendo Switch 2"
       },
       {
+        "id": 34,
+        "name": "Android"
+      },
+      {
         "id": 6,
         "name": "PC (Microsoft Windows)"
       },
@@ -48875,6 +48842,14 @@
         "platform": {
           "id": 169,
           "name": "Xbox Series X|S"
+        }
+      },
+      {
+        "id": 1000252,
+        "date": 1830211200,
+        "platform": {
+          "id": 34,
+          "name": "Android"
         }
       }
     ],
@@ -51496,134 +51471,6 @@
         "type": {
           "id": 6,
           "type": "Twitch"
-        }
-      }
-    ]
-  },
-  {
-    "id": 388377,
-    "cover": {
-      "id": 535045,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobgud.jpg"
-    },
-    "first_release_date": 1792022400,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      }
-    ],
-    "genres": [
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 370463,
-        "company": {
-          "id": 73660,
-          "name": "The Dwarven Brothers"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "We Are So Cooked",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 957710,
-        "date": 1792022400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1754599,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11luv.jpg"
-      },
-      {
-        "id": 1754603,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11luz.jpg"
-      },
-      {
-        "id": 1754602,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11luy.jpg"
-      },
-      {
-        "id": 1754600,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11luw.jpg"
-      },
-      {
-        "id": 1754601,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11lux.jpg"
-      }
-    ],
-    "summary": "You and your friends are in trouble. Big trouble. You’ve accidentally killed someone, and now you have to get rid of the evidence. \"We Are So Cooked\" is a 1-4 player co-op physics-stealth game where the objective is simple: Get the body to the exit. The execution? That’s the hard part.",
-    "videos": [
-      {
-        "id": 187113,
-        "video_id": "wCpSnk_hFbQ"
-      },
-      {
-        "id": 194129,
-        "video_id": "u8h223XjYLU"
-      },
-      {
-        "id": 199922,
-        "video_id": "wWBqzT-j_wI"
-      }
-    ],
-    "websites": [
-      {
-        "id": 1001171,
-        "url": "https://store.steampowered.com/app/4258290/We_Are_So_Cooked/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1013705,
-        "url": "https://youtube.com/@dwarvenbrothersgames?si\u003di9qUSlRXKDIcjevq",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1013703,
-        "url": "https://discord.gg/wAH4sdPHbv",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1013704,
-        "url": "https://x.com/DwarvenInfantry",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
         }
       }
     ]
@@ -80251,6 +80098,77 @@
     ]
   },
   {
+    "id": 429986,
+    "cover": {
+      "id": 624689,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/code0h.jpg"
+    },
+    "first_release_date": 1794355200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      }
+    ],
+    "hypes": 2,
+    "name": "Drink the Ocean",
+    "platforms": [
+      {
+        "id": 82,
+        "name": "Web browser"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1004338,
+        "date": 1794355200,
+        "platform": {
+          "id": 82,
+          "name": "Web browser"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1991486,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16on2.jpg"
+      },
+      {
+        "id": 1991485,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16on1.jpg"
+      },
+      {
+        "id": 1991487,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16on3.jpg"
+      }
+    ],
+    "summary": "You start on a small island with a tiny plastic straw and a lot of water in your way. Every sip lowers the sea a little and uncovers more of what’s underneath.\n\nWalk out onto the seabed as it dries, pick up the treasure left behind, and sell it to the merchant for bigger, stronger straws. Your first sips barely make a ripple. A few upgrades later you’re pulling a whirlpool. Drink alone or with up to three friends, and keep going until the water drops far enough to reach the shipwreck, and whatever is below it.\n\nThe island never looks the same for long. Rocks you swam past become paths, chests turn up in the sand, and places that were deep water an hour ago are somewhere you can stand. There’s always one more straw to save for and one more stretch of seabed about to come up for air.",
+    "websites": [
+      {
+        "id": 1158565,
+        "url": "https://mana.gs/drink-the-ocean",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      }
+    ]
+  },
+  {
     "id": 360103,
     "cover": {
       "id": 487572,
@@ -87804,6 +87722,15 @@
         },
         "developer": true,
         "publisher": true
+      },
+      {
+        "id": 432350,
+        "company": {
+          "id": 47935,
+          "name": "Outersloth"
+        },
+        "developer": false,
+        "publisher": true
       }
     ],
     "name": "Am I Nima",
@@ -87824,6 +87751,14 @@
       }
     ],
     "screenshots": [
+      {
+        "id": 2011162,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc173tm.jpg"
+      },
+      {
+        "id": 2011161,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc173tl.jpg"
+      },
       {
         "id": 1455588,
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/scv750.jpg"
@@ -94494,6 +94429,188 @@
     ]
   },
   {
+    "id": 350554,
+    "cover": {
+      "id": 615708,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod730.jpg"
+    },
+    "first_release_date": 1796428800,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 6,
+    "involved_companies": [
+      {
+        "id": 422395,
+        "company": {
+          "id": 16310,
+          "name": "ByteRockers\u0027 Games"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 326231,
+        "company": {
+          "id": 64811,
+          "name": "Positive Impact Games"
+        },
+        "developer": true,
+        "publisher": false
+      },
+      {
+        "id": 422396,
+        "company": {
+          "id": 18288,
+          "name": "Gamirror Games"
+        },
+        "developer": false,
+        "publisher": true
+      }
+    ],
+    "name": "The Regreening",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1004195,
+        "date": 1796428800,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1960719,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wf.jpg"
+      },
+      {
+        "id": 1960723,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wj.jpg"
+      },
+      {
+        "id": 1960724,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wk.jpg"
+      },
+      {
+        "id": 1960721,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wh.jpg"
+      },
+      {
+        "id": 1960722,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wi.jpg"
+      },
+      {
+        "id": 1960720,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wg.jpg"
+      }
+    ],
+    "summary": "Restore a deserted world in a cozy soilpunk simulation. Grow plants, rebuild wildlife habitats, and revive entire ecosystems. Upcycle abandoned junk into tools and decorations, befriend ancient nature spirits, and hug all the animals as you transform a forgotten world into a thriving paradise.",
+    "videos": [
+      {
+        "id": 205729,
+        "video_id": "mT8yU3c6N-0"
+      },
+      {
+        "id": 172243,
+        "video_id": "2mTdEKG4r9k"
+      },
+      {
+        "id": 186327,
+        "video_id": "kO4bnt31VKU"
+      },
+      {
+        "id": 200614,
+        "video_id": "6mHzx38ijf4"
+      }
+    ],
+    "websites": [
+      {
+        "id": 847573,
+        "url": "https://www.instagram.com/positive_impact_games/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 820298,
+        "url": "https://www.positive-games.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 820299,
+        "url": "https://twitter.com/cozy_impact",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 820297,
+        "url": "https://store.steampowered.com/app/3419080",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 820300,
+        "url": "https://bsky.app/profile/cozy-impact.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 971049,
+        "url": "https://www.twitch.tv/directory/category/the-regreening",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 971050,
+        "url": "https://www.youtube.com/@Positive_Impact_Games",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1139591,
+        "url": "https://discord.gg/Tvvmkb4pJM",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      }
+    ]
+  },
+  {
     "id": 262928,
     "cover": {
       "id": 498011,
@@ -95025,184 +95142,6 @@
         "type": {
           "id": 5,
           "type": "Twitter"
-        }
-      }
-    ]
-  },
-  {
-    "id": 350554,
-    "cover": {
-      "id": 615708,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod730.jpg"
-    },
-    "first_release_date": 1796601600,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 13,
-        "name": "Simulator"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 5,
-    "involved_companies": [
-      {
-        "id": 422395,
-        "company": {
-          "id": 16310,
-          "name": "ByteRockers\u0027 Games"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 326231,
-        "company": {
-          "id": 64811,
-          "name": "Positive Impact Games"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 422396,
-        "company": {
-          "id": 18288,
-          "name": "Gamirror Games"
-        },
-        "developer": false,
-        "publisher": true
-      }
-    ],
-    "name": "The Regreening",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 997986,
-        "date": 1796601600,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1960719,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wf.jpg"
-      },
-      {
-        "id": 1960723,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wj.jpg"
-      },
-      {
-        "id": 1960724,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wk.jpg"
-      },
-      {
-        "id": 1960721,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wh.jpg"
-      },
-      {
-        "id": 1960722,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wi.jpg"
-      },
-      {
-        "id": 1960720,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160wg.jpg"
-      }
-    ],
-    "summary": "Restore a deserted world in a cozy soilpunk simulation. Grow plants, rebuild wildlife habitats, and revive entire ecosystems. Upcycle abandoned junk into tools and decorations, befriend ancient nature spirits, and hug all the animals as you transform a forgotten world into a thriving paradise.",
-    "videos": [
-      {
-        "id": 172243,
-        "video_id": "2mTdEKG4r9k"
-      },
-      {
-        "id": 186327,
-        "video_id": "kO4bnt31VKU"
-      },
-      {
-        "id": 200614,
-        "video_id": "6mHzx38ijf4"
-      }
-    ],
-    "websites": [
-      {
-        "id": 847573,
-        "url": "https://www.instagram.com/positive_impact_games/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 820298,
-        "url": "https://www.positive-games.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 820299,
-        "url": "https://twitter.com/cozy_impact",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 820297,
-        "url": "https://store.steampowered.com/app/3419080",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 820300,
-        "url": "https://bsky.app/profile/cozy-impact.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 971049,
-        "url": "https://www.twitch.tv/directory/category/the-regreening",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 971050,
-        "url": "https://www.youtube.com/@Positive_Impact_Games",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1139591,
-        "url": "https://discord.gg/Tvvmkb4pJM",
-        "type": {
-          "id": 18,
-          "type": "Discord"
         }
       }
     ]
@@ -96173,7 +96112,7 @@
         "name": "Role-playing (RPG)"
       }
     ],
-    "hypes": 22,
+    "hypes": 23,
     "involved_companies": [
       {
         "id": 398855,
@@ -99117,6 +99056,187 @@
         "type": {
           "id": 1,
           "type": "Official Website"
+        }
+      }
+    ]
+  },
+  {
+    "id": 399476,
+    "cover": {
+      "id": 558917,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobz9h.jpg"
+    },
+    "first_release_date": 1797292800,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 7,
+    "involved_companies": [
+      {
+        "id": 403650,
+        "company": {
+          "id": 48364,
+          "name": "Bubblebird Studio"
+        },
+        "developer": true,
+        "publisher": false
+      },
+      {
+        "id": 403651,
+        "company": {
+          "id": 27828,
+          "name": "Future Friends Games"
+        },
+        "developer": false,
+        "publisher": true
+      }
+    ],
+    "name": "Sandcastle",
+    "platforms": [
+      {
+        "id": 3,
+        "name": "Linux"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1004199,
+        "date": 1797292800,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1823334,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc132w6.jpg"
+      },
+      {
+        "id": 1823335,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc132w7.jpg"
+      },
+      {
+        "id": 1823336,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc132w8.jpg"
+      },
+      {
+        "id": 1823337,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc132w9.jpg"
+      },
+      {
+        "id": 1823338,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc132wa.jpg"
+      },
+      {
+        "id": 1823339,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc132wb.jpg"
+      },
+      {
+        "id": 1823340,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc132wc.jpg"
+      }
+    ],
+    "summary": "On a sun-warmed tropical shore, quietly craft a mighty sandcastle. Carve moats, raise towers and walls, then embellish with driftwood, pebbles, shells and seaweed. Gentle tides, soft surf and a calming color palette turn every build into a peaceful, relaxing moment.",
+    "videos": [
+      {
+        "id": 205733,
+        "video_id": "XLj-IlsRVf8"
+      },
+      {
+        "id": 205322,
+        "video_id": "YCJuSqWyDV4"
+      },
+      {
+        "id": 189924,
+        "video_id": "E8BYLc73H8o"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1080034,
+        "url": "https://www.instagram.com/bubblebirdstudio/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 1047995,
+        "url": "https://store.steampowered.com/app/3216520/Sandcastle/",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1047996,
+        "url": "https://sandcastlegame.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 1048026,
+        "url": "https://discord.gg/JeXpuFgzT8",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1048024,
+        "url": "https://x.com/BubblebirdStdio",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1048025,
+        "url": "https://www.youtube.com/@FabienWeibel/videos",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1048027,
+        "url": "https://bsky.app/profile/bubblebird.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 1171296,
+        "url": "https://www.twitch.tv/directory/category/sandcastle-1",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
         }
       }
     ]
