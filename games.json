@@ -8081,243 +8081,6 @@
     ]
   },
   {
-    "id": 115060,
-    "cover": {
-      "id": 377276,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co833w.jpg"
-    },
-    "first_release_date": 1711065600,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 31,
-    "involved_companies": [
-      {
-        "id": 375086,
-        "company": {
-          "id": 37,
-          "name": "Capcom"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 375087,
-        "company": {
-          "id": 42265,
-          "name": "Capcom Development Division 1"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Dragon\u0027s Dogma II",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 508,
-        "name": "Nintendo Switch 2"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 537966,
-        "date": 1711065600,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 537967,
-        "date": 1711065600,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 537968,
-        "date": 1711065600,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 934230,
-        "date": 1791504000,
-        "platform": {
-          "id": 508,
-          "name": "Nintendo Switch 2"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1397069,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctxzh.jpg"
-      },
-      {
-        "id": 1397064,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctxzc.jpg"
-      },
-      {
-        "id": 1397067,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctxzf.jpg"
-      },
-      {
-        "id": 1397070,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctxzi.jpg"
-      },
-      {
-        "id": 1397065,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctxzd.jpg"
-      },
-      {
-        "id": 1397066,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctxze.jpg"
-      },
-      {
-        "id": 1397068,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sctxzg.jpg"
-      }
-    ],
-    "summary": "Dragon\u0027s Dogma is a single player, narrative driven action-RPG that challenges players to choose their own experience – from the appearance of their Arisen, their vocation, their party, how to approach different situations and more.\n\nOn your journey, you’ll be joined by Pawns, mysterious otherworldly beings, in an adventure so unique you will feel as if accompanied by other players while on your own adventure.\n\nAll of these elements are elevated further by the latest in graphics, artificial intelligence (AI) and physics technology to create a truly immersive fantasy world in Dragon\u0027s Dogma 2.",
-    "videos": [
-      {
-        "id": 70279,
-        "video_id": "ndLqGPqeQqM"
-      },
-      {
-        "id": 90293,
-        "video_id": "HbZPF5Nfmzs"
-      },
-      {
-        "id": 91869,
-        "video_id": "SaBZt61JXTI"
-      },
-      {
-        "id": 98332,
-        "video_id": "wgrnghg6OkM"
-      },
-      {
-        "id": 106279,
-        "video_id": "FSjOtp3QbiQ"
-      },
-      {
-        "id": 109789,
-        "video_id": "o6qPXWNv_e8"
-      },
-      {
-        "id": 110525,
-        "video_id": "NCbt7qSweHM"
-      },
-      {
-        "id": 110526,
-        "video_id": "-z1udnlXp8k"
-      }
-    ],
-    "websites": [
-      {
-        "id": 291017,
-        "url": "https://twitter.com/dragonsdogma",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 777549,
-        "url": "https://www.xbox.com/en-us/games/store/dragon\u0027s-dogma-2/9PJQMBMJ3154",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 777550,
-        "url": "https://store.playstation.com/en-us/concept/10005844",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 291015,
-        "url": "https://www.youtube.com/c/dragonsdogma",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 553343,
-        "url": "https://www.dragonsdogma.com/2/en-uk/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 568655,
-        "url": "https://store.steampowered.com/app/2054970",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 291016,
-        "url": "https://www.facebook.com/dragonsdogma",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 494470,
-        "url": "https://www.twitch.tv/directory/game/Dragon%E2%80%99s%20Dogma%20II",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1001785,
-        "url": "https://en.wikipedia.org/wiki/Dragon%27s_Dogma_2",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      }
-    ]
-  },
-  {
     "id": 279627,
     "cover": {
       "id": 348975,
@@ -9876,247 +9639,6 @@
         "type": {
           "id": 1,
           "type": "Official Website"
-        }
-      }
-    ]
-  },
-  {
-    "id": 248673,
-    "cover": {
-      "id": 400549,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8l2d.jpg"
-    },
-    "first_release_date": 1723075200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 15,
-        "name": "Strategy"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 3,
-    "involved_companies": [
-      {
-        "id": 248424,
-        "company": {
-          "id": 47937,
-          "name": "Purple Moss Collectors"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 269943,
-        "company": {
-          "id": 47516,
-          "name": "Yogscast Games"
-        },
-        "developer": false,
-        "publisher": true
-      }
-    ],
-    "name": "Dungeons \u0026 Degenerate Gamblers",
-    "platforms": [
-      {
-        "id": 3,
-        "name": "Linux"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      },
-      {
-        "id": 14,
-        "name": "Mac"
-      },
-      {
-        "id": 130,
-        "name": "Nintendo Switch"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 617145,
-        "date": 1723075200,
-        "platform": {
-          "id": 14,
-          "name": "Mac"
-        }
-      },
-      {
-        "id": 617144,
-        "date": 1723075200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 617146,
-        "date": 1723075200,
-        "platform": {
-          "id": 3,
-          "name": "Linux"
-        }
-      },
-      {
-        "id": 974686,
-        "date": 1791504000,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 970834,
-        "date": 1791417600,
-        "platform": {
-          "id": 130,
-          "name": "Nintendo Switch"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1338905,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3t.jpg"
-      },
-      {
-        "id": 1338900,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3o.jpg"
-      },
-      {
-        "id": 1338903,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3r.jpg"
-      },
-      {
-        "id": 1338908,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3w.jpg"
-      },
-      {
-        "id": 1338907,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3v.jpg"
-      },
-      {
-        "id": 1338906,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3u.jpg"
-      },
-      {
-        "id": 1338901,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3p.jpg"
-      },
-      {
-        "id": 1338902,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3q.jpg"
-      },
-      {
-        "id": 1338904,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3s.jpg"
-      },
-      {
-        "id": 1338909,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsp3x.jpg"
-      }
-    ],
-    "summary": "Battle your way through a seedy tavern filled with gambling addicted townspeople in this Blackjack Roguelike Adventure. From aces and face cards to tarot cards, business cards and more, create your unique deck to beat the house.",
-    "videos": [
-      {
-        "id": 116141,
-        "video_id": "Q3IzShOv9Fk"
-      },
-      {
-        "id": 120447,
-        "video_id": "7KqHic-iC8g"
-      }
-    ],
-    "websites": [
-      {
-        "id": 733520,
-        "url": "https://bsky.app/profile/dndg.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 644922,
-        "url": "https://www.twitch.tv/directory/category/dungeons-and-degenerate-gamblers",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 644493,
-        "url": "https://twitter.com/DnDG_game",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 556970,
-        "url": "https://purplemosscollectors.itch.io/dndg",
-        "type": {
-          "id": 15,
-          "type": "Itch"
-        }
-      },
-      {
-        "id": 549534,
-        "url": "https://store.steampowered.com/app/2400510",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 556973,
-        "url": "https://discord.gg/WDpD45xJTf",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 556971,
-        "url": "https://www.youtube.com/watch?v\u003doJAlbRT8SaI",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1129208,
-        "url": "https://store.playstation.com/en-us/concept/10015837",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 1125010,
-        "url": "https://www.nintendo.com/us/store/products/dungeons-and-degenerate-gamblers-switch/",
-        "type": {
-          "id": 24,
-          "type": "Nintendo"
         }
       }
     ]
@@ -12189,6 +11711,10 @@
         "name": "Role-playing (RPG)"
       },
       {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
         "id": 31,
         "name": "Adventure"
       },
@@ -12767,14 +12293,6 @@
       }
     ],
     "release_dates": [
-      {
-        "id": 659112,
-        "date": 1733443200,
-        "platform": {
-          "id": 14,
-          "name": "Mac"
-        }
-      },
       {
         "id": 659115,
         "date": 1733443200,
@@ -30211,6 +29729,10 @@
       {
         "id": 195216,
         "video_id": "FTi2k3QrLGs"
+      },
+      {
+        "id": 206072,
+        "video_id": "Du9v0ALPKLg"
       }
     ],
     "websites": [
@@ -32390,6 +31912,14 @@
         "type": {
           "id": 9,
           "type": "YouTube"
+        }
+      },
+      {
+        "id": 1172757,
+        "url": "https://www.gog.com/game/heavy_metal_death_can",
+        "type": {
+          "id": 17,
+          "type": "GOG"
         }
       },
       {
@@ -34747,239 +34277,6 @@
         "type": {
           "id": 18,
           "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
-    "id": 165397,
-    "cover": {
-      "id": 625395,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codek3.jpg"
-    },
-    "first_release_date": 1785456000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 35,
-    "involved_companies": [
-      {
-        "id": 247349,
-        "company": {
-          "id": 16890,
-          "name": "Perp Games"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 247348,
-        "company": {
-          "id": 36982,
-          "name": "Project Cloud Games"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "The Relic: First Guardian",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 508,
-        "name": "Nintendo Switch 2"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 993686,
-        "date": 1791504000,
-        "platform": {
-          "id": 508,
-          "name": "Nintendo Switch 2"
-        }
-      },
-      {
-        "id": 970982,
-        "date": 1790553600,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 929095,
-        "date": 1785456000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 929096,
-        "date": 1785456000,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1215517,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scq1wd.jpg"
-      },
-      {
-        "id": 1215518,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scq1we.jpg"
-      },
-      {
-        "id": 1215516,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scq1wc.jpg"
-      },
-      {
-        "id": 1215515,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scq1wb.jpg"
-      },
-      {
-        "id": 1215519,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scq1wf.jpg"
-      },
-      {
-        "id": 1215520,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scq1wg.jpg"
-      }
-    ],
-    "summary": "\"Guardian, gather the pieces of the great relic and seal the void of darkness.\" In this action RPG, you embark on a heroic adventure to save the world in the dark as the last guardian. Start your journey as a guardian, gather pieces of great relic and close the void.",
-    "videos": [
-      {
-        "id": 53896,
-        "video_id": "BSYFw14cGrI"
-      },
-      {
-        "id": 104519,
-        "video_id": "p0PUgpAuAQo"
-      },
-      {
-        "id": 105820,
-        "video_id": "Fm0fK75029I"
-      },
-      {
-        "id": 105822,
-        "video_id": "nw76QwhuMpI"
-      },
-      {
-        "id": 115915,
-        "video_id": "8HxsbyzRyAY"
-      },
-      {
-        "id": 163779,
-        "video_id": "TwZQ49nXrYI"
-      },
-      {
-        "id": 163800,
-        "video_id": "Gz4N1GZLIjE"
-      },
-      {
-        "id": 170179,
-        "video_id": "G0A6ophR4b4"
-      },
-      {
-        "id": 171516,
-        "video_id": "iCifOcNbp98"
-      },
-      {
-        "id": 187928,
-        "video_id": "xk9fKWwYyEs"
-      }
-    ],
-    "websites": [
-      {
-        "id": 644254,
-        "url": "https://store.steampowered.com/app/2827820/The_Relic_First_Guardian/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 867717,
-        "url": "https://perpgames.com/game/relic/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 606646,
-        "url": "https://www.twitch.tv/directory/category/project-relic/videos/all",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 606247,
-        "url": "https://www.youtube.com/channel/UCp7ZKT7rJ1R7MpLDkIUobXg",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1125214,
-        "url": "https://www.xbox.com/en-us/games/store/-/9P2XN4RV8BKB",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 1159790,
-        "url": "https://www.nintendo.com/us/store/products/the-relic-first-guardian-switch-2/",
-        "type": {
-          "id": 24,
-          "type": "Nintendo"
-        }
-      },
-      {
-        "id": 1091907,
-        "url": "https://store.playstation.com/en-us/concept/10010147",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
         }
       }
     ]
@@ -37905,6 +37202,22 @@
     ],
     "release_dates": [
       {
+        "id": 1005735,
+        "date": 1800316800,
+        "platform": {
+          "id": 34,
+          "name": "Android"
+        }
+      },
+      {
+        "id": 1005736,
+        "date": 1800316800,
+        "platform": {
+          "id": 39,
+          "name": "iOS"
+        }
+      },
+      {
         "id": 970699,
         "date": 1790553600,
         "platform": {
@@ -37918,22 +37231,6 @@
         "platform": {
           "id": 34,
           "name": "Android"
-        }
-      },
-      {
-        "id": 971090,
-        "date": 1798675200,
-        "platform": {
-          "id": 34,
-          "name": "Android"
-        }
-      },
-      {
-        "id": 971091,
-        "date": 1798675200,
-        "platform": {
-          "id": 39,
-          "name": "iOS"
         }
       }
     ],
@@ -38034,443 +37331,6 @@
         "type": {
           "id": 18,
           "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
-    "id": 276028,
-    "cover": {
-      "id": 605486,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocz72.jpg"
-    },
-    "first_release_date": 1791504000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 5,
-        "name": "Shooter"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 13,
-    "involved_companies": [
-      {
-        "id": 266838,
-        "company": {
-          "id": 10549,
-          "name": "HypeTrain Digital"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 295001,
-        "company": {
-          "id": 59436,
-          "name": "Paperhead te4m"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Paperhead",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 944990,
-        "date": 1791504000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 944991,
-        "date": 1791504000,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 944992,
-        "date": 1791504000,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1187372,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpg6k.jpg"
-      },
-      {
-        "id": 1187373,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpg6l.jpg"
-      },
-      {
-        "id": 1187371,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpg6j.jpg"
-      },
-      {
-        "id": 1187368,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpg6g.jpg"
-      },
-      {
-        "id": 1187369,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpg6h.jpg"
-      },
-      {
-        "id": 1187370,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpg6i.jpg"
-      }
-    ],
-    "summary": "PAPERHEAD is a fast-paced FPS game set in a world where everything is made out of cardboard and paper but is infested with horror!\nUse a pencil as a weapon and explore what exactly went wrong in the secret research facility and why suddenly papercut people were able to...bleed.\nPaperhead\u0027s Main Features\n\n- Cardboard cute style with a horror twist. Cute but horrifying!\n\n- Brutal and fast-paced combat. Slide to throw enemies in the air, kick explosive barrels into them (or enemies themselves!), and jump onto them Mario-style.\n\n- Use a Pencil as a weapon. Draw a bomb to explode enemies!\n\n- Use a Pencil as a reality-warping puzzle-solving tool. Not sure how to get through? Try to draw a door on the wall!\n\nWHY WOULD PAPER...BLEED?",
-    "videos": [
-      {
-        "id": 101374,
-        "video_id": "DqdjcF__d9A"
-      },
-      {
-        "id": 101375,
-        "video_id": "61vfviAz95U"
-      },
-      {
-        "id": 185655,
-        "video_id": "Z-zHLhZ9Isw"
-      }
-    ],
-    "websites": [
-      {
-        "id": 596047,
-        "url": "https://discord.gg/invite/FCrBmgVN9d",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 790706,
-        "url": "https://twitter.com/PAPERHEAD_GAME",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 595497,
-        "url": "https://store.steampowered.com/app/2680280/PAPERHEAD/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 596044,
-        "url": "https://www.twitch.tv/directory/category/paperhead",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 596045,
-        "url": "https://www.youtube.com/@paperhead_the_game",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 596046,
-        "url": "https://twitter.com/PAPERHEAD_GAME",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1127102,
-        "url": "https://www.xbox.com/en-us/games/store/-/9NB677KMMDZK",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 1152052,
-        "url": "https://store.playstation.com/en-us/concept/10011656",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      }
-    ]
-  },
-  {
-    "id": 302147,
-    "cover": {
-      "id": 613260,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod570.jpg"
-    },
-    "first_release_date": 1791504000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 13,
-        "name": "Simulator"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 14,
-    "involved_companies": [
-      {
-        "id": 267474,
-        "company": {
-          "id": 15683,
-          "name": "Toplitz Productions"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 417550,
-        "company": {
-          "id": 81938,
-          "name": "SpaceRocket Games"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Permafrost",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 761508,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 972271,
-        "date": 1791504000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1321368,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbko.jpg"
-      },
-      {
-        "id": 1321370,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbkq.jpg"
-      },
-      {
-        "id": 1321372,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbks.jpg"
-      },
-      {
-        "id": 1321374,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbku.jpg"
-      },
-      {
-        "id": 1321380,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbl0.jpg"
-      },
-      {
-        "id": 1321358,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbke.jpg"
-      },
-      {
-        "id": 1321360,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbkg.jpg"
-      },
-      {
-        "id": 1321362,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbki.jpg"
-      },
-      {
-        "id": 1321364,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbkk.jpg"
-      },
-      {
-        "id": 1321366,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbkm.jpg"
-      },
-      {
-        "id": 1321376,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbkw.jpg"
-      },
-      {
-        "id": 1321378,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbky.jpg"
-      },
-      {
-        "id": 1321379,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsbkz.jpg"
-      }
-    ],
-    "summary": "Embark on a brutal journey of survival in a perpetual winter. Hunt and gather resources for building and utilize deep survival mechanics to craft your way through a harsh, unforgiving landscape. Forge alliances or dominate the remnants of humanity in this chilling open world saga.",
-    "videos": [
-      {
-        "id": 114165,
-        "video_id": "aob263JBXQk"
-      },
-      {
-        "id": 143727,
-        "video_id": "B-u_e4rUz2w"
-      },
-      {
-        "id": 159485,
-        "video_id": "ig2F8rqEBK0"
-      }
-    ],
-    "websites": [
-      {
-        "id": 745185,
-        "url": "https://www.toplitz-productions.com/permafrost.html",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 823013,
-        "url": "https://store.playstation.com/en-us/concept/10010185/",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 853647,
-        "url": "https://www.gog.com/en/game/permafrost",
-        "type": {
-          "id": 17,
-          "type": "GOG"
-        }
-      },
-      {
-        "id": 730228,
-        "url": "https://www.instagram.com/permafrostgame/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 730227,
-        "url": "https://www.facebook.com/playpermafrost/",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 730229,
-        "url": "https://www.youtube.com/channel/UCyD5E2GLBzgOhNqTzZ6c2VQ",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 730226,
-        "url": "https://discord.gg/toplitz",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 730230,
-        "url": "https://x.com/permafrostgame",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 732060,
-        "url": "https://store.epicgames.com/en-US/p/permafrost-be1edd",
-        "type": {
-          "id": 16,
-          "type": "Epic"
-        }
-      },
-      {
-        "id": 682921,
-        "url": "https://www.twitch.tv/directory/category/permafrost-1",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 638960,
-        "url": "https://store.steampowered.com/app/2254990/Permafrost/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
         }
       }
     ]
@@ -38744,610 +37604,6 @@
         "type": {
           "id": 12,
           "type": "Google Play"
-        }
-      }
-    ]
-  },
-  {
-    "id": 344093,
-    "cover": {
-      "id": 594005,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocqc5.jpg"
-    },
-    "first_release_date": 1791504000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 13,
-        "name": "Simulator"
-      },
-      {
-        "id": 15,
-        "name": "Strategy"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 337093,
-        "company": {
-          "id": 152,
-          "name": "MicroProse"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 321069,
-        "company": {
-          "id": 63885,
-          "name": "Hilkojj Interactive"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Car Park Capital",
-    "platforms": [
-      {
-        "id": 3,
-        "name": "Linux"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 955480,
-        "date": 1791504000,
-        "platform": {
-          "id": 3,
-          "name": "Linux"
-        }
-      },
-      {
-        "id": 955481,
-        "date": 1791504000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1943249,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf5.jpg"
-      },
-      {
-        "id": 1943257,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nfd.jpg"
-      },
-      {
-        "id": 1943250,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf6.jpg"
-      },
-      {
-        "id": 1943256,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nfc.jpg"
-      },
-      {
-        "id": 1943244,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf0.jpg"
-      },
-      {
-        "id": 1943252,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf8.jpg"
-      },
-      {
-        "id": 1943248,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf4.jpg"
-      },
-      {
-        "id": 1943247,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf3.jpg"
-      },
-      {
-        "id": 1943254,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nfa.jpg"
-      },
-      {
-        "id": 1943245,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf1.jpg"
-      },
-      {
-        "id": 1943255,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nfb.jpg"
-      },
-      {
-        "id": 1943251,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf7.jpg"
-      },
-      {
-        "id": 1943246,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf2.jpg"
-      },
-      {
-        "id": 1943253,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nf9.jpg"
-      },
-      {
-        "id": 1943258,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nfe.jpg"
-      },
-      {
-        "id": 1943259,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15nff.jpg"
-      }
-    ],
-    "status": 4,
-    "summary": "The car industry needs you to design and build the greatest car parks that simple town life hasn\u0027t seen before. Introduce the need for car commuting and turn neighborhoods into car parks! Use propaganda to convince people to pay you for it. Fight people that see through your oily business.",
-    "videos": [
-      {
-        "id": 150353,
-        "video_id": "qkAMFumxMQ4"
-      },
-      {
-        "id": 193384,
-        "video_id": "WFsf6mL9o_I"
-      },
-      {
-        "id": 199171,
-        "video_id": "evsq709irZk"
-      }
-    ],
-    "websites": [
-      {
-        "id": 793350,
-        "url": "https://hilkojj.nl/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 793357,
-        "url": "https://discord.gg/tpyrwjGxat",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 793351,
-        "url": "https://bsky.app/profile/hilkojj.nl",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 793355,
-        "url": "https://www.youtube.com/@hilkojj",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 793354,
-        "url": "https://twitter.com/hilkojj",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 793356,
-        "url": "https://www.reddit.com/r/AutopianAgony",
-        "type": {
-          "id": 14,
-          "type": "Subreddit"
-        }
-      },
-      {
-        "id": 793126,
-        "url": "https://store.steampowered.com/app/3031880",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1092650,
-        "url": "https://www.instagram.com/hilkojj/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 1099158,
-        "url": "https://www.twitch.tv/directory/category/car-park-capital",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      }
-    ]
-  },
-  {
-    "id": 405433,
-    "cover": {
-      "id": 576249,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coccmx.jpg"
-    },
-    "first_release_date": 1791504000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 11,
-    "involved_companies": [
-      {
-        "id": 419228,
-        "company": {
-          "id": 42265,
-          "name": "Capcom Development Division 1"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 393309,
-        "company": {
-          "id": 37,
-          "name": "Capcom"
-        },
-        "developer": false,
-        "publisher": true
-      }
-    ],
-    "name": "Dragon\u0027s Dogma II: Dark Arisen Expansion",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 508,
-        "name": "Nintendo Switch 2"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 925479,
-        "date": 1791504000,
-        "platform": {
-          "id": 508,
-          "name": "Nintendo Switch 2"
-        }
-      },
-      {
-        "id": 925480,
-        "date": 1791504000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 925481,
-        "date": 1791504000,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 925482,
-        "date": 1791504000,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1855998,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13s3i.jpg"
-      },
-      {
-        "id": 1856000,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13s3k.jpg"
-      },
-      {
-        "id": 1856002,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13s3m.jpg"
-      },
-      {
-        "id": 1856005,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13s3p.jpg"
-      }
-    ],
-    "summary": "Dragon\u0027s Dogma 2: Dark Arisen enriches the dynamic fantasy world and expansive adventures of Dragon\u0027s Dogma 2 with unforgettable new tales and thrilling encounters.\n\nBased on feedback we received after the initial release of Dragon\u0027s Dogma 2, we established three goals for ourselves when we set out to update and expand the game:\nEnhanced gameplay. Expanded adventures. Enticing value.",
-    "videos": [
-      {
-        "id": 196498,
-        "video_id": "XmKyRay8hGc"
-      },
-      {
-        "id": 187230,
-        "video_id": "Ob9pYAlIHZM"
-      },
-      {
-        "id": 187235,
-        "video_id": "6ETzS9wQl7Q"
-      },
-      {
-        "id": 188945,
-        "video_id": "B6Snuv1BMjE"
-      },
-      {
-        "id": 199144,
-        "video_id": "lzLIb6UCYfo"
-      }
-    ],
-    "websites": [
-      {
-        "id": 1079700,
-        "url": "https://store.playstation.com/en-us/product/UP0102-PPSA09663_00-DD2DLCTU20000001",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 1080916,
-        "url": "https://www.xbox.com/en-us/games/store/Product/9PFQ1FKX1GKB",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 1157744,
-        "url": "https://store.steampowered.com/app/2593290",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1068000,
-        "url": "https://www.dragonsdogma.com/2da/en-us/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      }
-    ]
-  },
-  {
-    "id": 408164,
-    "cover": {
-      "id": 576250,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coccmy.jpg"
-    },
-    "first_release_date": 1791504000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 3,
-    "involved_companies": [
-      {
-        "id": 419229,
-        "company": {
-          "id": 42265,
-          "name": "Capcom Development Division 1"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 399901,
-        "company": {
-          "id": 37,
-          "name": "Capcom"
-        },
-        "developer": false,
-        "publisher": true
-      }
-    ],
-    "name": "Dragon\u0027s Dogma II: Dark Arisen",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 508,
-        "name": "Nintendo Switch 2"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 934228,
-        "date": 1791504000,
-        "platform": {
-          "id": 508,
-          "name": "Nintendo Switch 2"
-        }
-      },
-      {
-        "id": 935838,
-        "date": 1791504000,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 935839,
-        "date": 1791504000,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 935840,
-        "date": 1791504000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1873705,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145rd.jpg"
-      },
-      {
-        "id": 1873706,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145re.jpg"
-      },
-      {
-        "id": 1873707,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145rf.jpg"
-      },
-      {
-        "id": 1873714,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145rm.jpg"
-      },
-      {
-        "id": 1873709,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145rh.jpg"
-      },
-      {
-        "id": 1873713,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145rl.jpg"
-      },
-      {
-        "id": 1873708,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145rg.jpg"
-      },
-      {
-        "id": 1873710,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145ri.jpg"
-      },
-      {
-        "id": 1873711,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145rj.jpg"
-      },
-      {
-        "id": 1873712,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc145rk.jpg"
-      }
-    ],
-    "summary": "This is a bundle containing both Dragon\u0027s Dogma II and the Dragon\u0027s Dogma II: Dark Arisen Expansion.",
-    "videos": [
-      {
-        "id": 188944,
-        "video_id": "B6Snuv1BMjE"
-      },
-      {
-        "id": 189313,
-        "video_id": "Ob9pYAlIHZM"
-      },
-      {
-        "id": 199143,
-        "video_id": "lzLIb6UCYfo"
-      }
-    ],
-    "websites": [
-      {
-        "id": 1079705,
-        "url": "https://www.dragonsdogma.com/2da/en-us/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1079702,
-        "url": "https://store.playstation.com/en-us/product/UP0102-PPSA09663_00-DD2DA00000000000",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 1080922,
-        "url": "https://store.steampowered.com/sub/1686522/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1080923,
-        "url": "https://www.xbox.com/en-us/games/store/Product/9NH62MTWVBDJ",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 1085768,
-        "url": "https://www.nintendo.com/us/store/products/dragons-dogma-2-dark-arisen-switch-2/",
-        "type": {
-          "id": 24,
-          "type": "Nintendo"
         }
       }
     ]
@@ -40069,6 +38325,10 @@
     "summary": "Burn With Me is a story-centric deckbuilder filled with cozy dread and occultic mysteries. In order to summon a Personal Demon you\u0027ll master inventive gameplay with position-based synergies, and permanently burn your cards and your soul.",
     "videos": [
       {
+        "id": 206124,
+        "video_id": "n0QewQcvIXA"
+      },
+      {
         "id": 127954,
         "video_id": "cT98fmTtyQc"
       },
@@ -40124,6 +38384,14 @@
         "type": {
           "id": 15,
           "type": "Itch"
+        }
+      },
+      {
+        "id": 1173014,
+        "url": "https://www.twitch.tv/directory/category/burn-with-me",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
         }
       },
       {
@@ -46405,6 +44673,10 @@
       {
         "id": 199971,
         "video_id": "SzxtSMIzdOI"
+      },
+      {
+        "id": 206074,
+        "video_id": "YhWdDnuXVyw"
       }
     ],
     "websites": [
@@ -46485,8 +44757,8 @@
   {
     "id": 396024,
     "cover": {
-      "id": 551986,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobtwy.jpg"
+      "id": 647988,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codvzo.jpg"
     },
     "first_release_date": 1792022400,
     "game_modes": [
@@ -46682,6 +44954,14 @@
       {
         "id": 195730,
         "video_id": "8uYZrfXjPfY"
+      },
+      {
+        "id": 206079,
+        "video_id": "yGizTF9pukA"
+      },
+      {
+        "id": 206078,
+        "video_id": "4znFAa9X-DI"
       }
     ],
     "websites": [
@@ -46699,6 +44979,14 @@
         "type": {
           "id": 16,
           "type": "Epic"
+        }
+      },
+      {
+        "id": 1172563,
+        "url": "https://en.wikipedia.org/wiki/Bluey%27s_Happy_Snaps",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
         }
       },
       {
@@ -52355,6 +50643,14 @@
     ],
     "websites": [
       {
+        "id": 1172580,
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_Sports_Resort",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
+        }
+      },
+      {
         "id": 1068059,
         "url": "https://www.nintendo.com/us/store/products/nintendo-switch-sports-resort-switch-2/",
         "type": {
@@ -54042,8 +52338,8 @@
   {
     "id": 295657,
     "cover": {
-      "id": 427191,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co95mf.jpg"
+      "id": 647923,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codvxv.jpg"
     },
     "first_release_date": 1792972800,
     "game_modes": [
@@ -54197,6 +52493,10 @@
       {
         "id": 161900,
         "video_id": "g5KIwzMS8jk"
+      },
+      {
+        "id": 206034,
+        "video_id": "_z_r0_-1_oY"
       }
     ],
     "websites": [
@@ -62339,6 +60639,14 @@
         }
       },
       {
+        "id": 1172583,
+        "url": "https://en.wikipedia.org/wiki/Queen%27s_Domain",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
+        }
+      },
+      {
         "id": 1152050,
         "url": "https://store.playstation.com/en-us/concept/10019847",
         "type": {
@@ -62536,182 +60844,6 @@
         "type": {
           "id": 9,
           "type": "YouTube"
-        }
-      }
-    ]
-  },
-  {
-    "id": 421011,
-    "cover": {
-      "id": 608664,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod1nc.jpg"
-    },
-    "first_release_date": 1793318400,
-    "game_modes": [
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      },
-      {
-        "id": 4,
-        "name": "Split screen"
-      }
-    ],
-    "genres": [
-      {
-        "id": 10,
-        "name": "Racing"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      },
-      {
-        "id": 33,
-        "name": "Arcade"
-      }
-    ],
-    "hypes": 5,
-    "involved_companies": [
-      {
-        "id": 417502,
-        "company": {
-          "id": 81916,
-          "name": "GamesMrkt"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Fart Together",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 971786,
-        "date": 1793318400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1936306,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i2a.jpg"
-      },
-      {
-        "id": 1936309,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i2d.jpg"
-      },
-      {
-        "id": 1936304,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i28.jpg"
-      },
-      {
-        "id": 1936305,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i29.jpg"
-      },
-      {
-        "id": 1936307,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i2b.jpg"
-      },
-      {
-        "id": 1936308,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i2c.jpg"
-      }
-    ],
-    "summary": "Fart Together is a physics-based parkour game where 1–4 players steer the same boat using fart power. Play alone or with friends and coordinate your direction, timing, and gas power to overcome challenging obstacle courses.",
-    "videos": [
-      {
-        "id": 198134,
-        "video_id": "N6aVfoC7Dss"
-      }
-    ],
-    "websites": [
-      {
-        "id": 1126016,
-        "url": "https://www.twitch.tv/gamesmrkt",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1126021,
-        "url": "https://www.reddit.com/user/GamesMrkt/",
-        "type": {
-          "id": 14,
-          "type": "Subreddit"
-        }
-      },
-      {
-        "id": 1127131,
-        "url": "https://www.youtube.com/GamesMrkt",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1127132,
-        "url": "https://x.com/gamesmrkt",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1127126,
-        "url": "https://store.steampowered.com/app/5117550",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1127127,
-        "url": "https://gamesmrkt.com",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1127128,
-        "url": "https://discord.com/invite/jmAztYRVy4",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1127129,
-        "url": "https://www.instagram.com/farttogether/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 1127130,
-        "url": "https://www.facebook.com/GamesMrkt/",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
         }
       }
     ]
@@ -68199,6 +66331,10 @@
       {
         "id": 138924,
         "video_id": "mCJk-rFyGWw"
+      },
+      {
+        "id": 206186,
+        "video_id": "znxS1SeA9hg"
       },
       {
         "id": 162598,
@@ -74093,6 +72229,10 @@
       {
         "id": 159823,
         "video_id": "UKSzGnIToq0"
+      },
+      {
+        "id": 206189,
+        "video_id": "3dMpa5VUin4"
       },
       {
         "id": 190786,
@@ -82659,6 +80799,14 @@
           "id": 18,
           "type": "Discord"
         }
+      },
+      {
+        "id": 1172562,
+        "url": "https://en.wikipedia.org/wiki/Am_I_Nima",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
+        }
       }
     ]
   },
@@ -83020,6 +81168,222 @@
         "type": {
           "id": 14,
           "type": "Subreddit"
+        }
+      }
+    ]
+  },
+  {
+    "id": 279478,
+    "cover": {
+      "id": 451204,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9o5g.jpg"
+    },
+    "first_release_date": 1795996800,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 15,
+        "name": "Strategy"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 3,
+    "involved_companies": [
+      {
+        "id": 276802,
+        "company": {
+          "id": 55069,
+          "name": "Kipwak Studio"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Wizdom Academy",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 709344,
+        "date": 1744848000,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1005505,
+        "date": 1795996800,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1505617,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qp.jpg"
+      },
+      {
+        "id": 1505618,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qq.jpg"
+      },
+      {
+        "id": 1505619,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qr.jpg"
+      },
+      {
+        "id": 1505620,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qs.jpg"
+      },
+      {
+        "id": 1505621,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qt.jpg"
+      },
+      {
+        "id": 1505622,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qu.jpg"
+      },
+      {
+        "id": 1505623,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qv.jpg"
+      },
+      {
+        "id": 1505625,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qx.jpg"
+      },
+      {
+        "id": 1505627,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qz.jpg"
+      },
+      {
+        "id": 1505629,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9r1.jpg"
+      },
+      {
+        "id": 1505624,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qw.jpg"
+      },
+      {
+        "id": 1505626,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9qy.jpg"
+      },
+      {
+        "id": 1505628,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9r0.jpg"
+      },
+      {
+        "id": 1505630,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw9r2.jpg"
+      }
+    ],
+    "summary": "Build and manage your wizard academy as the headmaster. Feel the city-building thrill of constructing your magic school. Recruit students, guide them to become wizards, control resources, customize your castle, and expand your academy\u0027s influence and prestige. Start your legacy today!",
+    "videos": [
+      {
+        "id": 115240,
+        "video_id": "ZpBzTJQZtjk"
+      },
+      {
+        "id": 194627,
+        "video_id": "DbK5xTZU6ew"
+      },
+      {
+        "id": 194628,
+        "video_id": "qhKklx4-tTA"
+      }
+    ],
+    "websites": [
+      {
+        "id": 611071,
+        "url": "https://www.wizdomacademy.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 654237,
+        "url": "https://www.instagram.com/wizdomaca/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 654238,
+        "url": "https://discord.gg/invite/dyZk5UMCzw",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 654234,
+        "url": "https://www.youtube.com/@WizdomAcademyGame",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 654233,
+        "url": "https://www.twitch.tv/directory/category/wizdom-academy",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 601730,
+        "url": "https://store.steampowered.com/app/2668000",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 654236,
+        "url": "https://twitter.com/WizdomGame",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 654239,
+        "url": "https://www.reddit.com/r/wizdomacademy/",
+        "type": {
+          "id": 14,
+          "type": "Subreddit"
+        }
+      },
+      {
+        "id": 654235,
+        "url": "https://www.facebook.com/people/Wizdom-Academy/100094656188383/",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
         }
       }
     ]
@@ -85639,6 +84003,10 @@
       {
         "id": 199509,
         "video_id": "arpgh5zxsRE"
+      },
+      {
+        "id": 206087,
+        "video_id": "m8Jsi2KfRbI"
       }
     ],
     "websites": [
@@ -86328,6 +84696,10 @@
       {
         "id": 13,
         "name": "Simulator"
+      },
+      {
+        "id": 15,
+        "name": "Strategy"
       }
     ],
     "hypes": 38,
@@ -86938,6 +85310,10 @@
       {
         "id": 3,
         "name": "Co-operative"
+      },
+      {
+        "id": 4,
+        "name": "Split screen"
       }
     ],
     "genres": [
@@ -87101,6 +85477,14 @@
         "type": {
           "id": 3,
           "type": "Wikipedia"
+        }
+      },
+      {
+        "id": 1172474,
+        "url": "https://discord.com/invite/rayman?proof\u003d61f8f3922a5289d4",
+        "type": {
+          "id": 18,
+          "type": "Discord"
         }
       },
       {
@@ -87651,19 +86035,19 @@
     ],
     "websites": [
       {
+        "id": 1172475,
+        "url": "https://store.steampowered.com/app/4200960",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
         "id": 1067176,
         "url": "https://www.nightdivestudios.com/",
         "type": {
           "id": 1,
           "type": "Official Website"
-        }
-      },
-      {
-        "id": 1067143,
-        "url": "https://store.steampowered.com/app/4200960/Thief_The_Dark_Project_Remastered/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
         }
       },
       {
@@ -88668,6 +87052,10 @@
         "name": "PC (Microsoft Windows)"
       },
       {
+        "id": 167,
+        "name": "PlayStation 5"
+      },
+      {
         "id": 14,
         "name": "Mac"
       },
@@ -88707,6 +87095,14 @@
         "platform": {
           "id": 130,
           "name": "Nintendo Switch"
+        }
+      },
+      {
+        "id": 1005610,
+        "date": 1798761600,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
         }
       }
     ],
@@ -88753,6 +87149,10 @@
       {
         "id": 196251,
         "video_id": "dIxeRAxygYI"
+      },
+      {
+        "id": 206097,
+        "video_id": "PljH0Uk3Ifg"
       }
     ],
     "websites": [
@@ -88810,6 +87210,14 @@
         "type": {
           "id": 13,
           "type": "Steam"
+        }
+      },
+      {
+        "id": 1173030,
+        "url": "https://www.twitch.tv/directory/category/heidis-legacy-mountains-calling",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
         }
       },
       {
@@ -89117,6 +87525,10 @@
       {
         "id": 201888,
         "video_id": "DJWF4TCITrs"
+      },
+      {
+        "id": 206084,
+        "video_id": "ypg1DfW5gOI"
       }
     ],
     "websites": [
@@ -89386,9 +87798,21 @@
       {
         "id": 6,
         "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
       }
     ],
     "release_dates": [
+      {
+        "id": 1005431,
+        "date": 1796342400,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      },
       {
         "id": 993784,
         "date": 1796342400,
@@ -89448,6 +87872,7 @@
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16pbw.jpg"
       }
     ],
+    "status": 4,
     "summary": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players.",
     "videos": [
       {
@@ -89465,8 +87890,8 @@
         }
       },
       {
-        "id": 1157492,
-        "url": "https://store.steampowered.com/app/5275590/",
+        "id": 1172558,
+        "url": "https://store.steampowered.com/app/5275590",
         "type": {
           "id": 13,
           "type": "Steam"
@@ -89679,6 +88104,10 @@
     ],
     "genres": [
       {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
         "id": 31,
         "name": "Adventure"
       },
@@ -89716,7 +88145,7 @@
     ],
     "release_dates": [
       {
-        "id": 982700,
+        "id": 1005459,
         "date": 1796601600,
         "platform": {
           "id": 3,
@@ -89724,19 +88153,19 @@
         }
       },
       {
-        "id": 982701,
-        "date": 1796601600,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 982702,
+        "id": 1005460,
         "date": 1796601600,
         "platform": {
           "id": 14,
           "name": "Mac"
+        }
+      },
+      {
+        "id": 1005461,
+        "date": 1796601600,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
         }
       }
     ],
@@ -90258,6 +88687,10 @@
       {
         "id": 6,
         "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
       }
     ],
     "release_dates": [
@@ -90267,6 +88700,14 @@
         "platform": {
           "id": 6,
           "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1005463,
+        "date": 1796601600,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
         }
       }
     ],
@@ -90313,14 +88754,6 @@
     ],
     "websites": [
       {
-        "id": 989101,
-        "url": "https://store.steampowered.com/app/3749760/Sushi_On_Wheels/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
         "id": 989102,
         "url": "https://greenerapture.com/",
         "type": {
@@ -90350,6 +88783,182 @@
         "type": {
           "id": 9,
           "type": "YouTube"
+        }
+      },
+      {
+        "id": 1172596,
+        "url": "https://store.steampowered.com/app/3749760",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      }
+    ]
+  },
+  {
+    "id": 408433,
+    "cover": {
+      "id": 608279,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod1cn.jpg"
+    },
+    "first_release_date": 1796601600,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 15,
+        "name": "Strategy"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 408686,
+        "company": {
+          "id": 80298,
+          "name": "Polykite Games"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Bee Space",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1005469,
+        "date": 1796601600,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      },
+      {
+        "id": 1005470,
+        "date": 1796601600,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1871548,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1443g.jpg"
+      },
+      {
+        "id": 1871549,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1443h.jpg"
+      },
+      {
+        "id": 1871550,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1443i.jpg"
+      },
+      {
+        "id": 1871551,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1443j.jpg"
+      },
+      {
+        "id": 1871552,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1443k.jpg"
+      },
+      {
+        "id": 1871553,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1443l.jpg"
+      },
+      {
+        "id": 1871554,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1443m.jpg"
+      },
+      {
+        "id": 1871555,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1443n.jpg"
+      }
+    ],
+    "summary": "Plant flowers and deploy tech from orbit in this roguelike deckbuilder! Terraform tiny hex grid islands as advanced space Bees. Contend with fickle weather, strange creatures, mysterious artifacts and meddling bosses as you reclaim Earth for all Bee-Kind!",
+    "videos": [
+      {
+        "id": 193215,
+        "video_id": "zhPpMXP7v3s"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1078981,
+        "url": "https://store.steampowered.com/app/3462780",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1078982,
+        "url": "https://beespacegame.com",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 1078983,
+        "url": "https://discord.gg/NE4WpKnDJZ",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1155008,
+        "url": "https://www.instagram.com/beespacegame/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 1155009,
+        "url": "https://bsky.app/profile/beespacegame.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 1155010,
+        "url": "https://x.com/BeeSpaceGame",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1155011,
+        "url": "https://www.facebook.com/beespacegame",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
         }
       }
     ]
@@ -90495,6 +89104,194 @@
     ]
   },
   {
+    "id": 421011,
+    "cover": {
+      "id": 608664,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod1nc.jpg"
+    },
+    "first_release_date": 1796601600,
+    "game_modes": [
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      },
+      {
+        "id": 4,
+        "name": "Split screen"
+      }
+    ],
+    "genres": [
+      {
+        "id": 10,
+        "name": "Racing"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 33,
+        "name": "Arcade"
+      }
+    ],
+    "hypes": 5,
+    "involved_companies": [
+      {
+        "id": 417502,
+        "company": {
+          "id": 81916,
+          "name": "GamesMrkt"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Fart Together",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1005692,
+        "date": 1796601600,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1005693,
+        "date": 1796601600,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1936306,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i2a.jpg"
+      },
+      {
+        "id": 1936309,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i2d.jpg"
+      },
+      {
+        "id": 1936304,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i28.jpg"
+      },
+      {
+        "id": 1936305,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i29.jpg"
+      },
+      {
+        "id": 1936307,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i2b.jpg"
+      },
+      {
+        "id": 1936308,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15i2c.jpg"
+      }
+    ],
+    "summary": "Fart Together is a physics-based parkour game where 1–4 players steer the same boat using fart power. Play alone or with friends and coordinate your direction, timing, and gas power to overcome challenging obstacle courses.",
+    "videos": [
+      {
+        "id": 198134,
+        "video_id": "N6aVfoC7Dss"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1126016,
+        "url": "https://www.twitch.tv/gamesmrkt",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 1126021,
+        "url": "https://www.reddit.com/user/GamesMrkt/",
+        "type": {
+          "id": 14,
+          "type": "Subreddit"
+        }
+      },
+      {
+        "id": 1127131,
+        "url": "https://www.youtube.com/GamesMrkt",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1127132,
+        "url": "https://x.com/gamesmrkt",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1127126,
+        "url": "https://store.steampowered.com/app/5117550",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1127127,
+        "url": "https://gamesmrkt.com",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 1127128,
+        "url": "https://discord.com/invite/jmAztYRVy4",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1127129,
+        "url": "https://www.instagram.com/farttogether/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 1127130,
+        "url": "https://www.facebook.com/GamesMrkt/",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      }
+    ]
+  },
+  {
     "id": 423849,
     "cover": {
       "id": 646136,
@@ -90617,6 +89414,7 @@
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160cc.jpg"
       }
     ],
+    "status": 4,
     "summary": "Explore an ancient, living forest as a tiny gnome in this co-op PVE survival crafting adventure inspired by Nordic folklore. Gather, craft and build a home for your gnome family amongst the treetops, and encounter the Väsen, mythical beings both friendly and dangerous. Play solo or up to 8 players.",
     "videos": [
       {
@@ -96228,261 +95026,6 @@
         "type": {
           "id": 1,
           "type": "Official Website"
-        }
-      }
-    ]
-  },
-  {
-    "id": 152268,
-    "cover": {
-      "id": 561059,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc0wz.jpg"
-    },
-    "first_release_date": 1798675200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 23,
-    "involved_companies": [
-      {
-        "id": 174781,
-        "company": {
-          "id": 15181,
-          "name": "Pixelated Milk"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "SacriFire",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 48,
-        "name": "PlayStation 4"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      },
-      {
-        "id": 49,
-        "name": "Xbox One"
-      },
-      {
-        "id": 130,
-        "name": "Nintendo Switch"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 546001,
-        "platform": {
-          "id": 130,
-          "name": "Nintendo Switch"
-        }
-      },
-      {
-        "id": 546003,
-        "platform": {
-          "id": 48,
-          "name": "PlayStation 4"
-        }
-      },
-      {
-        "id": 546004,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 546005,
-        "platform": {
-          "id": 49,
-          "name": "Xbox One"
-        }
-      },
-      {
-        "id": 546006,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 890424,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 489218,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scahhe.jpg"
-      },
-      {
-        "id": 489219,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scahhf.jpg"
-      },
-      {
-        "id": 489221,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scahhh.jpg"
-      },
-      {
-        "id": 489220,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scahhg.jpg"
-      },
-      {
-        "id": 781606,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgr3a.jpg"
-      },
-      {
-        "id": 781607,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgr3b.jpg"
-      },
-      {
-        "id": 781608,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgr3c.jpg"
-      }
-    ],
-    "summary": "A modern JRPG-inspired game with a unique battle system, rich story, fantastic visuals and music by Motoi Sakuraba.",
-    "videos": [
-      {
-        "id": 50968,
-        "video_id": "5RTZnFpigyA"
-      },
-      {
-        "id": 91196,
-        "video_id": "s1OqKbXFawU"
-      },
-      {
-        "id": 190479,
-        "video_id": "ItDyvQYpacM"
-      },
-      {
-        "id": 115920,
-        "video_id": "cFwD27_Q1bo"
-      },
-      {
-        "id": 145667,
-        "video_id": "HGiuOi4c0Iw"
-      },
-      {
-        "id": 149047,
-        "video_id": "cit55FCbnMc"
-      },
-      {
-        "id": 153307,
-        "video_id": "nqCKjxJfi9Y"
-      },
-      {
-        "id": 190801,
-        "video_id": "0SU7IzdGqj8"
-      },
-      {
-        "id": 169576,
-        "video_id": "_4fGG9184PE"
-      },
-      {
-        "id": 173198,
-        "video_id": "eWzaJ4X8Yn0"
-      },
-      {
-        "id": 184397,
-        "video_id": "JRxXTzl8-Z4"
-      }
-    ],
-    "websites": [
-      {
-        "id": 186614,
-        "url": "https://twitter.com/pixelated_milk",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 743890,
-        "url": "https://www.twitch.tv/directory/category/sacrifire",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 733062,
-        "url": "https://bsky.app/profile/pixelatedmilk.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 186612,
-        "url": "https://store.steampowered.com/app/1661330",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 206460,
-        "url": "https://www.gog.com/game/sacrifire",
-        "type": {
-          "id": 17,
-          "type": "GOG"
-        }
-      },
-      {
-        "id": 279280,
-        "url": "https://discord.gg/N8CCVNkCkj",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 515046,
-        "url": "https://www.reddit.com/r/SacriFire_Game",
-        "type": {
-          "id": 14,
-          "type": "Subreddit"
-        }
-      },
-      {
-        "id": 1008248,
-        "url": "https://www.facebook.com/sacrifiregame/",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
         }
       }
     ]
@@ -102735,6 +101278,1027 @@
         "type": {
           "id": 5,
           "type": "Twitter"
+        }
+      }
+    ]
+  },
+  {
+    "id": 267813,
+    "cover": {
+      "id": 338509,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7971.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      }
+    ],
+    "hypes": 2,
+    "name": "The Lab Thing",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 838183,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1150544,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sconrk.jpg"
+      },
+      {
+        "id": 1150547,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sconrn.jpg"
+      },
+      {
+        "id": 1150549,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sconrp.jpg"
+      },
+      {
+        "id": 1150552,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sconrs.jpg"
+      },
+      {
+        "id": 1150557,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sconrx.jpg"
+      },
+      {
+        "id": 1150559,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sconrz.jpg"
+      },
+      {
+        "id": 1150560,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scons0.jpg"
+      }
+    ],
+    "summary": "The lab thing is a first-person survival horror game. Explore a mysterious secret lab and play as the only human left alive. Gather all the scientist\u0027s notes about the monster, upgrade backpack items, record information and try to escape before you join the body collection of the lab thing!",
+    "videos": [
+      {
+        "id": 99978,
+        "video_id": "yv2Ej70K-Xk"
+      },
+      {
+        "id": 99979,
+        "video_id": "Txfpi4oA4mc"
+      }
+    ],
+    "websites": [
+      {
+        "id": 590314,
+        "url": "https://www.twitch.tv/directory/category/the-lab-thing",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 590316,
+        "url": "https://twitter.com/Metapolisgames",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 583777,
+        "url": "https://www.metapolis.games/the-lab-thing",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 583776,
+        "url": "https://store.steampowered.com/app/2605430",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 590315,
+        "url": "https://www.youtube.com/channel/UCogOXj_lHZVCg66YZnMOkww",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      }
+    ]
+  },
+  {
+    "id": 268212,
+    "cover": {
+      "id": 513325,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cob031.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 9,
+    "involved_companies": [
+      {
+        "id": 365706,
+        "company": {
+          "id": 50972,
+          "name": "xena-spectrale"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Tower of Tears",
+    "platforms": [
+      {
+        "id": 3,
+        "name": "Linux"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 856197,
+        "date": 1798675200,
+        "platform": {
+          "id": 3,
+          "name": "Linux"
+        }
+      },
+      {
+        "id": 856198,
+        "date": 1798675200,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      },
+      {
+        "id": 856196,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1151885,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scoost.jpg"
+      },
+      {
+        "id": 1151886,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scoosu.jpg"
+      },
+      {
+        "id": 1151888,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scoosw.jpg"
+      },
+      {
+        "id": 1151891,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scoosz.jpg"
+      },
+      {
+        "id": 1151894,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scoot2.jpg"
+      },
+      {
+        "id": 1151896,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scoot4.jpg"
+      }
+    ],
+    "summary": "A 3D Survival-Horror Metroidvania in a vast, interconnected tower ruled by cryptic systems, strange residents and esoteric mysteries...",
+    "videos": [
+      {
+        "id": 101678,
+        "video_id": "s51o9nx1fz0"
+      }
+    ],
+    "websites": [
+      {
+        "id": 904552,
+        "url": "https://www.instagram.com/xenaspectrale/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 904553,
+        "url": "https://x.com/xena_spectrale",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 904554,
+        "url": "https://bsky.app/profile/xena-spectrale.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 904555,
+        "url": "https://www.youtube.com/@xena-spectrale",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 584225,
+        "url": "https://store.steampowered.com/app/2559740",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      }
+    ]
+  },
+  {
+    "id": 271897,
+    "cover": {
+      "id": 388507,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8brv.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "name": "Music Power Up",
+    "platforms": [
+      {
+        "id": 3,
+        "name": "Linux"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 846524,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 846522,
+        "date": 1798675200,
+        "platform": {
+          "id": 3,
+          "name": "Linux"
+        }
+      },
+      {
+        "id": 846523,
+        "date": 1798675200,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1166131,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsj.jpg"
+      },
+      {
+        "id": 1166124,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsc.jpg"
+      },
+      {
+        "id": 1166132,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsk.jpg"
+      },
+      {
+        "id": 1166133,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsl.jpg"
+      },
+      {
+        "id": 1166134,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsm.jpg"
+      },
+      {
+        "id": 1166125,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsd.jpg"
+      },
+      {
+        "id": 1166126,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozse.jpg"
+      },
+      {
+        "id": 1166127,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsf.jpg"
+      },
+      {
+        "id": 1166135,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsn.jpg"
+      },
+      {
+        "id": 1166136,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozso.jpg"
+      },
+      {
+        "id": 1166128,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsg.jpg"
+      },
+      {
+        "id": 1166129,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsh.jpg"
+      },
+      {
+        "id": 1166130,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scozsi.jpg"
+      }
+    ],
+    "summary": "As a musician in the 1980s, create music for early video games. Make your own sounds and melodies from scratch, or use pre-composed patterns. Play games, upgrade the music app, meet programmers, editors and musicians, find your next music job, in the crazy decade that started the digital revolution.",
+    "websites": [
+      {
+        "id": 589280,
+        "url": "https://store.steampowered.com/app/2246370",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 663197,
+        "url": "https://musicpowerup.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 663199,
+        "url": "https://discord.gg/zJPvcss4tp",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 663198,
+        "url": "https://www.twitch.tv/directory/category/music-power-up",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      }
+    ]
+  },
+  {
+    "id": 273275,
+    "cover": {
+      "id": 416831,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8xmn.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 34,
+        "name": "Visual Novel"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 292155,
+        "company": {
+          "id": 50496,
+          "name": "Moonthsoft"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "The Bugs Manor",
+    "platforms": [
+      {
+        "id": 3,
+        "name": "Linux"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 848391,
+        "date": 1798675200,
+        "platform": {
+          "id": 3,
+          "name": "Linux"
+        }
+      },
+      {
+        "id": 848392,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1172873,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp4zt.jpg"
+      },
+      {
+        "id": 1172874,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp4zu.jpg"
+      },
+      {
+        "id": 1172875,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp4zv.jpg"
+      },
+      {
+        "id": 1172876,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp4zw.jpg"
+      },
+      {
+        "id": 1172877,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp4zx.jpg"
+      }
+    ],
+    "status": 4,
+    "summary": "The Bugs Manor is a free 2D pixel art horror game. Explore a cursed mansion, hide from scary monsters, and solve puzzles with an inventory-free gameplay, focused on direct interactions with the environment. Can you survive your first night in this haunted house and uncover its mysteries?",
+    "videos": [
+      {
+        "id": 100222,
+        "video_id": "YOLO8yjMsbs"
+      },
+      {
+        "id": 130383,
+        "video_id": "7OFSC8sWxto"
+      }
+    ],
+    "websites": [
+      {
+        "id": 734552,
+        "url": "https://moonthsoft.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 591284,
+        "url": "https://www.instagram.com/moonthsoft/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 591395,
+        "url": "https://store.steampowered.com/app/2078280",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 741844,
+        "url": "https://bsky.app/profile/moonthsoft.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 685447,
+        "url": "https://moonthsoft.itch.io/the-bugs-manor",
+        "type": {
+          "id": 15,
+          "type": "Itch"
+        }
+      },
+      {
+        "id": 591283,
+        "url": "https://twitter.com/moonthsoft",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 591282,
+        "url": "https://www.youtube.com/@moonthsoft",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      }
+    ]
+  },
+  {
+    "id": 274455,
+    "cover": {
+      "id": 391707,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8e8r.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "name": "Soul Blade",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 848357,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1178681,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h5.jpg"
+      },
+      {
+        "id": 1178679,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h3.jpg"
+      },
+      {
+        "id": 1178682,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h6.jpg"
+      },
+      {
+        "id": 1178683,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h7.jpg"
+      },
+      {
+        "id": 1178684,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h8.jpg"
+      },
+      {
+        "id": 1178687,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9hb.jpg"
+      },
+      {
+        "id": 1178680,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h4.jpg"
+      },
+      {
+        "id": 1178686,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9ha.jpg"
+      },
+      {
+        "id": 1178685,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h9.jpg"
+      }
+    ],
+    "summary": "\"Soul Blade\" is a 2D platform action game with classic hand-drawn 2D animations that provide a smooth and immersive visual experience. The combat system is built around the \"swordplay\" mechanism, delivering intense and exhilarating battles.",
+    "websites": [
+      {
+        "id": 974557,
+        "url": "https://www.youtube.com/channel/UCZ-37kCsVCT9E5IxGY6G9fA",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 974558,
+        "url": "https://discord.gg/mrEeaq8aTV",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 974559,
+        "url": "https://x.com/LuckyooEN",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 592959,
+        "url": "https://store.steampowered.com/app/2658410",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      }
+    ]
+  },
+  {
+    "id": 275560,
+    "cover": {
+      "id": 380659,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co85pv.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 4,
+    "involved_companies": [
+      {
+        "id": 275155,
+        "company": {
+          "id": 41274,
+          "name": "DEVBEEF"
+        },
+        "developer": true,
+        "publisher": true
+      },
+      {
+        "id": 431398,
+        "company": {
+          "id": 65577,
+          "name": "Shochiku"
+        },
+        "developer": false,
+        "publisher": true
+      }
+    ],
+    "name": "Dr. Finklestein\u0027s Marvelous Room",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 842670,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1184785,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6p.jpg"
+      },
+      {
+        "id": 1184786,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6q.jpg"
+      },
+      {
+        "id": 1184787,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6r.jpg"
+      },
+      {
+        "id": 1184788,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6s.jpg"
+      },
+      {
+        "id": 1184783,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6n.jpg"
+      },
+      {
+        "id": 1184784,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6o.jpg"
+      }
+    ],
+    "summary": "Dr. Finklestein\u0027s Marvelous Room is a community run experimental story game. With the end of the world fast approaching, Dr. Gumphrey Finklestein announces his plans for a groundbreaking scientific experiment. What will it entail? Does even he know?",
+    "videos": [
+      {
+        "id": 102120,
+        "video_id": "rD9H_78Z6sY"
+      },
+      {
+        "id": 102121,
+        "video_id": "61rC7uka3R0"
+      },
+      {
+        "id": 113973,
+        "video_id": "2cVD6B7ivqM"
+      }
+    ],
+    "websites": [
+      {
+        "id": 598712,
+        "url": "https://twitter.com/devbeef",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 900253,
+        "url": "https://bsky.app/profile/devbeef.com",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 745796,
+        "url": "https://www.youtube.com/@devbeef",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 594682,
+        "url": "https://store.steampowered.com/app/2238620",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 637934,
+        "url": "https://store.epicgames.com/en-US/p/dr-finklesteins-marvelous-room-187563",
+        "type": {
+          "id": 16,
+          "type": "Epic"
+        }
+      },
+      {
+        "id": 652657,
+        "url": "https://devbeef.com/dfmr/progress",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 652658,
+        "url": "https://discord.gg/invite/A3H6TsDbmY",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 598711,
+        "url": "https://www.twitch.tv/directory/category/dr-finklesteins-marvelous-room",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      }
+    ]
+  },
+  {
+    "id": 275747,
+    "cover": {
+      "id": 342530,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7caq.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      }
+    ],
+    "genres": [
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 5,
+    "name": "Dungeons Deep",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 827146,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1185887,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf1b.jpg"
+      },
+      {
+        "id": 1185886,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf1a.jpg"
+      },
+      {
+        "id": 1185882,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf16.jpg"
+      },
+      {
+        "id": 1185881,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf15.jpg"
+      },
+      {
+        "id": 1185883,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf17.jpg"
+      },
+      {
+        "id": 1185884,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf18.jpg"
+      },
+      {
+        "id": 1185885,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf19.jpg"
+      }
+    ],
+    "status": 4,
+    "summary": "Plunge into the Dungeons Deep! A dark-fantasy ARPG featuring vast underworlds full of horrifying monsters and ancient treasures. Liberate the old lands of Antioch for those who still remain.",
+    "websites": [
+      {
+        "id": 598146,
+        "url": "https://www.youtube.com/@dungeonsdeepgame",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 813505,
+        "url": "https://discord.gg/2gtEdXDYDB",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 813503,
+        "url": "https://twitter.com/dungeons_deep",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 813504,
+        "url": "https://www.facebook.com/profile.php?id\u003d61565036600620",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 595059,
+        "url": "https://store.steampowered.com/app/2636460",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 598145,
+        "url": "https://twitter.com/dungeons_deep",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 598144,
+        "url": "https://store.epicgames.com/en-US/p/dungeons-deep-e4570b",
+        "type": {
+          "id": 16,
+          "type": "Epic"
         }
       }
     ]
