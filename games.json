@@ -2231,6 +2231,10 @@
         "video_id": "MgombKx56fc"
       },
       {
+        "id": 206372,
+        "video_id": "PO-w_m2R1eE"
+      },
+      {
         "id": 199959,
         "video_id": "66hYICACR3g"
       }
@@ -6213,6 +6217,303 @@
     ]
   },
   {
+    "id": 159299,
+    "cover": {
+      "id": 162526,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co3hem.jpg"
+    },
+    "first_release_date": 1679529600,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 2,
+        "name": "Point-and-click"
+      },
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 34,
+        "name": "Visual Novel"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 193539,
+        "company": {
+          "id": 11662,
+          "name": "Annapurna Interactive"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 193540,
+        "company": {
+          "id": 23666,
+          "name": "Daniel Benmergui"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Storyteller",
+    "platforms": [
+      {
+        "id": 169,
+        "name": "Xbox Series X|S"
+      },
+      {
+        "id": 508,
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": 34,
+        "name": "Android"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 39,
+        "name": "iOS"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
+      },
+      {
+        "id": 130,
+        "name": "Nintendo Switch"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 423028,
+        "date": 1679529600,
+        "platform": {
+          "id": 130,
+          "name": "Nintendo Switch"
+        }
+      },
+      {
+        "id": 521022,
+        "date": 1695686400,
+        "platform": {
+          "id": 39,
+          "name": "iOS"
+        }
+      },
+      {
+        "id": 423029,
+        "date": 1679529600,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 521023,
+        "date": 1695686400,
+        "platform": {
+          "id": 34,
+          "name": "Android"
+        }
+      },
+      {
+        "id": 1006513,
+        "date": 1800403200,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      },
+      {
+        "id": 1006514,
+        "date": 1800403200,
+        "platform": {
+          "id": 169,
+          "name": "Xbox Series X|S"
+        }
+      },
+      {
+        "id": 1006515,
+        "date": 1800403200,
+        "platform": {
+          "id": 508,
+          "name": "Nintendo Switch 2"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 552366,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scbu7i.jpg"
+      },
+      {
+        "id": 552367,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scbu7j.jpg"
+      },
+      {
+        "id": 552368,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scbu7k.jpg"
+      },
+      {
+        "id": 552369,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scbu7l.jpg"
+      },
+      {
+        "id": 552370,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scbu7m.jpg"
+      }
+    ],
+    "summary": "With Storyteller you are the one writing the stories! Start with a title, characters and settings and create your own twist on stories familiar and new.",
+    "videos": [
+      {
+        "id": 52975,
+        "video_id": "evbrPS8xw8w"
+      },
+      {
+        "id": 78216,
+        "video_id": "rwfI0L40480"
+      },
+      {
+        "id": 92952,
+        "video_id": "3XhvqQ5vKEo"
+      },
+      {
+        "id": 206321,
+        "video_id": "-hErAIR9QdU"
+      }
+    ],
+    "websites": [
+      {
+        "id": 274162,
+        "url": "https://en.wikipedia.org/wiki/Storyteller_(video_game)",
+        "type": {
+          "id": 3,
+          "type": "Wikipedia"
+        }
+      },
+      {
+        "id": 205225,
+        "url": "https://store.steampowered.com/app/1624540/Storyteller",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 585521,
+        "url": "http://itunes.apple.com/us/app/id1608097488#?platform\u003dipad",
+        "type": {
+          "id": 11,
+          "type": "App Store (iPad)"
+        }
+      },
+      {
+        "id": 763647,
+        "url": "https://www.nintendo.com/store/products/storyteller-switch/",
+        "type": {
+          "id": 24,
+          "type": "Nintendo"
+        }
+      },
+      {
+        "id": 259650,
+        "url": "https://annapurnainteractive.com/games/storyteller",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 259653,
+        "url": "https://www.facebook.com/AnnapurnaInteractive",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 615344,
+        "url": "https://www.twitch.tv/directory/category/storyteller",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 585520,
+        "url": "http://itunes.apple.com/us/app/id1608097488#?platform\u003diphone",
+        "type": {
+          "id": 10,
+          "type": "App Store (iPhone)"
+        }
+      },
+      {
+        "id": 588175,
+        "url": "https://play.google.com/store/apps/details?id\u003dcom.netflix.NGP.Storyteller",
+        "type": {
+          "id": 12,
+          "type": "Google Play"
+        }
+      },
+      {
+        "id": 259656,
+        "url": "https://discord.gg/invite/annapurnainteractive",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 259655,
+        "url": "https://www.instagram.com/annapurnainteractive",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 259654,
+        "url": "https://twitter.com/danielben",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 259652,
+        "url": "https://www.youtube.com/playlist?list\u003dPL2eHB46xBHZbx5S5V9iRJR3wD1IBqA3Of",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      }
+    ]
+  },
+  {
     "id": 132181,
     "cover": {
       "id": 295056,
@@ -7775,8 +8076,8 @@
   {
     "id": 127165,
     "cover": {
-      "id": 578103,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coce2f.jpg"
+      "id": 648339,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codw9f.jpg"
     },
     "first_release_date": 1709596800,
     "game_modes": [
@@ -7902,6 +8203,14 @@
     ],
     "screenshots": [
       {
+        "id": 2013623,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175pz.jpg"
+      },
+      {
+        "id": 2013624,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175q0.jpg"
+      },
+      {
         "id": 1679318,
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/sczzrq.jpg"
       },
@@ -7963,6 +8272,14 @@
       {
         "id": 179540,
         "video_id": "W3lwJnw4nxk"
+      },
+      {
+        "id": 206227,
+        "video_id": "_XsKr0VCx94"
+      },
+      {
+        "id": 206228,
+        "video_id": "hDwYopX5Nmc"
       }
     ],
     "websites": [
@@ -15835,6 +16152,15 @@
         },
         "developer": false,
         "publisher": true
+      },
+      {
+        "id": 433398,
+        "company": {
+          "id": 12468,
+          "name": "Titutitech"
+        },
+        "developer": false,
+        "publisher": false
       }
     ],
     "name": "Popucom",
@@ -19714,6 +20040,258 @@
     ]
   },
   {
+    "id": 197073,
+    "cover": {
+      "id": 222557,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co4rq5.jpg"
+    },
+    "first_release_date": 1759795200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 2,
+        "name": "Point-and-click"
+      },
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 6,
+    "involved_companies": [
+      {
+        "id": 171740,
+        "company": {
+          "id": 41350,
+          "name": "StudioBando"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Sopa: Tale of the Stolen Potato",
+    "platforms": [
+      {
+        "id": 169,
+        "name": "Xbox Series X|S"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
+      },
+      {
+        "id": 49,
+        "name": "Xbox One"
+      },
+      {
+        "id": 130,
+        "name": "Nintendo Switch"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 817635,
+        "date": 1759795200,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      },
+      {
+        "id": 817633,
+        "date": 1759795200,
+        "platform": {
+          "id": 169,
+          "name": "Xbox Series X|S"
+        }
+      },
+      {
+        "id": 817634,
+        "date": 1759795200,
+        "platform": {
+          "id": 49,
+          "name": "Xbox One"
+        }
+      },
+      {
+        "id": 817632,
+        "date": 1759795200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1006455,
+        "date": 1801785600,
+        "platform": {
+          "id": 130,
+          "name": "Nintendo Switch"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 773467,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgkt7.jpg"
+      },
+      {
+        "id": 773469,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgkt9.jpg"
+      },
+      {
+        "id": 773471,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgktb.jpg"
+      },
+      {
+        "id": 773473,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgktd.jpg"
+      },
+      {
+        "id": 773475,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgktf.jpg"
+      },
+      {
+        "id": 773465,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgkt5.jpg"
+      },
+      {
+        "id": 773463,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgkt3.jpg"
+      },
+      {
+        "id": 773464,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgkt4.jpg"
+      },
+      {
+        "id": 773462,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scgkt2.jpg"
+      }
+    ],
+    "summary": "Emotional narrative adventure about the things we pass along. Inspired by Miyazaki, Coco, and The Little Prince.",
+    "videos": [
+      {
+        "id": 68348,
+        "video_id": "VZriGvcPYY0"
+      },
+      {
+        "id": 91650,
+        "video_id": "nTQSwaFHtiU"
+      },
+      {
+        "id": 115808,
+        "video_id": "xineNRm4RhE"
+      },
+      {
+        "id": 115861,
+        "video_id": "kvqJI4XGgGU"
+      },
+      {
+        "id": 206306,
+        "video_id": "GVjcDZG3qh0"
+      }
+    ],
+    "websites": [
+      {
+        "id": 802411,
+        "url": "https://www.instagram.com/studiobando/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 802410,
+        "url": "https://www.youtube.com/channel/UCWdY0sPhEGoIBXXP6PgCqPQ",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 802412,
+        "url": "https://www.facebook.com/StudioBando/",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 893567,
+        "url": "https://store.playstation.com/en-us/concept/10016709",
+        "type": {
+          "id": 23,
+          "type": "Playstation"
+        }
+      },
+      {
+        "id": 275231,
+        "url": "https://store.steampowered.com/app/1935330",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 488537,
+        "url": "https://www.twitch.tv/directory/game/Sopa",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 557415,
+        "url": "https://sopagame.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 557417,
+        "url": "https://twitter.com/StudioBando",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 557418,
+        "url": "https://discord.gg/invite/xjZbfu57W8",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1107338,
+        "url": "https://www.xbox.com/en-us/games/store/sopa-tale-of-the-stolen-potato/9N221ZTFGQB0",
+        "type": {
+          "id": 22,
+          "type": "Xbox"
+        }
+      }
+    ]
+  },
+  {
     "id": 334239,
     "cover": {
       "id": 504815,
@@ -23253,6 +23831,174 @@
         "type": {
           "id": 23,
           "type": "Playstation"
+        }
+      }
+    ]
+  },
+  {
+    "id": 348596,
+    "cover": {
+      "id": 504334,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coat5a.jpg"
+    },
+    "first_release_date": 1765065600,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 5,
+    "involved_companies": [
+      {
+        "id": 362212,
+        "company": {
+          "id": 72182,
+          "name": "Meadow Studios"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Light Up the Town",
+    "platforms": [
+      {
+        "id": 169,
+        "name": "Xbox Series X|S"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 843493,
+        "date": 1765065600,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1006281,
+        "date": 1796515200,
+        "platform": {
+          "id": 169,
+          "name": "Xbox Series X|S"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1559177,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf2h.jpg"
+      },
+      {
+        "id": 1559150,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf1q.jpg"
+      },
+      {
+        "id": 1559151,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf1r.jpg"
+      },
+      {
+        "id": 1559153,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf1t.jpg"
+      },
+      {
+        "id": 1559155,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf1v.jpg"
+      },
+      {
+        "id": 1559157,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf1x.jpg"
+      },
+      {
+        "id": 1559159,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf1z.jpg"
+      },
+      {
+        "id": 1559161,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf21.jpg"
+      },
+      {
+        "id": 1559167,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf27.jpg"
+      },
+      {
+        "id": 1559170,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf2a.jpg"
+      },
+      {
+        "id": 1559174,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxf2e.jpg"
+      }
+    ],
+    "summary": "Light Up The Town is a cozy, casual holiday game for all ages. Play as Bean, a precocious young ferret, and explore the town of Bellflower, Colorado as you hang up festive string lights around to spread holiday cheer. Click to throw a light or decoration; the only limit is your imagination.",
+    "videos": [
+      {
+        "id": 168107,
+        "video_id": "m328SVwSNiU"
+      },
+      {
+        "id": 168108,
+        "video_id": "6OExoBRabNc"
+      }
+    ],
+    "websites": [
+      {
+        "id": 811801,
+        "url": "https://store.steampowered.com/app/3419910",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 812871,
+        "url": "https://instagram.com/lightupthetowngame",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 958445,
+        "url": "https://www.twitch.tv/directory/category/light-up-the-town",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 958446,
+        "url": "https://www.youtube.com/@peterfrance",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 958447,
+        "url": "https://discord.gg/light-up-the-town-1379216633519931483",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1173641,
+        "url": "https://www.xbox.com/en-us/games/store/-/9PL764WQQ63S",
+        "type": {
+          "id": 22,
+          "type": "Xbox"
         }
       }
     ]
@@ -29594,13 +30340,6 @@
     ],
     "release_dates": [
       {
-        "id": 979388,
-        "platform": {
-          "id": 49,
-          "name": "Xbox One"
-        }
-      },
-      {
         "id": 902159,
         "date": 1778716800,
         "platform": {
@@ -29609,32 +30348,43 @@
         }
       },
       {
-        "id": 993560,
+        "id": 1006108,
         "date": 1800489600,
-        "platform": {
-          "id": 130,
-          "name": "Nintendo Switch"
-        }
-      },
-      {
-        "id": 993561,
         "platform": {
           "id": 48,
           "name": "PlayStation 4"
         }
       },
       {
-        "id": 993562,
+        "id": 1006109,
+        "date": 1800489600,
         "platform": {
           "id": 167,
           "name": "PlayStation 5"
         }
       },
       {
-        "id": 993563,
+        "id": 1006110,
+        "date": 1800489600,
+        "platform": {
+          "id": 49,
+          "name": "Xbox One"
+        }
+      },
+      {
+        "id": 1006111,
+        "date": 1800489600,
         "platform": {
           "id": 169,
           "name": "Xbox Series X|S"
+        }
+      },
+      {
+        "id": 993560,
+        "date": 1800489600,
+        "platform": {
+          "id": 130,
+          "name": "Nintendo Switch"
         }
       }
     ],
@@ -29721,6 +30471,10 @@
       {
         "id": 178140,
         "video_id": "0Cju2BgsULY"
+      },
+      {
+        "id": 206224,
+        "video_id": "X59RjqWeEi4"
       },
       {
         "id": 181726,
@@ -33202,6 +33956,195 @@
         "type": {
           "id": 24,
           "type": "Nintendo"
+        }
+      }
+    ]
+  },
+  {
+    "id": 312187,
+    "cover": {
+      "id": 530120,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobd1k.jpg"
+    },
+    "first_release_date": 1784160000,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 15,
+        "name": "Strategy"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 416264,
+        "company": {
+          "id": 81650,
+          "name": "Quest Craft"
+        },
+        "developer": true,
+        "publisher": true
+      },
+      {
+        "id": 416265,
+        "company": {
+          "id": 40412,
+          "name": "Gaming Factory"
+        },
+        "developer": false,
+        "publisher": true
+      }
+    ],
+    "name": "Ghost Keeper",
+    "platforms": [
+      {
+        "id": 169,
+        "name": "Xbox Series X|S"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 167,
+        "name": "PlayStation 5"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 942736,
+        "date": 1784160000,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 864151,
+        "date": 1769558400,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1006061,
+        "date": 1798502400,
+        "platform": {
+          "id": 169,
+          "name": "Xbox Series X|S"
+        }
+      },
+      {
+        "id": 1006062,
+        "date": 1796688000,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1929429,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15cr9.jpg"
+      },
+      {
+        "id": 1929430,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15cra.jpg"
+      },
+      {
+        "id": 1929432,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15crc.jpg"
+      },
+      {
+        "id": 1929431,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15crb.jpg"
+      },
+      {
+        "id": 1375291,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scth6j.jpg"
+      },
+      {
+        "id": 1375292,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scth6k.jpg"
+      },
+      {
+        "id": 1375293,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scth6l.jpg"
+      },
+      {
+        "id": 1375294,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scth6m.jpg"
+      },
+      {
+        "id": 1375295,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scth6n.jpg"
+      },
+      {
+        "id": 1375296,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scth6o.jpg"
+      }
+    ],
+    "summary": "Become a Ghost Keeper and lead your fearsome minions against the living. Use diverse scare tactics, manage demonic creatures and harness dozens of skills. Oh, and don’t let the Brotherhood catch you! The ultimate scaring experience begins…",
+    "videos": [
+      {
+        "id": 174521,
+        "video_id": "LVfs-iHNUvw"
+      },
+      {
+        "id": 191067,
+        "video_id": "B0yN1n9gZcY"
+      }
+    ],
+    "websites": [
+      {
+        "id": 903599,
+        "url": "https://x.com/GhostKeeperGame",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 903598,
+        "url": "https://discord.gg/QE5VaeZMzJ",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 660166,
+        "url": "https://store.steampowered.com/app/2708880",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1173339,
+        "url": "https://www.xbox.com/en-us/games/store/-/9P4S025X0FJ8",
+        "type": {
+          "id": 22,
+          "type": "Xbox"
+        }
+      },
+      {
+        "id": 1173340,
+        "url": "https://store.playstation.com/en-us/concept/10021430",
+        "type": {
+          "id": 23,
+          "type": "Playstation"
         }
       }
     ]
@@ -79168,8 +80111,8 @@
   {
     "id": 313810,
     "cover": {
-      "id": 406469,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8pmt.jpg"
+      "id": 648705,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codwjl.jpg"
     },
     "first_release_date": 1795564800,
     "game_modes": [
@@ -81027,38 +81970,82 @@
         }
       },
       {
-        "id": 996160,
+        "id": 1006255,
         "date": 1795737600,
         "platform": {
           "id": 167,
           "name": "PlayStation 5"
         }
+      },
+      {
+        "id": 1006254,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1006256,
+        "date": 1798675200,
+        "platform": {
+          "id": 167,
+          "name": "PlayStation 5"
+        }
+      },
+      {
+        "id": 1006257,
+        "date": 1798675200,
+        "platform": {
+          "id": 169,
+          "name": "Xbox Series X|S"
+        }
       }
     ],
     "screenshots": [
       {
-        "id": 1642418,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz7aq.jpg"
+        "id": 2013880,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175x4.jpg"
       },
       {
-        "id": 1642422,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz7au.jpg"
+        "id": 2013878,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175x2.jpg"
       },
       {
-        "id": 1642420,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz7as.jpg"
+        "id": 2013884,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175x8.jpg"
       },
       {
-        "id": 1642421,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz7at.jpg"
+        "id": 2013882,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175x6.jpg"
       },
       {
-        "id": 1642419,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scz7ar.jpg"
+        "id": 2013879,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175x3.jpg"
+      },
+      {
+        "id": 2013883,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175x7.jpg"
+      },
+      {
+        "id": 2013876,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175x0.jpg"
+      },
+      {
+        "id": 2013881,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175x5.jpg"
+      },
+      {
+        "id": 2013875,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175wz.jpg"
+      },
+      {
+        "id": 2013877,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc175x1.jpg"
       }
     ],
     "status": 4,
-    "summary": "Arkheron is a fast-paced, isometric PvP where every item you grab rewrites how you play mid-fight. Take two friends up the Tower, pull off strats that shouldn’t work, and fight your way to the next floor.",
+    "summary": "Arkheron is a fast-paced, team-based PvP game where items grant powerful abilities to master. Combine them to outplay rival teams with skill and creativity as you fight your way up the Tower. Every run challenges you to adapt, survive, and master new combinations.",
     "videos": [
       {
         "id": 162404,
@@ -81079,6 +82066,10 @@
       {
         "id": 187014,
         "video_id": "5Brj7O_6cfI"
+      },
+      {
+        "id": 206262,
+        "video_id": "mvQce8a5yWk"
       }
     ],
     "websites": [
@@ -87005,8 +87996,8 @@
   {
     "id": 347825,
     "cover": {
-      "id": 463794,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9xv6.jpg"
+      "id": 648702,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codwji.jpg"
     },
     "first_release_date": 1796342400,
     "game_modes": [
@@ -87784,7 +88775,7 @@
     "hypes": 3,
     "involved_companies": [
       {
-        "id": 428655,
+        "id": 433061,
         "company": {
           "id": 85242,
           "name": "Skyturns"
@@ -88527,12 +89518,21 @@
     "hypes": 4,
     "involved_companies": [
       {
-        "id": 324565,
+        "id": 433058,
         "company": {
           "id": 15443,
           "name": "Nitrome"
         },
         "developer": true,
+        "publisher": false
+      },
+      {
+        "id": 433059,
+        "company": {
+          "id": 6918,
+          "name": "PM Studios"
+        },
+        "developer": false,
         "publisher": true
       }
     ],
@@ -90069,6 +91069,14 @@
         }
       },
       {
+        "id": 1173472,
+        "url": "https://alliance-arts.co.jp/products/pukey-goddess-shot-trick/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
         "id": 1156351,
         "url": "https://x.com/pukeygoddess",
         "type": {
@@ -90428,140 +91436,16 @@
     "summary": "A brand-new game mode and we can\u0027t wait to get you behind the wheel! Compete in quick races, tournaments and cups with a fresh lineup of speedy Rally Cars and mighty Monster Trucks, each with its own distinct handling. Find your favourite, floor it and try to remember where the brakes are.\n\nPicture 12 players drifting across Frozen Lake, launching off massive jumps in the Quarry and making a spectacular mess of the landing. That\u0027s the kind of racing we\u0027re here for.\n\nAnd who says you have to stay in the car? Hop out, wreck your opponents\u0027 vehicles and help your team take the win. Overtaking is much easier when the other car isn\u0027t going anywhere.",
     "videos": [
       {
+        "id": 206225,
+        "video_id": "vwfhAjCGN2s"
+      },
+      {
         "id": 197968,
         "video_id": "YOP4OMgtRdM"
       },
       {
         "id": 204286,
         "video_id": "1bffj39MyPY"
-      }
-    ]
-  },
-  {
-    "id": 421268,
-    "cover": {
-      "id": 608531,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod1jn.jpg"
-    },
-    "first_release_date": 1796688000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 15,
-        "name": "Strategy"
-      },
-      {
-        "id": 16,
-        "name": "Turn-based strategy (TBS)"
-      },
-      {
-        "id": 24,
-        "name": "Tactical"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      },
-      {
-        "id": 35,
-        "name": "Card \u0026 Board Game"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 417884,
-        "company": {
-          "id": 82014,
-          "name": "Jumi Interactive"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Diorama Tactics",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 972942,
-        "date": 1796688000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1937499,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15izf.jpg"
-      },
-      {
-        "id": 1937500,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15izg.jpg"
-      },
-      {
-        "id": 1937501,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15izh.jpg"
-      },
-      {
-        "id": 1937502,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15izi.jpg"
-      },
-      {
-        "id": 1937503,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15izj.jpg"
-      }
-    ],
-    "summary": "Diorama Tactics is a strategic roguelite auto-battler inspired by fantasy board games. Players build a team of unique units, place them on a grid-based battlefield, and watch them fight automatically. Each unit has different strengths, roles, and abilities, while positioning and team composition determine the outcome of battles. Players progress through increasingly difficult encounters, collect new units, and face different enemy factions and powerful bosses.",
-    "videos": [
-      {
-        "id": 198357,
-        "video_id": "Y3aN_rikvkI"
-      }
-    ],
-    "websites": [
-      {
-        "id": 1126890,
-        "url": "https://store.steampowered.com/app/5331130/Diorama_Tactics/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1126891,
-        "url": "https://jumiinteractive.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1126893,
-        "url": "https://www.youtube.com/@JuMiInteractive",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1126894,
-        "url": "https://discord.gg/fMHrkxFehB",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
       }
     ]
   },
@@ -92738,10 +93622,10 @@
         "name": "Adventure"
       }
     ],
-    "hypes": 144,
+    "hypes": 146,
     "involved_companies": [
       {
-        "id": 402153,
+        "id": 433897,
         "company": {
           "id": 79243,
           "name": "Elementa"
@@ -92998,7 +93882,7 @@
         "name": "Adventure"
       }
     ],
-    "hypes": 3,
+    "hypes": 4,
     "involved_companies": [
       {
         "id": 422468,
@@ -94012,6 +94896,17 @@
       }
     ],
     "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 434043,
+        "company": {
+          "id": 35857,
+          "name": "Trass Games"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
     "name": "Go Deep",
     "platforms": [
       {
@@ -101871,434 +102766,6 @@
         "type": {
           "id": 9,
           "type": "YouTube"
-        }
-      }
-    ]
-  },
-  {
-    "id": 274455,
-    "cover": {
-      "id": 391707,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8e8r.jpg"
-    },
-    "first_release_date": 1798675200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 2,
-    "name": "Soul Blade",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 848357,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1178681,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h5.jpg"
-      },
-      {
-        "id": 1178679,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h3.jpg"
-      },
-      {
-        "id": 1178682,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h6.jpg"
-      },
-      {
-        "id": 1178683,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h7.jpg"
-      },
-      {
-        "id": 1178684,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h8.jpg"
-      },
-      {
-        "id": 1178687,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9hb.jpg"
-      },
-      {
-        "id": 1178680,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h4.jpg"
-      },
-      {
-        "id": 1178686,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9ha.jpg"
-      },
-      {
-        "id": 1178685,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scp9h9.jpg"
-      }
-    ],
-    "summary": "\"Soul Blade\" is a 2D platform action game with classic hand-drawn 2D animations that provide a smooth and immersive visual experience. The combat system is built around the \"swordplay\" mechanism, delivering intense and exhilarating battles.",
-    "websites": [
-      {
-        "id": 974557,
-        "url": "https://www.youtube.com/channel/UCZ-37kCsVCT9E5IxGY6G9fA",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 974558,
-        "url": "https://discord.gg/mrEeaq8aTV",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 974559,
-        "url": "https://x.com/LuckyooEN",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 592959,
-        "url": "https://store.steampowered.com/app/2658410",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      }
-    ]
-  },
-  {
-    "id": 275560,
-    "cover": {
-      "id": 380659,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co85pv.jpg"
-    },
-    "first_release_date": 1798675200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 4,
-    "involved_companies": [
-      {
-        "id": 275155,
-        "company": {
-          "id": 41274,
-          "name": "DEVBEEF"
-        },
-        "developer": true,
-        "publisher": true
-      },
-      {
-        "id": 431398,
-        "company": {
-          "id": 65577,
-          "name": "Shochiku"
-        },
-        "developer": false,
-        "publisher": true
-      }
-    ],
-    "name": "Dr. Finklestein\u0027s Marvelous Room",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 842670,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1184785,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6p.jpg"
-      },
-      {
-        "id": 1184786,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6q.jpg"
-      },
-      {
-        "id": 1184787,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6r.jpg"
-      },
-      {
-        "id": 1184788,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6s.jpg"
-      },
-      {
-        "id": 1184783,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6n.jpg"
-      },
-      {
-        "id": 1184784,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpe6o.jpg"
-      }
-    ],
-    "summary": "Dr. Finklestein\u0027s Marvelous Room is a community run experimental story game. With the end of the world fast approaching, Dr. Gumphrey Finklestein announces his plans for a groundbreaking scientific experiment. What will it entail? Does even he know?",
-    "videos": [
-      {
-        "id": 102120,
-        "video_id": "rD9H_78Z6sY"
-      },
-      {
-        "id": 102121,
-        "video_id": "61rC7uka3R0"
-      },
-      {
-        "id": 113973,
-        "video_id": "2cVD6B7ivqM"
-      }
-    ],
-    "websites": [
-      {
-        "id": 598712,
-        "url": "https://twitter.com/devbeef",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 900253,
-        "url": "https://bsky.app/profile/devbeef.com",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 745796,
-        "url": "https://www.youtube.com/@devbeef",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 594682,
-        "url": "https://store.steampowered.com/app/2238620",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 637934,
-        "url": "https://store.epicgames.com/en-US/p/dr-finklesteins-marvelous-room-187563",
-        "type": {
-          "id": 16,
-          "type": "Epic"
-        }
-      },
-      {
-        "id": 652657,
-        "url": "https://devbeef.com/dfmr/progress",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 652658,
-        "url": "https://discord.gg/invite/A3H6TsDbmY",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 598711,
-        "url": "https://www.twitch.tv/directory/category/dr-finklesteins-marvelous-room",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      }
-    ]
-  },
-  {
-    "id": 275747,
-    "cover": {
-      "id": 342530,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7caq.jpg"
-    },
-    "first_release_date": 1798675200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 5,
-    "name": "Dungeons Deep",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 827146,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1185887,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf1b.jpg"
-      },
-      {
-        "id": 1185886,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf1a.jpg"
-      },
-      {
-        "id": 1185882,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf16.jpg"
-      },
-      {
-        "id": 1185881,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf15.jpg"
-      },
-      {
-        "id": 1185883,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf17.jpg"
-      },
-      {
-        "id": 1185884,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf18.jpg"
-      },
-      {
-        "id": 1185885,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scpf19.jpg"
-      }
-    ],
-    "status": 4,
-    "summary": "Plunge into the Dungeons Deep! A dark-fantasy ARPG featuring vast underworlds full of horrifying monsters and ancient treasures. Liberate the old lands of Antioch for those who still remain.",
-    "websites": [
-      {
-        "id": 598146,
-        "url": "https://www.youtube.com/@dungeonsdeepgame",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 813505,
-        "url": "https://discord.gg/2gtEdXDYDB",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 813503,
-        "url": "https://twitter.com/dungeons_deep",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 813504,
-        "url": "https://www.facebook.com/profile.php?id\u003d61565036600620",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 595059,
-        "url": "https://store.steampowered.com/app/2636460",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 598145,
-        "url": "https://twitter.com/dungeons_deep",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 598144,
-        "url": "https://store.epicgames.com/en-US/p/dungeons-deep-e4570b",
-        "type": {
-          "id": 16,
-          "type": "Epic"
         }
       }
     ]
