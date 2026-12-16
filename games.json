@@ -31860,324 +31860,6 @@
     ]
   },
   {
-    "id": 338089,
-    "cover": {
-      "id": 559953,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc029.jpg"
-    },
-    "first_release_date": 1781136000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      }
-    ],
-    "genres": [
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 25,
-    "involved_companies": [
-      {
-        "id": 313958,
-        "company": {
-          "id": 9437,
-          "name": "System Era Softworks"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 313959,
-        "company": {
-          "id": 634,
-          "name": "Devolver Digital"
-        },
-        "developer": false,
-        "publisher": true
-      }
-    ],
-    "name": "Starseeker: Astroneer Expeditions",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 508,
-        "name": "Nintendo Switch 2"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      },
-      {
-        "id": 130,
-        "name": "Nintendo Switch"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 903371,
-        "date": 1798675200,
-        "platform": {
-          "id": 130,
-          "name": "Nintendo Switch"
-        }
-      },
-      {
-        "id": 903374,
-        "date": 1777507200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 903375,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 903376,
-        "date": 1777507200,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 903377,
-        "date": 1798675200,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 903378,
-        "date": 1777507200,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 903379,
-        "date": 1798675200,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 916217,
-        "date": 1798675200,
-        "platform": {
-          "id": 508,
-          "name": "Nintendo Switch 2"
-        }
-      },
-      {
-        "id": 916218,
-        "date": 1781136000,
-        "platform": {
-          "id": 508,
-          "name": "Nintendo Switch 2"
-        }
-      },
-      {
-        "id": 916219,
-        "date": 1781136000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 916220,
-        "date": 1781136000,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 916221,
-        "date": 1781136000,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1496659,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw2tv.jpg"
-      },
-      {
-        "id": 1496661,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw2tx.jpg"
-      },
-      {
-        "id": 1496660,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw2tw.jpg"
-      },
-      {
-        "id": 1496662,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw2ty.jpg"
-      },
-      {
-        "id": 1496663,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scw2tz.jpg"
-      }
-    ],
-    "status": 4,
-    "summary": "STARSEEKER is a new game set within the Astroneer universe with a focus on discovery, cooperative expeditions, and camaraderie. Exploring deep space on the ESS Starseeker, players will need to work together with the entire crew of the space station to complete planet- wide objectives across a multitude of star systems using cutting edge technology.",
-    "videos": [
-      {
-        "id": 145014,
-        "video_id": "a0Jyzf0QSB4"
-      },
-      {
-        "id": 164693,
-        "video_id": "S5lw4PJtHmI"
-      },
-      {
-        "id": 180778,
-        "video_id": "CaDUJ9xDiJw"
-      },
-      {
-        "id": 181952,
-        "video_id": "qswyVwj9MlM"
-      },
-      {
-        "id": 184490,
-        "video_id": "mrJ-TIiL5f8"
-      },
-      {
-        "id": 186998,
-        "video_id": "sl_oSEHX-SM"
-      }
-    ],
-    "websites": [
-      {
-        "id": 723952,
-        "url": "https://store.steampowered.com/app/1454370/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 723953,
-        "url": "https://www.starseekergame.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 723954,
-        "url": "https://x.com/starseekergame_",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 723955,
-        "url": "https://www.instagram.com/starseekergame/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 723975,
-        "url": "https://www.twitch.tv/directory/category/starseeker-astroneer-expeditions",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1075390,
-        "url": "https://en.wikipedia.org/wiki/Starseeker:_Astroneer_Expeditions",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      },
-      {
-        "id": 1074467,
-        "url": "https://www.nintendo.com/us/store/products/starseeker-astroneer-expeditions-switch-2/",
-        "type": {
-          "id": 24,
-          "type": "Nintendo"
-        }
-      },
-      {
-        "id": 728057,
-        "url": "https://bsky.app/profile/starseekergame.systemera.net",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 1082264,
-        "url": "https://store.playstation.com/en-us/concept/10014866",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 1047511,
-        "url": "https://www.xbox.com/en-us/games/store/starseeker-astroneer-expeditions/9ntzh69pzsh0",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 1097664,
-        "url": "https://www.youtube.com/@SystemEra",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1097665,
-        "url": "https://discord.gg/astroneer",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
     "id": 381087,
     "cover": {
       "id": 513246,
@@ -37447,279 +37129,6 @@
         "type": {
           "id": 18,
           "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
-    "id": 309799,
-    "cover": {
-      "id": 407371,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8qbv.jpg"
-    },
-    "first_release_date": 1791504000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 19,
-    "involved_companies": [
-      {
-        "id": 415463,
-        "company": {
-          "id": 34659,
-          "name": "PocketPair"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 415464,
-        "company": {
-          "id": 15571,
-          "name": "MythicOwl"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Truckful",
-    "platforms": [
-      {
-        "id": 48,
-        "name": "PlayStation 4"
-      },
-      {
-        "id": 3,
-        "name": "Linux"
-      },
-      {
-        "id": 34,
-        "name": "Android"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      },
-      {
-        "id": 14,
-        "name": "Mac"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 967609,
-        "date": 1791504000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 967610,
-        "date": 1791504000,
-        "platform": {
-          "id": 3,
-          "name": "Linux"
-        }
-      },
-      {
-        "id": 967611,
-        "date": 1791504000,
-        "platform": {
-          "id": 14,
-          "name": "Mac"
-        }
-      },
-      {
-        "id": 967612,
-        "date": 1791504000,
-        "platform": {
-          "id": 34,
-          "name": "Android"
-        }
-      },
-      {
-        "id": 914596,
-        "date": 1798675200,
-        "platform": {
-          "id": 48,
-          "name": "PlayStation 4"
-        }
-      },
-      {
-        "id": 914597,
-        "date": 1798675200,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1361201,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sct6b5.jpg"
-      },
-      {
-        "id": 1361202,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sct6b6.jpg"
-      },
-      {
-        "id": 1361196,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sct6b0.jpg"
-      },
-      {
-        "id": 1361198,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sct6b2.jpg"
-      },
-      {
-        "id": 1361194,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sct6ay.jpg"
-      },
-      {
-        "id": 1361199,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sct6b3.jpg"
-      },
-      {
-        "id": 1361203,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sct6b7.jpg"
-      },
-      {
-        "id": 1361204,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sct6b8.jpg"
-      },
-      {
-        "id": 1361205,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sct6b9.jpg"
-      }
-    ],
-    "summary": "Drive your pickup truck through seemingly peaceful countryside valleys, deliver much-needed goods to local townsfolk and unravel the small town mystery. Beware, the old forest is watching.",
-    "videos": [
-      {
-        "id": 123675,
-        "video_id": "1vS4I6k5sWI"
-      },
-      {
-        "id": 133645,
-        "video_id": "lG467jHtSKw"
-      },
-      {
-        "id": 149057,
-        "video_id": "tOI2NHb-LDc"
-      },
-      {
-        "id": 156591,
-        "video_id": "xG_DKATsj9Y"
-      },
-      {
-        "id": 177270,
-        "video_id": "bfEsYK5zzuM"
-      }
-    ],
-    "websites": [
-      {
-        "id": 791699,
-        "url": "https://bsky.app/profile/mythicowlgames.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 656429,
-        "url": "https://www.mythicowl.com/truckful",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 656428,
-        "url": "https://store.steampowered.com/app/3090810",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 693630,
-        "url": "https://twitter.com/MythicOwlGames",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 693633,
-        "url": "https://www.reddit.com/r/MythicOwl/",
-        "type": {
-          "id": 14,
-          "type": "Subreddit"
-        }
-      },
-      {
-        "id": 693628,
-        "url": "https://www.youtube.com/@MythicOwlGames",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 693627,
-        "url": "https://www.twitch.tv/directory/category/truckful",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 693632,
-        "url": "https://discord.gg/invite/e69WDgdbKW",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 693629,
-        "url": "https://www.facebook.com/MythicOwl/",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 693631,
-        "url": "https://www.instagram.com/mythicowl/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 1120615,
-        "url": "https://play.google.com/store/apps/details?id\u003dcom.mythicowl.truckful",
-        "type": {
-          "id": 12,
-          "type": "Google Play"
         }
       }
     ]
@@ -54370,6 +53779,14 @@
       {
         "id": 1,
         "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
       }
     ],
     "genres": [
@@ -85108,6 +84525,203 @@
     ]
   },
   {
+    "id": 306804,
+    "cover": {
+      "id": 492353,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coajwh.jpg"
+    },
+    "first_release_date": 1797292800,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 7,
+        "name": "Music"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 33,
+        "name": "Arcade"
+      }
+    ],
+    "hypes": 3,
+    "involved_companies": [
+      {
+        "id": 354308,
+        "company": {
+          "id": 28695,
+          "name": "SKY HOUR WORKS"
+        },
+        "developer": false,
+        "publisher": true
+      },
+      {
+        "id": 354309,
+        "company": {
+          "id": 59638,
+          "name": "BubbleTabby"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Beatblock",
+    "platforms": [
+      {
+        "id": 3,
+        "name": "Linux"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 798055,
+        "date": 1758844800,
+        "platform": {
+          "id": 3,
+          "name": "Linux"
+        }
+      },
+      {
+        "id": 798056,
+        "date": 1758844800,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      },
+      {
+        "id": 798057,
+        "date": 1758844800,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1010792,
+        "date": 1797292800,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      },
+      {
+        "id": 1010793,
+        "date": 1797292800,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1010794,
+        "date": 1797292800,
+        "platform": {
+          "id": 3,
+          "name": "Linux"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1347188,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsvhw.jpg"
+      },
+      {
+        "id": 1813266,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12v4i.jpg"
+      },
+      {
+        "id": 1347187,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsvhv.jpg"
+      },
+      {
+        "id": 1347184,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsvhs.jpg"
+      },
+      {
+        "id": 1347185,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsvht.jpg"
+      },
+      {
+        "id": 1347186,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scsvhu.jpg"
+      },
+      {
+        "id": 1813264,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12v4g.jpg"
+      },
+      {
+        "id": 1813265,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12v4h.jpg"
+      }
+    ],
+    "summary": "Spin to win, and move your paddle around to hit blocks to the beat. The song revolves around you, and it\u0027s your job to keep up.",
+    "videos": [
+      {
+        "id": 165704,
+        "video_id": "CuCUjDOTtQw"
+      }
+    ],
+    "websites": [
+      {
+        "id": 846855,
+        "url": "https://x.com/BeatblockGame",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 846856,
+        "url": "https://www.youtube.com/@BeatblockGame",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 879323,
+        "url": "https://bsky.app/profile/beatblock.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 846857,
+        "url": "https://discord.gg/mdh3XDCX5d",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 648111,
+        "url": "https://store.steampowered.com/app/3045200/Beatblock/",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      }
+    ]
+  },
+  {
     "id": 392046,
     "cover": {
       "id": 541973,
@@ -85555,6 +85169,10 @@
       {
         "id": 193812,
         "video_id": "LZBrSuQNEBU"
+      },
+      {
+        "id": 207286,
+        "video_id": "wqbndF25EvI"
       }
     ],
     "websites": [
@@ -86299,7 +85917,7 @@
       "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocx0a.jpg"
     },
     "first_release_date": 1797465600,
-    "hypes": 2,
+    "hypes": 3,
     "involved_companies": [
       {
         "id": 414108,
@@ -99452,127 +99070,6 @@
     ]
   },
   {
-    "id": 393290,
-    "cover": {
-      "id": 544922,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobogq.jpg"
-    },
-    "first_release_date": 1798675200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 31,
-        "name": "Adventure"
-      }
-    ],
-    "hypes": 4,
-    "name": "Rural Cat Trails",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 884560,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1793374,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12fry.jpg"
-      },
-      {
-        "id": 1793367,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12frr.jpg"
-      },
-      {
-        "id": 1793368,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12frs.jpg"
-      },
-      {
-        "id": 1793369,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12frt.jpg"
-      },
-      {
-        "id": 1793370,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12fru.jpg"
-      },
-      {
-        "id": 1793371,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12frv.jpg"
-      },
-      {
-        "id": 1793372,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12frw.jpg"
-      },
-      {
-        "id": 1793373,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12frx.jpg"
-      }
-    ],
-    "summary": "Explore Nanoha Town, in the Japanese countryside, during the cherry blossom season as a cat. Use unique cat actions like Wall Jump, Dig, Paw Swat and Wiggle Butt Dash to make your way to Sakurana Shrine, a place of memories with your late Grandpa.",
-    "videos": [
-      {
-        "id": 185301,
-        "video_id": "guLZFenGRag"
-      }
-    ],
-    "websites": [
-      {
-        "id": 1022585,
-        "url": "https://store.steampowered.com/app/3922560",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1022587,
-        "url": "https://x.com/hibi_kaihatsu",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1022588,
-        "url": "https://www.youtube.com/@HibikaiGames",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1065070,
-        "url": "https://bsky.app/profile/ruralcattrails.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 1065071,
-        "url": "https://www.instagram.com/ruralcattrails",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      }
-    ]
-  },
-  {
     "id": 394282,
     "cover": {
       "id": 547847,
@@ -100049,6 +99546,267 @@
         "type": {
           "id": 9,
           "type": "YouTube"
+        }
+      }
+    ]
+  },
+  {
+    "id": 400471,
+    "cover": {
+      "id": 560711,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc0nb.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 15,
+        "name": "Strategy"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 35,
+        "name": "Card \u0026 Board Game"
+      }
+    ],
+    "hypes": 3,
+    "involved_companies": [
+      {
+        "id": 384109,
+        "company": {
+          "id": 76537,
+          "name": "PiGames"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "The House Always Wins",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 906662,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1945322,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15p0q.jpg"
+      },
+      {
+        "id": 1945323,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15p0r.jpg"
+      },
+      {
+        "id": 1945321,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15p0p.jpg"
+      }
+    ],
+    "summary": "The House Always Wins is a roguelike deckbuilder set in a bizarre multiverse casino where every run is built on clever choices, powerful synergies, and calculated chaos.\n\nBuild your deck, battle through strange worlds, and collect relics in the form of playing cards. Each relic has its own unique effect, but the real power lies in the combinations you create. Form classic poker hands like pairs, three of a kind, or full houses to unlock massive bonuses, then experiment to uncover secret combos hidden throughout the game. You are not just building a deck — you are building a winning hand.",
+    "videos": [
+      {
+        "id": 199343,
+        "video_id": "UwJnyqm98c4"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1097690,
+        "url": "https://www.youtube.com/@PiGames-Dev",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1051284,
+        "url": "https://store.steampowered.com/app/4601260/The_House_Always_Wins/",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1051285,
+        "url": "https://x.com/pigames_dev",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1051286,
+        "url": "https://discord.gg/WFCxgV3wDy",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      }
+    ]
+  },
+  {
+    "id": 401286,
+    "cover": {
+      "id": 562322,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc1w2.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 5,
+        "name": "Shooter"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 33,
+        "name": "Arcade"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 385574,
+        "company": {
+          "id": 65290,
+          "name": "Next Genium"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "ForMind",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 912704,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1835243,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13c2z.jpg"
+      },
+      {
+        "id": 1835244,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13c30.jpg"
+      },
+      {
+        "id": 1835245,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13c31.jpg"
+      },
+      {
+        "id": 1835246,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13c32.jpg"
+      },
+      {
+        "id": 1835247,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13c33.jpg"
+      },
+      {
+        "id": 1835248,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13c34.jpg"
+      },
+      {
+        "id": 1835249,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13c35.jpg"
+      },
+      {
+        "id": 1835250,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13c36.jpg"
+      }
+    ],
+    "status": 3,
+    "summary": "Formind is a hardcore third-person survival horror with RPG elements, set within the collapsing underwater complex Zirotech. Waking from cryosleep with amnesia, you find yourself trapped on a station swarming with monsters that don\u0027t just kill—they learn. Every mistake you make makes them stronger, and every victory demands a new tactic. In the crushing abyss of the ocean, your survival depends on one thing: can you adapt faster than the shadows hunting you?",
+    "videos": [
+      {
+        "id": 192302,
+        "video_id": "-_njYYB2qes"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1087229,
+        "url": "https://store.steampowered.com/app/2680770",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1054219,
+        "url": "https://next-genium.com/en/?utm_source\u003dimpress\u0026utm_medium\u003dpresskit",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 1054220,
+        "url": "https://twitter.com/NextGenium",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1054221,
+        "url": "https://www.facebook.com/NextGenium/",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 1054222,
+        "url": "https://www.youtube.com/@NextGenium",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1054376,
+        "url": "https://www.reddit.com/r/Next_Genium/",
+        "type": {
+          "id": 14,
+          "type": "Subreddit"
         }
       }
     ]
