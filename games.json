@@ -30785,6 +30785,198 @@
     ]
   },
   {
+    "id": 276832,
+    "cover": {
+      "id": 470007,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coa2nr.jpg"
+    },
+    "first_release_date": 1779840000,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 34,
+        "name": "Visual Novel"
+      }
+    ],
+    "hypes": 3,
+    "involved_companies": [
+      {
+        "id": 288949,
+        "company": {
+          "id": 40673,
+          "name": "Shueisha Games"
+        },
+        "developer": false,
+        "publisher": true
+      }
+    ],
+    "name": "Schrödinger\u0027s Call",
+    "platforms": [
+      {
+        "id": 508,
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 130,
+        "name": "Nintendo Switch"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 885365,
+        "date": 1779926400,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1015302,
+        "date": 1793145600,
+        "platform": {
+          "id": 508,
+          "name": "Nintendo Switch 2"
+        }
+      },
+      {
+        "id": 912684,
+        "date": 1779840000,
+        "platform": {
+          "id": 130,
+          "name": "Nintendo Switch"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1937751,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15j6f.jpg"
+      },
+      {
+        "id": 1937752,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15j6g.jpg"
+      },
+      {
+        "id": 1937753,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15j6h.jpg"
+      },
+      {
+        "id": 1937754,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15j6i.jpg"
+      },
+      {
+        "id": 1937755,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15j6j.jpg"
+      },
+      {
+        "id": 1937756,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15j6k.jpg"
+      },
+      {
+        "id": 1937757,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15j6l.jpg"
+      },
+      {
+        "id": 1937758,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15j6m.jpg"
+      }
+    ],
+    "summary": "When the world is coming to an end, who would you want to speak to one last time? Schrödinger’s Call is a visual novel that lets you experience the pain and salvation of human connection, as if you were turning the pages of a picture book.",
+    "videos": [
+      {
+        "id": 128079,
+        "video_id": "4rk4RCdYXAg"
+      },
+      {
+        "id": 155071,
+        "video_id": "FsCQq00bDFs"
+      },
+      {
+        "id": 190809,
+        "video_id": "v8CkSycEuiE"
+      },
+      {
+        "id": 169995,
+        "video_id": "YzD27s1kh6s"
+      },
+      {
+        "id": 177617,
+        "video_id": "HpLgCb2HXPs"
+      },
+      {
+        "id": 186293,
+        "video_id": "5hlrBr_V_uE"
+      }
+    ],
+    "websites": [
+      {
+        "id": 826369,
+        "url": "https://discord.gg/2sMUusT6gP",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 683090,
+        "url": "https://shueisha-games.com/games/schrodingers-call/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 596944,
+        "url": "https://store.steampowered.com/app/2090390",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1004909,
+        "url": "https://www.youtube.com/@%E9%9B%86%E8%8B%B1%E7%A4%BE%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%BA",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1011146,
+        "url": "https://www.twitch.tv/directory/category/schrodingers-call",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 1055685,
+        "url": "https://www.nintendo.com/us/store/products/schrodingers-call-switch/",
+        "type": {
+          "id": 24,
+          "type": "Nintendo"
+        }
+      }
+    ]
+  },
+  {
     "id": 381087,
     "cover": {
       "id": 513246,
@@ -95438,150 +95630,6 @@
     ]
   },
   {
-    "id": 427254,
-    "cover": {
-      "id": 622136,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codc1k.jpg"
-    },
-    "first_release_date": 1798761600,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 13,
-        "name": "Simulator"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 434484,
-        "company": {
-          "id": 83016,
-          "name": "Indie Citadel"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "VR Sandbox",
-    "platforms": [
-      {
-        "id": 162,
-        "name": "Oculus VR"
-      },
-      {
-        "id": 386,
-        "name": "Meta Quest 2"
-      },
-      {
-        "id": 34,
-        "name": "Android"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 163,
-        "name": "SteamVR"
-      },
-      {
-        "id": 471,
-        "name": "Meta Quest 3"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 986600,
-        "date": 1798761600,
-        "platform": {
-          "id": 163,
-          "name": "SteamVR"
-        }
-      },
-      {
-        "id": 1007634,
-        "date": 1798761600,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 1007635,
-        "platform": {
-          "id": 34,
-          "name": "Android"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1980877,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16ggd.jpg"
-      },
-      {
-        "id": 1980938,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16gi2.jpg"
-      },
-      {
-        "id": 1980936,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16gi0.jpg"
-      },
-      {
-        "id": 1980937,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc16gi1.jpg"
-      }
-    ],
-    "status": 4,
-    "summary": "VR Sandbox is a physics sandbox where you create objects, pick them up with your hands, throw them, shoot at them, drive them, and fly them. The same game works on PC, in VR, and on mobile. Players can build their own maps and mods, and then play them together.",
-    "videos": [
-      {
-        "id": 201905,
-        "video_id": "AhNllVerDyo"
-      },
-      {
-        "id": 202194,
-        "video_id": "sDFZ8zn7Fwg"
-      }
-    ],
-    "websites": [
-      {
-        "id": 1149047,
-        "url": "https://indie-citadel.netlify.app/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1149048,
-        "url": "https://www.youtube.com/@Indie_Citadel",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1150589,
-        "url": "https://discord.gg/BUvSdsnwa",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
     "id": 268969,
     "cover": {
       "id": 438450,
@@ -98314,6 +98362,186 @@
     ]
   },
   {
+    "id": 413536,
+    "cover": {
+      "id": 630456,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/codigo.jpg"
+    },
+    "first_release_date": 1799884800,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      }
+    ],
+    "genres": [
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 407926,
+        "company": {
+          "id": 21364,
+          "name": "Salmi Games"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Drifters: Blackout Crew",
+    "platforms": [
+      {
+        "id": 386,
+        "name": "Meta Quest 2"
+      },
+      {
+        "id": 163,
+        "name": "SteamVR"
+      },
+      {
+        "id": 471,
+        "name": "Meta Quest 3"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1010550,
+        "date": 1799884800,
+        "platform": {
+          "id": 386,
+          "name": "Meta Quest 2"
+        }
+      },
+      {
+        "id": 1010551,
+        "date": 1799884800,
+        "platform": {
+          "id": 471,
+          "name": "Meta Quest 3"
+        }
+      },
+      {
+        "id": 1010552,
+        "date": 1799884800,
+        "platform": {
+          "id": 163,
+          "name": "SteamVR"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1898774,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14p3q.jpg"
+      },
+      {
+        "id": 1898775,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14p3r.jpg"
+      },
+      {
+        "id": 1898776,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14p3s.jpg"
+      },
+      {
+        "id": 1898777,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14p3t.jpg"
+      },
+      {
+        "id": 1898778,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14p3u.jpg"
+      },
+      {
+        "id": 1898779,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14p3v.jpg"
+      },
+      {
+        "id": 1898780,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14p3w.jpg"
+      },
+      {
+        "id": 1898781,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14p3x.jpg"
+      }
+    ],
+    "summary": "Raid ancient alien temples in a PvE co-op extraction shooter built for tactile VR gunplay. Steal energy for your dying mothership, scavenge rare resources, survive the temple’s defense systems, and decide how deep your crew can push before extraction turns desperate.",
+    "videos": [
+      {
+        "id": 192897,
+        "video_id": "U7LdtkW6cnM"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1096146,
+        "url": "https://store.steampowered.com/app/4701660",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1096147,
+        "url": "https://playdrifters.com",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 1096148,
+        "url": "https://discord.com/invite/salmigames",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1096149,
+        "url": "https://www.youtube.com/salmigames/",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1096150,
+        "url": "https://bsky.app/profile/salmigames.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 1096151,
+        "url": "https://x.com/SalmiGames",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1096152,
+        "url": "https://www.meta.com/en-us/experiences/drifters-blackout-crew/25178928995113487/",
+        "type": {
+          "id": 25,
+          "type": "Meta"
+        }
+      }
+    ]
+  },
+  {
     "id": 414224,
     "cover": {
       "id": 595175,
@@ -99100,6 +99328,10 @@
     ],
     "genres": [
       {
+        "id": 5,
+        "name": "Shooter"
+      },
+      {
         "id": 31,
         "name": "Adventure"
       }
@@ -99739,138 +99971,6 @@
         "type": {
           "id": 19,
           "type": "Bluesky"
-        }
-      }
-    ]
-  },
-  {
-    "id": 347185,
-    "cover": {
-      "id": 462616,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9wyg.jpg"
-    },
-    "first_release_date": 1800316800,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      },
-      {
-        "id": 34,
-        "name": "Visual Novel"
-      }
-    ],
-    "hypes": 8,
-    "involved_companies": [
-      {
-        "id": 324009,
-        "company": {
-          "id": 64316,
-          "name": "ok/no"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Deep Pixel Melancholy",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 1007352,
-        "date": 1800316800,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1549343,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7hb.jpg"
-      },
-      {
-        "id": 1549344,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7hc.jpg"
-      },
-      {
-        "id": 1549341,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7h9.jpg"
-      },
-      {
-        "id": 1549342,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scx7ha.jpg"
-      }
-    ],
-    "summary": "Deep Pixel Melancholy is a visual novel about being stuck in a time loop inside a gray, soulless city. Unravel the mystery, and decide whether escaping is really worth it.",
-    "videos": [
-      {
-        "id": 152633,
-        "video_id": "0stgsjSAogE"
-      },
-      {
-        "id": 184419,
-        "video_id": "gfm8BckxJm8"
-      },
-      {
-        "id": 206517,
-        "video_id": "HYan6OAQ7vY"
-      }
-    ],
-    "websites": [
-      {
-        "id": 807033,
-        "url": "https://www.youtube.com/@DeepPixelMelancholy",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 807032,
-        "url": "https://www.instagram.com/deeppixelmelancholy/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 806988,
-        "url": "https://store.steampowered.com/app/3694190/Deep_Pixel_Melancholy/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 943325,
-        "url": "https://bsky.app/profile/okno-studio.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 943326,
-        "url": "https://t.me/DeepPixelMelancholy",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
         }
       }
     ]
