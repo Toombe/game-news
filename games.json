@@ -10616,6 +10616,10 @@
         "name": "PC (Microsoft Windows)"
       },
       {
+        "id": 14,
+        "name": "Mac"
+      },
+      {
         "id": 49,
         "name": "Xbox One"
       }
@@ -10635,6 +10639,14 @@
         "platform": {
           "id": 3,
           "name": "Linux"
+        }
+      },
+      {
+        "id": 1018337,
+        "date": 1733702400,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
         }
       },
       {
@@ -11959,327 +11971,6 @@
         "type": {
           "id": 23,
           "type": "Playstation"
-        }
-      }
-    ]
-  },
-  {
-    "id": 86391,
-    "cover": {
-      "id": 452922,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9ph6.jpg"
-    },
-    "first_release_date": 1741824000,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 2,
-        "name": "Point-and-click"
-      },
-      {
-        "id": 9,
-        "name": "Puzzle"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 3,
-    "involved_companies": [
-      {
-        "id": 403387,
-        "company": {
-          "id": 9984,
-          "name": "Senscape"
-        },
-        "developer": true,
-        "publisher": true
-      },
-      {
-        "id": 403388,
-        "company": {
-          "id": 6999,
-          "name": "SOEDESCO Publishing"
-        },
-        "developer": false,
-        "publisher": true
-      }
-    ],
-    "name": "Asylum",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 48,
-        "name": "PlayStation 4"
-      },
-      {
-        "id": 3,
-        "name": "Linux"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      },
-      {
-        "id": 14,
-        "name": "Mac"
-      },
-      {
-        "id": 130,
-        "name": "Nintendo Switch"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 711661,
-        "date": 1741824000,
-        "platform": {
-          "id": 3,
-          "name": "Linux"
-        }
-      },
-      {
-        "id": 711662,
-        "date": 1741824000,
-        "platform": {
-          "id": 14,
-          "name": "Mac"
-        }
-      },
-      {
-        "id": 711663,
-        "date": 1741824000,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 971348,
-        "date": 1793318400,
-        "platform": {
-          "id": 130,
-          "name": "Nintendo Switch"
-        }
-      },
-      {
-        "id": 971349,
-        "date": 1793318400,
-        "platform": {
-          "id": 48,
-          "name": "PlayStation 4"
-        }
-      },
-      {
-        "id": 971350,
-        "date": 1793318400,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 971351,
-        "date": 1793318400,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 183839,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/qxakwcqsmbevxbwvzvrn.jpg"
-      },
-      {
-        "id": 183838,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/ynfnazymturlimm95e3y.jpg"
-      },
-      {
-        "id": 183847,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/erkh8gcdldzinab4grtr.jpg"
-      },
-      {
-        "id": 183846,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/yidxzk4gikzbu01m2byn.jpg"
-      },
-      {
-        "id": 183843,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/qctchydt8t7iww2cqxky.jpg"
-      },
-      {
-        "id": 183844,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/kfyhj055mrqoe21qrhqt.jpg"
-      },
-      {
-        "id": 183845,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/vmcwqeqwnn6fbm79effw.jpg"
-      },
-      {
-        "id": 183842,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/uycze6awrwgyy4ooood8.jpg"
-      },
-      {
-        "id": 183840,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/diz50j8p5mw4ttfz0rsj.jpg"
-      },
-      {
-        "id": 183841,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/hzczh88srexolfqttyao.jpg"
-      }
-    ],
-    "summary": "An epic supernatural horror adventure and the spiritual successor to cult classic Scratches set in a massive, decaying mental institute. Inspired by H. P. Lovecraft, Hammer Films and twisted Euro Horror from the 80s.",
-    "videos": [
-      {
-        "id": 26371,
-        "video_id": "aXs4Fysxsc4"
-      },
-      {
-        "id": 131319,
-        "video_id": "xaqcGH7t4wI"
-      },
-      {
-        "id": 135652,
-        "video_id": "PibGi6tUW68"
-      },
-      {
-        "id": 190914,
-        "video_id": "Ub8xMCSVtU0"
-      },
-      {
-        "id": 197980,
-        "video_id": "mkWOGuM7Xks"
-      }
-    ],
-    "websites": [
-      {
-        "id": 852146,
-        "url": "https://en.wikipedia.org/wiki/Asylum_(2025_video_game)",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      },
-      {
-        "id": 71311,
-        "url": "https://store.steampowered.com/app/230210",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 720902,
-        "url": "https://bsky.app/profile/senscape.net",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 732059,
-        "url": "https://store.epicgames.com/en-US/p/asylum-b7581f",
-        "type": {
-          "id": 16,
-          "type": "Epic"
-        }
-      },
-      {
-        "id": 71312,
-        "url": "http://senscape.io",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 692624,
-        "url": "https://www.instagram.com/senscape",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 692625,
-        "url": "https://discord.gg/invite/senscape",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 120678,
-        "url": "https://www.gog.com/game/asylum",
-        "type": {
-          "id": 17,
-          "type": "GOG"
-        }
-      },
-      {
-        "id": 104524,
-        "url": "https://www.facebook.com/Senscape",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 104525,
-        "url": "https://twitter.com/senscape",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 692623,
-        "url": "https://www.twitch.tv/directory/category/asylum",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 104526,
-        "url": "https://www.youtube.com/channel/UCpW_fLK70LoUKdjg4bUrRlA",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1087516,
-        "url": "https://store.playstation.com/en-us/concept/10019427",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      },
-      {
-        "id": 1087515,
-        "url": "https://www.xbox.com/en-us/games/store/asylum/9n11994g514b",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
         }
       }
     ]
@@ -22124,225 +21815,6 @@
         "type": {
           "id": 18,
           "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
-    "id": 356955,
-    "cover": {
-      "id": 509512,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coax54.jpg"
-    },
-    "first_release_date": 1773273600,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 13,
-        "name": "Simulator"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 3,
-    "involved_companies": [
-      {
-        "id": 332114,
-        "company": {
-          "id": 21383,
-          "name": "Live Motion Games"
-        },
-        "developer": true,
-        "publisher": true
-      },
-      {
-        "id": 419281,
-        "company": {
-          "id": 9005,
-          "name": "PlayWay S.A."
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 419282,
-        "company": {
-          "id": 21383,
-          "name": "Live Motion Games"
-        },
-        "developer": true,
-        "publisher": false
-      },
-      {
-        "id": 419283,
-        "company": {
-          "id": 24337,
-          "name": "Console Labs S.A."
-        },
-        "developer": false,
-        "publisher": false
-      }
-    ],
-    "name": "Corner Shop: NightShift",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 975709,
-        "date": 1793318400,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      },
-      {
-        "id": 884078,
-        "date": 1773273600,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1592127,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scy4hr.jpg"
-      },
-      {
-        "id": 1592130,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scy4hu.jpg"
-      },
-      {
-        "id": 1592128,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scy4hs.jpg"
-      },
-      {
-        "id": 1592129,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scy4ht.jpg"
-      },
-      {
-        "id": 1592132,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scy4hw.jpg"
-      },
-      {
-        "id": 1592131,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scy4hv.jpg"
-      },
-      {
-        "id": 1592124,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scy4ho.jpg"
-      },
-      {
-        "id": 1592125,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scy4hp.jpg"
-      },
-      {
-        "id": 1592126,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scy4hq.jpg"
-      }
-    ],
-    "summary": "Take a night shift job in a place that runs on habit, not purpose. Restock shelves, take deliveries, clean the mess, and try to make it till morning. Not everything feels right and you’re never quite alone. Something waits in the dark.",
-    "videos": [
-      {
-        "id": 157483,
-        "video_id": "QUt4-f-Iheo"
-      },
-      {
-        "id": 157484,
-        "video_id": "Dbi_RPhYWnc"
-      }
-    ],
-    "websites": [
-      {
-        "id": 838790,
-        "url": "https://www.instagram.com/livemotiongames/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 838791,
-        "url": "https://discord.gg/6H7Rn5B4",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 842590,
-        "url": "https://www.twitch.tv/directory/category/corner-shop-nightshift",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 838787,
-        "url": "https://store.steampowered.com/app/3306990",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 838789,
-        "url": "https://www.youtube.com/@LiveMotionGames",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 838788,
-        "url": "https://livemotiongames.com/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 838792,
-        "url": "https://x.com/livemotiongames",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1130701,
-        "url": "https://www.xbox.com/en-us/games/store/-/9NVN2T9D87FF",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 1152063,
-        "url": "https://store.playstation.com/en-us/concept/10020191",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
         }
       }
     ]
@@ -35283,427 +34755,6 @@
         "type": {
           "id": 1,
           "type": "Official Website"
-        }
-      }
-    ]
-  },
-  {
-    "id": 258775,
-    "cover": {
-      "id": 619805,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coda8t.jpg"
-    },
-    "first_release_date": 1793318400,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 12,
-        "name": "Role-playing (RPG)"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 14,
-    "involved_companies": [
-      {
-        "id": 361329,
-        "company": {
-          "id": 27828,
-          "name": "Future Friends Games"
-        },
-        "developer": false,
-        "publisher": true
-      },
-      {
-        "id": 404449,
-        "company": {
-          "id": 77339,
-          "name": "Freshly Baked Games"
-        },
-        "developer": true,
-        "publisher": false
-      }
-    ],
-    "name": "Queen\u0027s Domain",
-    "platforms": [
-      {
-        "id": 169,
-        "name": "Xbox Series X|S"
-      },
-      {
-        "id": 508,
-        "name": "Nintendo Switch 2"
-      },
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 167,
-        "name": "PlayStation 5"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 971424,
-        "date": 1793318400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      },
-      {
-        "id": 971425,
-        "date": 1793318400,
-        "platform": {
-          "id": 167,
-          "name": "PlayStation 5"
-        }
-      },
-      {
-        "id": 971426,
-        "date": 1793318400,
-        "platform": {
-          "id": 508,
-          "name": "Nintendo Switch 2"
-        }
-      },
-      {
-        "id": 971427,
-        "date": 1793318400,
-        "platform": {
-          "id": 169,
-          "name": "Xbox Series X|S"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1100983,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnliv.jpg"
-      },
-      {
-        "id": 1100966,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnlie.jpg"
-      },
-      {
-        "id": 1100969,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnlih.jpg"
-      },
-      {
-        "id": 1100972,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnlik.jpg"
-      },
-      {
-        "id": 1100975,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnlin.jpg"
-      },
-      {
-        "id": 1100977,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnlip.jpg"
-      },
-      {
-        "id": 1100979,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnlir.jpg"
-      },
-      {
-        "id": 1100981,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scnlit.jpg"
-      }
-    ],
-    "summary": "A retro-fantasy action RPG with brutal combat and traversal-focused exploration. Embark on a quest to find your father who disappeared on the mysterious Isle of Neasied, where sinister forces gather, secrets hide everywhere, and the sleeping Queen has begun to stir…",
-    "videos": [
-      {
-        "id": 170140,
-        "video_id": "ShsY9k1stzY"
-      },
-      {
-        "id": 170219,
-        "video_id": "GYnBVbaGWK4"
-      },
-      {
-        "id": 197999,
-        "video_id": "mzTRC1SE69E"
-      },
-      {
-        "id": 207936,
-        "video_id": "DbaRBhCYdbw"
-      }
-    ],
-    "websites": [
-      {
-        "id": 927936,
-        "url": "https://x.com/QueensDomain_",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 927937,
-        "url": "https://www.instagram.com/queensdomain_game/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 929903,
-        "url": "https://bsky.app/profile/queensdomain.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 947387,
-        "url": "https://www.threads.com/@queensdomain_game",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 568614,
-        "url": "https://store.steampowered.com/app/1799840",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1182861,
-        "url": "https://www.nintendo.com/us/store/products/queens-domain-switch-2/",
-        "type": {
-          "id": 24,
-          "type": "Nintendo"
-        }
-      },
-      {
-        "id": 1129537,
-        "url": "https://www.xbox.com/en-us/games/store/-/9N98V6N3PXKK",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 1172583,
-        "url": "https://en.wikipedia.org/wiki/Queen%27s_Domain",
-        "type": {
-          "id": 3,
-          "type": "Wikipedia"
-        }
-      },
-      {
-        "id": 1152050,
-        "url": "https://store.playstation.com/en-us/concept/10019847",
-        "type": {
-          "id": 23,
-          "type": "Playstation"
-        }
-      }
-    ]
-  },
-  {
-    "id": 332274,
-    "cover": {
-      "id": 585114,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocjh6.jpg"
-    },
-    "first_release_date": 1793318400,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 8,
-        "name": "Platform"
-      },
-      {
-        "id": 9,
-        "name": "Puzzle"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 403198,
-        "company": {
-          "id": 74784,
-          "name": "POLYCAST LABS"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Bobo and the Chest of Nightmares",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      },
-      {
-        "id": 14,
-        "name": "Mac"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 961585,
-        "date": 1793318400,
-        "platform": {
-          "id": 14,
-          "name": "Mac"
-        }
-      },
-      {
-        "id": 961586,
-        "date": 1793318400,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1798834,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12jzm.jpg"
-      },
-      {
-        "id": 1798835,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12jzn.jpg"
-      },
-      {
-        "id": 1798836,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12jzo.jpg"
-      },
-      {
-        "id": 1883003,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14cxn.jpg"
-      },
-      {
-        "id": 1798837,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12jzp.jpg"
-      },
-      {
-        "id": 1798838,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12jzq.jpg"
-      },
-      {
-        "id": 1798839,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc12jzr.jpg"
-      },
-      {
-        "id": 1883004,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc14cxo.jpg"
-      }
-    ],
-    "summary": "Jump, glide, and outsmart traps in this spooky 3D platformer! Smash obstacles, solve puzzles, and fend off evil spirits to defeat The Dream Master. Collect hidden treasures and restore joy to a world shrouded in darkness!",
-    "videos": [
-      {
-        "id": 190738,
-        "video_id": "vFAp0Q-m3p8"
-      },
-      {
-        "id": 178444,
-        "video_id": "OyFti-zh8Ig"
-      }
-    ],
-    "websites": [
-      {
-        "id": 969360,
-        "url": "https://x.com/polycastlabs",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 969359,
-        "url": "https://bsky.app/profile/polycastlabs.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 712667,
-        "url": "https://store.steampowered.com/app/456140",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1113635,
-        "url": "https://www.xbox.com/en-us/games/store/bobo-and-the-chest-of-nightmares/9p10jghrz69s",
-        "type": {
-          "id": 22,
-          "type": "Xbox"
-        }
-      },
-      {
-        "id": 1028009,
-        "url": "https://discord.gg/X37kwcXCQk",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1028005,
-        "url": "https://polycastlabs.com/presskit/bobo/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1028006,
-        "url": "https://www.facebook.com/polycastlabs",
-        "type": {
-          "id": 4,
-          "type": "Facebook"
-        }
-      },
-      {
-        "id": 1028007,
-        "url": "https://www.instagram.com/polycastlabs/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 1028008,
-        "url": "https://www.youtube.com/@PolycastLabs",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
         }
       }
     ]
@@ -67910,165 +66961,6 @@
     ]
   },
   {
-    "id": 425762,
-    "cover": {
-      "id": 617912,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod8s8.jpg"
-    },
-    "first_release_date": 1796860800,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      },
-      {
-        "id": 2,
-        "name": "Multiplayer"
-      },
-      {
-        "id": 3,
-        "name": "Co-operative"
-      }
-    ],
-    "genres": [
-      {
-        "id": 13,
-        "name": "Simulator"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 423717,
-        "company": {
-          "id": 83731,
-          "name": "Badron Labs"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Ruff Day",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 982816,
-        "date": 1796860800,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1969599,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r3.jpg"
-      },
-      {
-        "id": 1969596,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r0.jpg"
-      },
-      {
-        "id": 1969595,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167qz.jpg"
-      },
-      {
-        "id": 1969598,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r2.jpg"
-      },
-      {
-        "id": 1969600,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r4.jpg"
-      },
-      {
-        "id": 1969594,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167qy.jpg"
-      },
-      {
-        "id": 1969597,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r1.jpg"
-      },
-      {
-        "id": 1967222,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc165x2.jpg"
-      },
-      {
-        "id": 1967226,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc165x6.jpg"
-      }
-    ],
-    "status": 3,
-    "summary": "Owners drop off their pups in the morning with a list of demands and wishes with some oddly specific notes. You\u0027ll be feeding, walking, and playing with them to keep them happy. A happy dog \u003d $$$!",
-    "websites": [
-      {
-        "id": 1161693,
-        "url": "https://www.instagram.com/badronlabs",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 1161694,
-        "url": "https://x.com/badronlabs",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 1161695,
-        "url": "https://www.youtube.com/@badronlabs",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1161696,
-        "url": "https://bsky.app/profile/badronlabs.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 1144509,
-        "url": "https://store.steampowered.com/app/5488660/Ruff_Day/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1145678,
-        "url": "https://badronlabs.gg/ruff-day/",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      },
-      {
-        "id": 1145680,
-        "url": "https://discord.gg/V6G7rpVCHW",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      }
-    ]
-  },
-  {
     "id": 428346,
     "cover": {
       "id": 628323,
@@ -77631,6 +76523,175 @@
     ]
   },
   {
+    "id": 352231,
+    "cover": {
+      "id": 511139,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coayeb.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 328107,
+        "company": {
+          "id": 38359,
+          "name": "Games Incubator"
+        },
+        "developer": true,
+        "publisher": false
+      },
+      {
+        "id": 328108,
+        "company": {
+          "id": 9005,
+          "name": "PlayWay S.A."
+        },
+        "developer": false,
+        "publisher": true
+      }
+    ],
+    "name": "It Works: Electronics Repair Simulator",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 842853,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1577082,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvu.jpg"
+      },
+      {
+        "id": 1577075,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvn.jpg"
+      },
+      {
+        "id": 1577077,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvp.jpg"
+      },
+      {
+        "id": 1577079,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvr.jpg"
+      },
+      {
+        "id": 1577081,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvt.jpg"
+      },
+      {
+        "id": 1577080,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvs.jpg"
+      },
+      {
+        "id": 1577068,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvg.jpg"
+      },
+      {
+        "id": 1577069,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvh.jpg"
+      },
+      {
+        "id": 1577071,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvj.jpg"
+      },
+      {
+        "id": 1577073,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/scxsvl.jpg"
+      }
+    ],
+    "summary": "Electronics Repair Simulator lets players operate their own electronics workshop where they diagnose and fix various devices including receivers, phones, and speakers. Players use authentic repair techniques like soldering and component replacement while managing a growing business. Through successful repairs, they earn money to expand their workshop and take on more complex projects.",
+    "videos": [
+      {
+        "id": 154970,
+        "video_id": "Ud8comuzb5M"
+      }
+    ],
+    "websites": [
+      {
+        "id": 825935,
+        "url": "https://x.com/GamesIncubator",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 825933,
+        "url": "https://www.youtube.com/@GamesIncubator",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 825931,
+        "url": "https://store.steampowered.com/app/3787050",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 825932,
+        "url": "https://games-i.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 825934,
+        "url": "https://discord.gg/rrXhM8TF6y",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 825937,
+        "url": "https://www.instagram.com/games_incubator/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 825936,
+        "url": "https://www.facebook.com/gamesincubator/",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      }
+    ]
+  },
+  {
     "id": 352390,
     "cover": {
       "id": 544462,
@@ -78798,174 +77859,6 @@
     ]
   },
   {
-    "id": 361817,
-    "cover": {
-      "id": 609591,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod2d3.jpg"
-    },
-    "first_release_date": 1798675200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 6,
-    "involved_companies": [
-      {
-        "id": 337781,
-        "company": {
-          "id": 66946,
-          "name": "Snail Bite"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Grindworm",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 978882,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1939647,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn3.jpg"
-      },
-      {
-        "id": 1939650,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn6.jpg"
-      },
-      {
-        "id": 1939645,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn1.jpg"
-      },
-      {
-        "id": 1939656,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15knc.jpg"
-      },
-      {
-        "id": 1939646,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn2.jpg"
-      },
-      {
-        "id": 1939648,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn4.jpg"
-      },
-      {
-        "id": 1939649,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn5.jpg"
-      },
-      {
-        "id": 1939651,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn7.jpg"
-      },
-      {
-        "id": 1939644,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn0.jpg"
-      },
-      {
-        "id": 1939652,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn8.jpg"
-      },
-      {
-        "id": 1939653,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn9.jpg"
-      },
-      {
-        "id": 1939655,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15knb.jpg"
-      },
-      {
-        "id": 1939654,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kna.jpg"
-      }
-    ],
-    "summary": "A short horror game where you\u0027re buried alive in a collapsed underground mine, and your only hope for survival is an old mining machine. Workplace safety rules no longer apply. Just remember: Don\u0027t. Stop. Digging.",
-    "videos": [
-      {
-        "id": 159511,
-        "video_id": "Ha1PQ8x5NlE"
-      },
-      {
-        "id": 178176,
-        "video_id": "MfYKws5tCmk"
-      }
-    ],
-    "websites": [
-      {
-        "id": 853743,
-        "url": "https://store.steampowered.com/app/3717830",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 986174,
-        "url": "https://x.com/SnailBiteGames",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
-        }
-      },
-      {
-        "id": 986175,
-        "url": "https://bsky.app/profile/snailbitegames.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 1129908,
-        "url": "https://discord.gg/5Q26aqNPDv",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1125306,
-        "url": "https://www.twitch.tv/directory/category/grindworm",
-        "type": {
-          "id": 6,
-          "type": "Twitch"
-        }
-      },
-      {
-        "id": 1145031,
-        "url": "https://www.instagram.com/snailbitegames/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      }
-    ]
-  },
-  {
     "id": 362933,
     "cover": {
       "id": 563996,
@@ -79767,6 +78660,159 @@
         "type": {
           "id": 8,
           "type": "Instagram"
+        }
+      }
+    ]
+  },
+  {
+    "id": 376662,
+    "cover": {
+      "id": 504761,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coath5.jpg"
+    },
+    "first_release_date": 1798675200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 12,
+        "name": "Role-playing (RPG)"
+      },
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 15,
+        "name": "Strategy"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 358040,
+        "company": {
+          "id": 51803,
+          "name": "SECRET CHARACTER"
+        },
+        "developer": true,
+        "publisher": true
+      },
+      {
+        "id": 358041,
+        "company": {
+          "id": 71297,
+          "name": "Linias"
+        },
+        "developer": true,
+        "publisher": false
+      }
+    ],
+    "name": "Eternity Breaker",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 858657,
+        "date": 1798675200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1691561,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1097t.jpg"
+      },
+      {
+        "id": 1691562,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1097u.jpg"
+      },
+      {
+        "id": 1691564,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1097w.jpg"
+      },
+      {
+        "id": 1691565,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1097x.jpg"
+      },
+      {
+        "id": 1691558,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1097q.jpg"
+      },
+      {
+        "id": 1691559,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1097r.jpg"
+      },
+      {
+        "id": 1691567,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1097z.jpg"
+      },
+      {
+        "id": 1691569,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc10981.jpg"
+      }
+    ],
+    "summary": "Build your class, break the cycle. A 2.5D turn-based roguelike where the skills you gain become your class.",
+    "videos": [
+      {
+        "id": 167787,
+        "video_id": "-UnNplmMBhM"
+      }
+    ],
+    "websites": [
+      {
+        "id": 913765,
+        "url": "https://x.com/SecretCharGame",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 913766,
+        "url": "https://www.youtube.com/secretcharsg",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 913767,
+        "url": "https://www.facebook.com/secretcharsg",
+        "type": {
+          "id": 4,
+          "type": "Facebook"
+        }
+      },
+      {
+        "id": 913764,
+        "url": "https://store.steampowered.com/app/4125860",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 913901,
+        "url": "https://www.twitch.tv/directory/category/eternity-breaker",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
         }
       }
     ]
@@ -80715,7 +79761,7 @@
       "url": "//images.igdb.com/igdb/image/upload/t_thumb/cob0h3.jpg"
     },
     "first_release_date": 1798675200,
-    "hypes": 4,
+    "hypes": 3,
     "name": "Where Winds Meet: The Imperial Palace",
     "platforms": [
       {
@@ -82871,159 +81917,6 @@
     ]
   },
   {
-    "id": 424709,
-    "cover": {
-      "id": 615311,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod6rz.jpg"
-    },
-    "first_release_date": 1798675200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 13,
-        "name": "Simulator"
-      },
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 2,
-    "involved_companies": [
-      {
-        "id": 422118,
-        "company": {
-          "id": 83259,
-          "name": "Huebook Studio"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Address The Mess",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 980908,
-        "date": 1798675200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1960486,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160py.jpg"
-      },
-      {
-        "id": 1960481,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pt.jpg"
-      },
-      {
-        "id": 1960482,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pu.jpg"
-      },
-      {
-        "id": 1960479,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pr.jpg"
-      },
-      {
-        "id": 1960483,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pv.jpg"
-      },
-      {
-        "id": 1960485,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160px.jpg"
-      },
-      {
-        "id": 1960488,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160q0.jpg"
-      },
-      {
-        "id": 1960478,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pq.jpg"
-      },
-      {
-        "id": 1960484,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pw.jpg"
-      },
-      {
-        "id": 1960480,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160ps.jpg"
-      },
-      {
-        "id": 1960487,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pz.jpg"
-      }
-    ],
-    "status": 3,
-    "summary": "Address The Mess is a single-player narrative sim. Clean up the scattered post, use magic, solve puzzles, find props and assemble furniture. Unlock \u0026 use magic spells and be unstoppable, or relax and enjoy the narrative sim at your own pace, with a spirit doggo, cat and your friendly mail pigeon.",
-    "videos": [
-      {
-        "id": 200655,
-        "video_id": "Mi1Bt_TY4HA"
-      }
-    ],
-    "websites": [
-      {
-        "id": 1139461,
-        "url": "https://www.instagram.com/huebook.games/",
-        "type": {
-          "id": 8,
-          "type": "Instagram"
-        }
-      },
-      {
-        "id": 1152860,
-        "url": "https://www.youtube.com/@HuebookGames",
-        "type": {
-          "id": 9,
-          "type": "YouTube"
-        }
-      },
-      {
-        "id": 1138889,
-        "url": "https://discord.gg/bng5SpWskZ",
-        "type": {
-          "id": 18,
-          "type": "Discord"
-        }
-      },
-      {
-        "id": 1138887,
-        "url": "https://store.steampowered.com/app/5357350/Address_The_Mess/",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 1138888,
-        "url": "https://huebook.com/address-the-mess",
-        "type": {
-          "id": 1,
-          "type": "Official Website"
-        }
-      }
-    ]
-  },
-  {
     "id": 209916,
     "cover": {
       "id": 257365,
@@ -83583,8 +82476,8 @@
     ],
     "release_dates": [
       {
-        "id": 975492,
-        "date": 1799280000,
+        "id": 1019162,
+        "date": 1799884800,
         "platform": {
           "id": 6,
           "name": "PC (Microsoft Windows)"
@@ -86831,7 +85724,7 @@
         "name": "Adventure"
       }
     ],
-    "hypes": 138,
+    "hypes": 139,
     "involved_companies": [
       {
         "id": 384681,
@@ -87223,6 +86116,175 @@
     ]
   },
   {
+    "id": 425762,
+    "cover": {
+      "id": 617912,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod8s8.jpg"
+    },
+    "first_release_date": 1799971200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      },
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 423717,
+        "company": {
+          "id": 83731,
+          "name": "Badron Labs"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Ruff Day",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1018391,
+        "date": 1799971200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1969599,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r3.jpg"
+      },
+      {
+        "id": 1969596,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r0.jpg"
+      },
+      {
+        "id": 1969595,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167qz.jpg"
+      },
+      {
+        "id": 1969598,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r2.jpg"
+      },
+      {
+        "id": 1969600,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r4.jpg"
+      },
+      {
+        "id": 1969594,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167qy.jpg"
+      },
+      {
+        "id": 1969597,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc167r1.jpg"
+      },
+      {
+        "id": 1967222,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc165x2.jpg"
+      },
+      {
+        "id": 1967226,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc165x6.jpg"
+      }
+    ],
+    "status": 3,
+    "summary": "Owners drop off their pups in the morning with a list of demands and wishes with some oddly specific notes. You\u0027ll be feeding, walking, and playing with them to keep them happy. A happy dog \u003d $$$!",
+    "videos": [
+      {
+        "id": 208743,
+        "video_id": "iwr6Zh1zIJk"
+      },
+      {
+        "id": 208744,
+        "video_id": "3oY5kFkAdFk"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1161693,
+        "url": "https://www.instagram.com/badronlabs",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 1161694,
+        "url": "https://x.com/badronlabs",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1161695,
+        "url": "https://www.youtube.com/@badronlabs",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1161696,
+        "url": "https://bsky.app/profile/badronlabs.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 1144509,
+        "url": "https://store.steampowered.com/app/5488660/Ruff_Day/",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1145678,
+        "url": "https://badronlabs.gg/ruff-day/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 1145680,
+        "url": "https://discord.gg/V6G7rpVCHW",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      }
+    ]
+  },
+  {
     "id": 259216,
     "cover": {
       "id": 556857,
@@ -87354,6 +86416,331 @@
         "type": {
           "id": 1,
           "type": "Official Website"
+        }
+      }
+    ]
+  },
+  {
+    "id": 361817,
+    "cover": {
+      "id": 609591,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod2d3.jpg"
+    },
+    "first_release_date": 1800230400,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 6,
+    "involved_companies": [
+      {
+        "id": 337781,
+        "company": {
+          "id": 66946,
+          "name": "Snail Bite"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Grindworm",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1019030,
+        "date": 1800230400,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1939647,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn3.jpg"
+      },
+      {
+        "id": 1939650,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn6.jpg"
+      },
+      {
+        "id": 1939645,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn1.jpg"
+      },
+      {
+        "id": 1939656,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15knc.jpg"
+      },
+      {
+        "id": 1939646,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn2.jpg"
+      },
+      {
+        "id": 1939648,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn4.jpg"
+      },
+      {
+        "id": 1939649,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn5.jpg"
+      },
+      {
+        "id": 1939651,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn7.jpg"
+      },
+      {
+        "id": 1939644,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn0.jpg"
+      },
+      {
+        "id": 1939652,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn8.jpg"
+      },
+      {
+        "id": 1939653,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kn9.jpg"
+      },
+      {
+        "id": 1939655,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15knb.jpg"
+      },
+      {
+        "id": 1939654,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15kna.jpg"
+      }
+    ],
+    "summary": "A short horror game where you\u0027re buried alive in a collapsed underground mine, and your only hope for survival is an old mining machine. Workplace safety rules no longer apply. Just remember: Don\u0027t. Stop. Digging.",
+    "videos": [
+      {
+        "id": 159511,
+        "video_id": "Ha1PQ8x5NlE"
+      },
+      {
+        "id": 178176,
+        "video_id": "MfYKws5tCmk"
+      }
+    ],
+    "websites": [
+      {
+        "id": 853743,
+        "url": "https://store.steampowered.com/app/3717830",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 986174,
+        "url": "https://x.com/SnailBiteGames",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 986175,
+        "url": "https://bsky.app/profile/snailbitegames.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 1129908,
+        "url": "https://discord.gg/5Q26aqNPDv",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1125306,
+        "url": "https://www.twitch.tv/directory/category/grindworm",
+        "type": {
+          "id": 6,
+          "type": "Twitch"
+        }
+      },
+      {
+        "id": 1145031,
+        "url": "https://www.instagram.com/snailbitegames/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      }
+    ]
+  },
+  {
+    "id": 388917,
+    "cover": {
+      "id": 535239,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobgzr.jpg"
+    },
+    "first_release_date": 1800230400,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      },
+      {
+        "id": 34,
+        "name": "Visual Novel"
+      }
+    ],
+    "hypes": 3,
+    "involved_companies": [
+      {
+        "id": 440326,
+        "company": {
+          "id": 16256,
+          "name": "Uprising Studios"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Toymaker: Threads of Joy",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      },
+      {
+        "id": 14,
+        "name": "Mac"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1019032,
+        "date": 1800230400,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      },
+      {
+        "id": 1019033,
+        "date": 1800230400,
+        "platform": {
+          "id": 14,
+          "name": "Mac"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1756956,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11noc.jpg"
+      },
+      {
+        "id": 1756958,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11noe.jpg"
+      },
+      {
+        "id": 1756957,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11nod.jpg"
+      },
+      {
+        "id": 1756959,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11nof.jpg"
+      },
+      {
+        "id": 1756960,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11nog.jpg"
+      }
+    ],
+    "status": 2,
+    "summary": "Toymaker is a toy-crafting and store management simulator set in the 1910s Spain. Meet unique customers and colorful locals in a bustling city, and discover a magical story based on a folk legend. Follow two different mythic paths, and change the future of your hometown!",
+    "videos": [
+      {
+        "id": 175679,
+        "video_id": "7D0T5rR-0og"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1002532,
+        "url": "https://www.uprising-studios.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      },
+      {
+        "id": 1002533,
+        "url": "https://twitter.com/UprisingWorks",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1002534,
+        "url": "https://www.instagram.com/uprising.studios/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 1002535,
+        "url": "https://bsky.app/profile/uprisingstudios.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      },
+      {
+        "id": 1192286,
+        "url": "https://store.steampowered.com/app/2968270",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1116463,
+        "url": "https://discord.com/invite/DnaqGPZgsn",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1072524,
+        "url": "https://www.youtube.com/@uprising.studios",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
         }
       }
     ]
@@ -87560,6 +86947,307 @@
       {
         "id": 1110977,
         "url": "https://crimson-stag.com/",
+        "type": {
+          "id": 1,
+          "type": "Official Website"
+        }
+      }
+    ]
+  },
+  {
+    "id": 405107,
+    "cover": {
+      "id": 569123,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc74z.jpg"
+    },
+    "first_release_date": 1800230400,
+    "game_modes": [
+      {
+        "id": 2,
+        "name": "Multiplayer"
+      },
+      {
+        "id": 3,
+        "name": "Co-operative"
+      },
+      {
+        "id": 4,
+        "name": "Split screen"
+      }
+    ],
+    "genres": [
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 5,
+    "involved_companies": [
+      {
+        "id": 392822,
+        "company": {
+          "id": 9050,
+          "name": "Batterystaple Games"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Clowntown",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1019034,
+        "date": 1800230400,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1852375,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13pav.jpg"
+      },
+      {
+        "id": 1852374,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13pau.jpg"
+      },
+      {
+        "id": 1852377,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13pax.jpg"
+      },
+      {
+        "id": 1852379,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13paz.jpg"
+      },
+      {
+        "id": 1852376,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13paw.jpg"
+      },
+      {
+        "id": 1852378,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13pay.jpg"
+      },
+      {
+        "id": 1852369,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13pap.jpg"
+      },
+      {
+        "id": 1852370,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13paq.jpg"
+      },
+      {
+        "id": 1852371,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13par.jpg"
+      },
+      {
+        "id": 1852372,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13pas.jpg"
+      },
+      {
+        "id": 1852373,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc13pat.jpg"
+      }
+    ],
+    "summary": "An off-beat co-op party campaign for 2-8 clowns. Collaborate or sabotage your way through hand-crafted action puzzles and evolving minigames that will have you laughing, screaming, and honking with your friends.",
+    "videos": [
+      {
+        "id": 187037,
+        "video_id": "N88DJwBr_S0"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1066997,
+        "url": "https://store.steampowered.com/app/3680200",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1066998,
+        "url": "https://x.com/batterystaple_g",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1066999,
+        "url": "https://bsky.app/profile/batterystaplegames.bsky.social",
+        "type": {
+          "id": 19,
+          "type": "Bluesky"
+        }
+      }
+    ]
+  },
+  {
+    "id": 424709,
+    "cover": {
+      "id": 615311,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod6rz.jpg"
+    },
+    "first_release_date": 1800230400,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 9,
+        "name": "Puzzle"
+      },
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 2,
+    "involved_companies": [
+      {
+        "id": 422118,
+        "company": {
+          "id": 83259,
+          "name": "Huebook Studio"
+        },
+        "developer": true,
+        "publisher": true
+      }
+    ],
+    "name": "Address The Mess",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1019067,
+        "date": 1800230400,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1960486,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160py.jpg"
+      },
+      {
+        "id": 1960481,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pt.jpg"
+      },
+      {
+        "id": 1960482,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pu.jpg"
+      },
+      {
+        "id": 1960479,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pr.jpg"
+      },
+      {
+        "id": 1960483,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pv.jpg"
+      },
+      {
+        "id": 1960485,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160px.jpg"
+      },
+      {
+        "id": 1960488,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160q0.jpg"
+      },
+      {
+        "id": 1960478,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pq.jpg"
+      },
+      {
+        "id": 1960484,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pw.jpg"
+      },
+      {
+        "id": 1960480,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160ps.jpg"
+      },
+      {
+        "id": 1960487,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc160pz.jpg"
+      }
+    ],
+    "status": 3,
+    "summary": "Address The Mess is a single-player narrative sim. Clean up the scattered post, use magic, solve puzzles, find props and assemble furniture. Unlock \u0026 use magic spells and be unstoppable, or relax and enjoy the narrative sim at your own pace, with a spirit doggo, cat and your friendly mail pigeon.",
+    "videos": [
+      {
+        "id": 200655,
+        "video_id": "Mi1Bt_TY4HA"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1139461,
+        "url": "https://www.instagram.com/huebook.games/",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
+        }
+      },
+      {
+        "id": 1152860,
+        "url": "https://www.youtube.com/@HuebookGames",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
+        }
+      },
+      {
+        "id": 1192297,
+        "url": "https://store.steampowered.com/app/5357350",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1138889,
+        "url": "https://discord.gg/bng5SpWskZ",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1138888,
+        "url": "https://huebook.com/address-the-mess",
         "type": {
           "id": 1,
           "type": "Official Website"
@@ -89402,6 +89090,127 @@
         "type": {
           "id": 13,
           "type": "Steam"
+        }
+      }
+    ]
+  },
+  {
+    "id": 417698,
+    "cover": {
+      "id": 603323,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocxiz.jpg"
+    },
+    "first_release_date": 1800403200,
+    "game_modes": [
+      {
+        "id": 1,
+        "name": "Single player"
+      }
+    ],
+    "genres": [
+      {
+        "id": 13,
+        "name": "Simulator"
+      },
+      {
+        "id": 31,
+        "name": "Adventure"
+      },
+      {
+        "id": 32,
+        "name": "Indie"
+      }
+    ],
+    "hypes": 4,
+    "name": "Family Time",
+    "platforms": [
+      {
+        "id": 6,
+        "name": "PC (Microsoft Windows)"
+      }
+    ],
+    "release_dates": [
+      {
+        "id": 1018699,
+        "date": 1800403200,
+        "platform": {
+          "id": 6,
+          "name": "PC (Microsoft Windows)"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 1921165,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc156dp.jpg"
+      },
+      {
+        "id": 1934874,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15gyi.jpg"
+      },
+      {
+        "id": 1921553,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc156oh.jpg"
+      },
+      {
+        "id": 1921554,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc156oi.jpg"
+      },
+      {
+        "id": 1921552,
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc156og.jpg"
+      }
+    ],
+    "summary": "Build a family with thousands of wolf children with your own wolf partner!",
+    "videos": [
+      {
+        "id": 196085,
+        "video_id": "Hy56ql96xAU"
+      },
+      {
+        "id": 208814,
+        "video_id": "HlhBZvKChWU"
+      }
+    ],
+    "websites": [
+      {
+        "id": 1126741,
+        "url": "https://store.steampowered.com/app/5072600",
+        "type": {
+          "id": 13,
+          "type": "Steam"
+        }
+      },
+      {
+        "id": 1126742,
+        "url": "https://x.com/DevShinobu",
+        "type": {
+          "id": 5,
+          "type": "Twitter"
+        }
+      },
+      {
+        "id": 1126743,
+        "url": "https://discord.gg/X7pxCef6QB",
+        "type": {
+          "id": 18,
+          "type": "Discord"
+        }
+      },
+      {
+        "id": 1116918,
+        "url": "https://sgthale.itch.io/family-time",
+        "type": {
+          "id": 15,
+          "type": "Itch"
+        }
+      },
+      {
+        "id": 1116919,
+        "url": "https://www.youtube.com/@sgthale",
+        "type": {
+          "id": 9,
+          "type": "YouTube"
         }
       }
     ]
@@ -91371,8 +91180,8 @@
   {
     "id": 338685,
     "cover": {
-      "id": 567320,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc5qw.jpg"
+      "id": 657134,
+      "url": "//images.igdb.com/igdb/image/upload/t_thumb/coe31q.jpg"
     },
     "first_release_date": 1800576000,
     "game_modes": [
@@ -91398,7 +91207,7 @@
     "hypes": 5,
     "involved_companies": [
       {
-        "id": 314353,
+        "id": 440330,
         "company": {
           "id": 36893,
           "name": "Perelesoq"
@@ -91482,7 +91291,7 @@
         "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc15qef.jpg"
       }
     ],
-    "summary": "Become a shopkeeper in the first geek store in a snowy 2000s town: sell CDs, snacks, and fan merch, influence your customers\u0027 lives, get involved in shady business, and grow your small store.",
+    "summary": "Become a shopkeeper in the first geek store in a snowy 2000s town: sell CDs, snacks, and fan merch, influence your customers\u0027 lives, get involved in shady business, and grow your small store!",
     "videos": [
       {
         "id": 145613,
@@ -91528,6 +91337,14 @@
         "type": {
           "id": 18,
           "type": "Discord"
+        }
+      },
+      {
+        "id": 1192296,
+        "url": "https://www.instagram.com/perelesoq",
+        "type": {
+          "id": 8,
+          "type": "Instagram"
         }
       },
       {
@@ -95291,7 +95108,7 @@
         "name": "Adventure"
       }
     ],
-    "hypes": 78,
+    "hypes": 79,
     "involved_companies": [
       {
         "id": 411665,
@@ -98118,7 +97935,7 @@
         "name": "Adventure"
       }
     ],
-    "hypes": 11,
+    "hypes": 12,
     "involved_companies": [
       {
         "id": 393272,
@@ -99216,150 +99033,6 @@
         "type": {
           "id": 9,
           "type": "YouTube"
-        }
-      }
-    ]
-  },
-  {
-    "id": 382632,
-    "cover": {
-      "id": 617677,
-      "url": "//images.igdb.com/igdb/image/upload/t_thumb/cod8lp.jpg"
-    },
-    "first_release_date": 1802131200,
-    "game_modes": [
-      {
-        "id": 1,
-        "name": "Single player"
-      }
-    ],
-    "genres": [
-      {
-        "id": 31,
-        "name": "Adventure"
-      },
-      {
-        "id": 32,
-        "name": "Indie"
-      }
-    ],
-    "hypes": 3,
-    "involved_companies": [
-      {
-        "id": 364928,
-        "company": {
-          "id": 72642,
-          "name": "Autumn Knight"
-        },
-        "developer": true,
-        "publisher": true
-      }
-    ],
-    "name": "Encryptid",
-    "platforms": [
-      {
-        "id": 6,
-        "name": "PC (Microsoft Windows)"
-      }
-    ],
-    "release_dates": [
-      {
-        "id": 983183,
-        "date": 1802131200,
-        "platform": {
-          "id": 6,
-          "name": "PC (Microsoft Windows)"
-        }
-      }
-    ],
-    "screenshots": [
-      {
-        "id": 1725030,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc10z1i.jpg"
-      },
-      {
-        "id": 1725031,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc10z1j.jpg"
-      },
-      {
-        "id": 1730278,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1133a.jpg"
-      },
-      {
-        "id": 1730279,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1133b.jpg"
-      },
-      {
-        "id": 1730280,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc1133c.jpg"
-      },
-      {
-        "id": 1730277,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc11339.jpg"
-      },
-      {
-        "id": 1735317,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc116z9.jpg"
-      },
-      {
-        "id": 1735318,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc116za.jpg"
-      },
-      {
-        "id": 1735319,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc116zb.jpg"
-      },
-      {
-        "id": 1735320,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc116zc.jpg"
-      },
-      {
-        "id": 1735321,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc116zd.jpg"
-      },
-      {
-        "id": 1735322,
-        "url": "//images.igdb.com/igdb/image/upload/t_thumb/sc116ze.jpg"
-      }
-    ],
-    "summary": "Encryptid is a short FMV horror game about hunting and catching cryptids. Use real-world footage recorded exclusively via the Gameboy Camera to identify, locate and capture iconic creatures of myth and folklore.",
-    "videos": [
-      {
-        "id": 171807,
-        "video_id": "KDPdtAjmsNU"
-      },
-      {
-        "id": 185819,
-        "video_id": "FilUOneTGVE"
-      },
-      {
-        "id": 198908,
-        "video_id": "V5xkOToGrpg"
-      }
-    ],
-    "websites": [
-      {
-        "id": 979856,
-        "url": "https://store.steampowered.com/app/4242890",
-        "type": {
-          "id": 13,
-          "type": "Steam"
-        }
-      },
-      {
-        "id": 979857,
-        "url": "https://bsky.app/profile/autumnalknight.bsky.social",
-        "type": {
-          "id": 19,
-          "type": "Bluesky"
-        }
-      },
-      {
-        "id": 979858,
-        "url": "https://x.com/autumnal_knight",
-        "type": {
-          "id": 5,
-          "type": "Twitter"
         }
       }
     ]
